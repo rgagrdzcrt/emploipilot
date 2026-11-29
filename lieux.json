@@ -112,15 +112,6 @@
   "min": 32,
   "minAt": "2026-11-14"
  },
- "bois-colombes||92": {
-  "dept": "92",
-  "km": 15.9,
-  "label": "Bois-Colombes",
-  "lat": 48.91533,
-  "lon": 2.26884,
-  "min": 59,
-  "minAt": "2026-11-22"
- },
  "bondy||93": {
   "dept": "93",
   "km": 0.0,
@@ -306,15 +297,6 @@
   "min": 56,
   "minAt": "2026-11-12"
  },
- "collégien||77": {
-  "dept": "77",
-  "km": 16.0,
-  "label": "Collégien",
-  "lat": 48.83034,
-  "lon": 2.6737,
-  "min": 93,
-  "minAt": "2026-11-21"
- },
  "colombes||92": {
   "km": 17.5,
   "label": "Colombes",
@@ -471,15 +453,6 @@
   "lon": 2.18829,
   "min": 80,
   "minAt": "2026-11-27"
- },
- "garges-lès-gonesse||95": {
-  "dept": "95",
-  "km": 9.6,
-  "label": "Garges-lès-Gonesse",
-  "lat": 48.96975,
-  "lon": 2.40086,
-  "min": 74,
-  "minAt": "2026-11-21"
  },
  "gennevilliers||92": {
   "km": 14.3,
@@ -1015,15 +988,6 @@
   "min": 48,
   "minAt": "2026-11-17"
  },
- "paris 12e arrondissement|75012|75": {
-  "dept": "75",
-  "km": 9.3,
-  "label": "Paris 12e Arrondissement",
-  "lat": 48.83349,
-  "lon": 2.41541,
-  "min": 69,
-  "minAt": "2026-11-10"
- },
  "paris 13e arrondissement|75013|75": {
   "dept": "75",
   "km": 12.0,
@@ -1374,15 +1338,6 @@
   "lon": 2.3017,
   "min": 85,
   "minAt": "2026-11-17"
- },
- "sucy-en-brie||94": {
-  "dept": "94",
-  "km": 15.1,
-  "label": "Sucy-en-Brie",
-  "lat": 48.77067,
-  "lon": 2.5284,
-  "min": 77,
-  "minAt": "2026-11-10"
  },
  "suresnes||92": {
   "km": 19.9,
