@@ -428,6 +428,15 @@
   "min": 56,
   "minAt": "2026-11-12"
  },
+ "fontenay-trésigny||77": {
+  "dept": "77",
+  "km": 36.3,
+  "label": "Fontenay-Trésigny",
+  "lat": 48.70235,
+  "lon": 2.87571,
+  "min": 150,
+  "minAt": "2026-11-29"
+ },
  "franconville||95": {
   "km": 21.3,
   "label": "Franconville",
@@ -611,6 +620,7 @@
   "min": 64,
   "minAt": "2026-11-14"
  },
+ "la plaine saint-denis||93": {},
  "lagny-sur-marne|77400|77": {
   "dept": "77",
   "km": 16.5,
@@ -1060,15 +1070,6 @@
   "min": 48,
   "minAt": "2026-11-17"
  },
- "paris 11e arrondissement|75011|75": {
-  "dept": "75",
-  "km": 9.0,
-  "label": "Paris 11e Arrondissement",
-  "lat": 48.86016,
-  "lon": 2.38184,
-  "min": 57,
-  "minAt": "2026-11-15"
- },
  "paris 12e arrondissement|75012|75": {
   "dept": "75",
   "km": 9.3,
@@ -1256,6 +1257,7 @@
   "min": 60,
   "minAt": "2026-11-12"
  },
+ "roissy-charles-de-gaulle||": {},
  "roissy-en-brie||77": {
   "km": 17.5,
   "label": "Roissy-en-Brie",
@@ -1305,6 +1307,7 @@
   "min": 86,
   "minAt": "2026-11-12"
  },
+ "république||": {},
  "saint-cloud||92": {
   "km": 20.9,
   "label": "Saint-Cloud",
