@@ -68,15 +68,6 @@
   "min": 79,
   "minAt": "2026-11-28"
  },
- "bagnolet||93": {
-  "dept": "93",
-  "km": 6.0,
-  "label": "Bagnolet",
-  "lat": 48.8676,
-  "lon": 2.42502,
-  "min": 48,
-  "minAt": "2026-11-26"
- },
  "bailly-romainvilliers|77700|77": {
   "dept": "77",
   "km": 24.9,
@@ -146,15 +137,6 @@
   "lon": 2.61659,
   "min": 118,
   "minAt": "2026-11-23"
- },
- "bry-sur-marne||94": {
-  "dept": "94",
-  "km": 7.7,
-  "label": "Bry-sur-Marne",
-  "lat": 48.83925,
-  "lon": 2.52319,
-  "min": 61,
-  "minAt": "2026-11-29"
  },
  "bussy-saint-georges||77": {
   "dept": "77",
@@ -470,15 +452,6 @@
   "min": 74,
   "minAt": "2026-11-12"
  },
- "gournay-sur-marne||93": {
-  "dept": "93",
-  "km": 8.2,
-  "label": "Gournay-sur-Marne",
-  "lat": 48.86071,
-  "lon": 2.57648,
-  "min": 54,
-  "minAt": "2026-11-22"
- },
  "goussainville||95": {
   "km": 13.9,
   "label": "Goussainville",
@@ -671,15 +644,6 @@
   "lon": 2.49242,
   "min": 86,
   "minAt": "2026-11-28"
- },
- "livry-gargan||93": {
-  "dept": "93",
-  "km": 3.9,
-  "label": "Livry-Gargan",
-  "lat": 48.91766,
-  "lon": 2.53377,
-  "min": 22,
-  "minAt": "2026-11-12"
  },
  "lognes||77": {
   "dept": "77",
@@ -1223,15 +1187,6 @@
   "min": 57,
   "minAt": "2026-11-12"
  },
- "saint-leu-la-forêt||95": {
-  "dept": "95",
-  "km": 21.5,
-  "label": "Saint-Leu-la-Forêt",
-  "lat": 49.0133,
-  "lon": 2.24294,
-  "min": 79,
-  "minAt": "2026-11-18"
- },
  "saint-mard||77": {
   "dept": "77",
   "km": 21.2,
@@ -1328,7 +1283,7 @@
   "lat": 48.93797,
   "lon": 2.53129,
   "min": 42,
-  "minAt": "2026-10-30"
+  "minAt": "2026-11-30"
  },
  "soisy-sous-montmorency||95": {
   "dept": "95",
