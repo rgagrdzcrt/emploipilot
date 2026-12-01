@@ -103,7 +103,6 @@
   "min": null,
   "minAt": "2026-11-14"
  },
- "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -164,15 +163,6 @@
   "lon": 2.59397,
   "min": 67,
   "minAt": "2026-11-06"
- },
- "chanteloup-en-brie|77600|77": {
-  "dept": "77",
-  "km": 19.3,
-  "label": "Chanteloup-en-Brie",
-  "lat": 48.85986,
-  "lon": 2.74125,
-  "min": 92,
-  "minAt": "2026-11-28"
  },
  "charenton-le-pont||94": {
   "dept": "94",
@@ -600,6 +590,15 @@
   "lon": 2.40538,
   "min": 55,
   "minAt": "2026-11-14"
+ },
+ "le raincy||93": {
+  "dept": "93",
+  "km": 2.7,
+  "label": "Le Raincy",
+  "lat": 48.89595,
+  "lon": 2.51972,
+  "min": 30,
+  "minAt": "2026-12-01"
  },
  "les clayes-sous-bois||IDF": {
   "dept": "78",
@@ -1170,6 +1169,7 @@
   "min": 86,
   "minAt": "2026-11-12"
  },
+ "république||": {},
  "saint-cloud||92": {
   "km": 20.9,
   "label": "Saint-Cloud",
@@ -1318,15 +1318,6 @@
   "lon": 2.38699,
   "min": 90,
   "minAt": "2026-11-12"
- },
- "torcy||77": {
-  "dept": "77",
-  "km": 13.3,
-  "label": "Torcy",
-  "lat": 48.84628,
-  "lon": 2.64446,
-  "min": 77,
-  "minAt": "2026-11-29"
  },
  "tremblay-en-france||93": {
   "dept": "93",
