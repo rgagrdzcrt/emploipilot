@@ -43,14 +43,6 @@
   "min": 62,
   "minAt": "2026-11-14"
  },
- "aubervilliers||93": {
-  "km": 7.3,
-  "label": "Aubervilliers",
-  "lat": 48.91288,
-  "lon": 2.38617,
-  "min": 60,
-  "minAt": "2026-11-12"
- },
  "aulnay-sous-bois||93": {
   "km": 4.2,
   "label": "Aulnay-sous-Bois",
@@ -103,6 +95,7 @@
   "min": null,
   "minAt": "2026-11-14"
  },
+ "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -137,6 +130,15 @@
   "min": 74,
   "minAt": "2026-11-12"
  },
+ "cergy||95": {
+  "dept": "95",
+  "km": 35.6,
+  "label": "Cergy",
+  "lat": 49.04227,
+  "lon": 2.04555,
+  "min": 105,
+  "minAt": "2026-12-01"
+ },
  "cesson||77": {
   "dept": "77",
   "km": 38.8,
@@ -163,6 +165,15 @@
   "lon": 2.59397,
   "min": 67,
   "minAt": "2026-11-06"
+ },
+ "chanteloup-en-brie|77600|77": {
+  "dept": "77",
+  "km": 19.3,
+  "label": "Chanteloup-en-Brie",
+  "lat": 48.85986,
+  "lon": 2.74125,
+  "min": 92,
+  "minAt": "2026-12-01"
  },
  "charenton-le-pont||94": {
   "dept": "94",
@@ -768,15 +779,6 @@
   "min": 93,
   "minAt": "2026-11-14"
  },
- "montigny-lès-cormeilles||95": {
-  "dept": "95",
-  "km": 23.5,
-  "label": "Montigny-lès-Cormeilles",
-  "lat": 48.99333,
-  "lon": 2.19375,
-  "min": 93,
-  "minAt": "2026-11-22"
- },
  "montmorency||95": {
   "dept": "95",
   "km": 15.3,
@@ -1169,7 +1171,6 @@
   "min": 86,
   "minAt": "2026-11-12"
  },
- "république||": {},
  "saint-cloud||92": {
   "km": 20.9,
   "label": "Saint-Cloud",
