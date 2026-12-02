@@ -43,6 +43,15 @@
   "min": 62,
   "minAt": "2026-11-14"
  },
+ "aubergenville||IDF": {
+  "dept": "78",
+  "km": 46.7,
+  "label": "Aubergenville",
+  "lat": 48.95936,
+  "lon": 1.85126,
+  "min": 124,
+  "minAt": "2026-12-02"
+ },
  "aulnay-sous-bois||93": {
   "km": 4.2,
   "label": "Aulnay-sous-Bois",
@@ -86,6 +95,15 @@
   "min": 32,
   "minAt": "2026-11-14"
  },
+ "bobigny||93": {
+  "dept": "93",
+  "km": 3.1,
+  "label": "Bobigny",
+  "lat": 48.90736,
+  "lon": 2.44334,
+  "min": 32,
+  "minAt": "2026-12-02"
+ },
  "bondy||93": {
   "dept": "93",
   "km": 0.0,
@@ -95,7 +113,6 @@
   "min": null,
   "minAt": "2026-11-14"
  },
- "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -165,15 +182,6 @@
   "lon": 2.59397,
   "min": 67,
   "minAt": "2026-11-06"
- },
- "chanteloup-en-brie|77600|77": {
-  "dept": "77",
-  "km": 19.3,
-  "label": "Chanteloup-en-Brie",
-  "lat": 48.85986,
-  "lon": 2.74125,
-  "min": 92,
-  "minAt": "2026-12-01"
  },
  "charenton-le-pont||94": {
   "dept": "94",
@@ -461,6 +469,7 @@
   "min": 81,
   "minAt": "2026-11-12"
  },
+ "grands magasins||75": {},
  "hardricourt||IDF": {
   "dept": "78",
   "km": 44.6,
@@ -743,15 +752,6 @@
   "min": 145,
   "minAt": "2026-11-14"
  },
- "meaux||77": {
-  "dept": "77",
-  "km": 30.9,
-  "label": "Meaux",
-  "lat": 48.95942,
-  "lon": 2.90023,
-  "min": 93,
-  "minAt": "2026-11-23"
- },
  "meudon||92": {
   "dept": "92",
   "km": 21.5,
@@ -998,15 +998,6 @@
   "min": 60,
   "minAt": "2026-11-14"
  },
- "paris 18e arrondissement|75018|75": {
-  "dept": "75",
-  "km": 10.1,
-  "label": "Paris 18e Arrondissement",
-  "lat": 48.89205,
-  "lon": 2.34873,
-  "min": 49,
-  "minAt": "2026-11-16"
- },
  "paris 19e arrondissement|75019|75": {
   "dept": "75",
   "km": 7.4,
@@ -1095,6 +1086,15 @@
   "lon": 2.347,
   "min": 50,
   "minAt": "2026-11-12"
+ },
+ "pierrelaye||95": {
+  "dept": "95",
+  "km": 26.7,
+  "label": "Pierrelaye",
+  "lat": 49.01667,
+  "lon": 2.16232,
+  "min": 90,
+  "minAt": "2026-12-02"
  },
  "pontault-combault||77": {
   "dept": "77",
@@ -1206,6 +1206,15 @@
   "min": 84,
   "minAt": "2026-11-19"
  },
+ "saint-maur-des-fossés||94": {
+  "dept": "94",
+  "km": 11.5,
+  "label": "Saint-Maur-des-Fossés",
+  "lat": 48.79994,
+  "lon": 2.4918,
+  "min": 70,
+  "minAt": "2026-12-02"
+ },
  "saint-ouen-sur-seine||93": {
   "dept": "93",
   "km": 11.1,
@@ -1294,6 +1303,15 @@
   "lon": 2.3017,
   "min": 85,
   "minAt": "2026-11-17"
+ },
+ "sucy-en-brie||94": {
+  "dept": "94",
+  "km": 15.1,
+  "label": "Sucy-en-Brie",
+  "lat": 48.77067,
+  "lon": 2.5284,
+  "min": 77,
+  "minAt": "2026-12-02"
  },
  "suresnes||92": {
   "km": 19.9,
@@ -1471,6 +1489,7 @@
   "min": 49,
   "minAt": "2026-11-13"
  },
+ "vineuil||": {},
  "vitry-sur-seine||94": {
   "dept": "94",
   "km": 14.3,
