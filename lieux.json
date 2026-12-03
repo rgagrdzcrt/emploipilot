@@ -229,15 +229,6 @@
   "min": 81,
   "minAt": "2026-11-14"
  },
- "chessy|77700|77": {
-  "dept": "77",
-  "km": 20.7,
-  "label": "Chessy",
-  "lat": 48.87144,
-  "lon": 2.76478,
-  "min": 106,
-  "minAt": "2026-11-25"
- },
  "chessy||77": {
   "dept": "77",
   "km": 20.7,
@@ -428,15 +419,6 @@
   "min": 84,
   "minAt": "2026-11-26"
  },
- "gagny||93": {
-  "dept": "93",
-  "km": 5.0,
-  "label": "Gagny",
-  "lat": 48.88191,
-  "lon": 2.54565,
-  "min": 43,
-  "minAt": "2026-11-25"
- },
  "garches||92": {
   "dept": "92",
   "km": 22.6,
@@ -462,6 +444,15 @@
   "lon": 2.29423,
   "min": 75,
   "minAt": "2026-11-12"
+ },
+ "gentilly||94": {
+  "dept": "94",
+  "km": 14.6,
+  "label": "Gentilly",
+  "lat": 48.81232,
+  "lon": 2.34261,
+  "min": 65,
+  "minAt": "2026-12-03"
  },
  "gonesse||95": {
   "km": 9.3,
@@ -639,15 +630,6 @@
   "min": 118,
   "minAt": "2026-11-17"
  },
- "les pavillons-sous-bois||93": {
-  "dept": "93",
-  "km": 1.5,
-  "label": "Les Pavillons-sous-Bois",
-  "lat": 48.90679,
-  "lon": 2.50561,
-  "min": 15,
-  "minAt": "2026-11-25"
- },
  "levallois-perret||92": {
   "dept": "92",
   "km": 14.5,
@@ -734,15 +716,6 @@
   "lon": 2.5067,
   "min": 106,
   "minAt": "2026-11-12"
- },
- "marolles-en-brie|94440|94": {
-  "dept": "94",
-  "km": 19.3,
-  "label": "Marolles-en-Brie",
-  "lat": 48.7356,
-  "lon": 2.55326,
-  "min": 106,
-  "minAt": "2026-12-03"
  },
  "mauchamps||IDF": {
   "dept": "91",
@@ -972,6 +945,24 @@
   "min": 48,
   "minAt": "2026-11-17"
  },
+ "paris 11e arrondissement|75011|75": {
+  "dept": "75",
+  "km": 9.0,
+  "label": "Paris 11e Arrondissement",
+  "lat": 48.86016,
+  "lon": 2.38184,
+  "min": 57,
+  "minAt": "2026-12-03"
+ },
+ "paris 12e arrondissement|75012|75": {
+  "dept": "75",
+  "km": 9.3,
+  "label": "Paris 12e Arrondissement",
+  "lat": 48.83349,
+  "lon": 2.41541,
+  "min": 69,
+  "minAt": "2026-12-03"
+ },
  "paris 13e arrondissement|75013|75": {
   "dept": "75",
   "km": 12.0,
@@ -1079,6 +1070,15 @@
   "lon": 2.35684,
   "min": 58,
   "minAt": "2026-11-15"
+ },
+ "paris 5e arrondissement|75005|75": {
+  "dept": "75",
+  "km": 11.8,
+  "label": "Paris 5e Arrondissement",
+  "lat": 48.84528,
+  "lon": 2.35055,
+  "min": 60,
+  "minAt": "2026-12-03"
  },
  "paris 6e arrondissement|75006|75": {
   "dept": "75",
@@ -1199,7 +1199,6 @@
   "min": 86,
   "minAt": "2026-11-12"
  },
- "république||": {},
  "saint-cloud||92": {
   "km": 20.9,
   "label": "Saint-Cloud",
@@ -1216,6 +1215,15 @@
   "lon": 2.3615,
   "min": 57,
   "minAt": "2026-11-12"
+ },
+ "saint-leu-la-forêt||95": {
+  "dept": "95",
+  "km": 21.5,
+  "label": "Saint-Leu-la-Forêt",
+  "lat": 49.0133,
+  "lon": 2.24294,
+  "min": 80,
+  "minAt": "2026-12-03"
  },
  "saint-mard||77": {
   "dept": "77",
@@ -1358,15 +1366,6 @@
   "min": 90,
   "minAt": "2026-11-12"
  },
- "torcy||77": {
-  "dept": "77",
-  "km": 13.3,
-  "label": "Torcy",
-  "lat": 48.84628,
-  "lon": 2.64446,
-  "min": 77,
-  "minAt": "2026-12-03"
- },
  "tremblay-en-france||93": {
   "dept": "93",
   "km": 9.6,
@@ -1465,14 +1464,6 @@
   "lon": 2.42011,
   "min": 87,
   "minAt": "2026-11-13"
- },
- "villeneuve-saint-georges||94": {
-  "km": 18.5,
-  "label": "Villeneuve-Saint-Georges",
-  "lat": 48.73878,
-  "lon": 2.4497,
-  "min": 87,
-  "minAt": "2026-11-12"
  },
  "villeparisis||77": {
   "dept": "77",
