@@ -78,15 +78,6 @@
   "min": 79,
   "minAt": "2026-11-28"
  },
- "bagnolet||93": {
-  "dept": "93",
-  "km": 6.0,
-  "label": "Bagnolet",
-  "lat": 48.8676,
-  "lon": 2.42502,
-  "min": 50,
-  "minAt": "2026-12-04"
- },
  "bailly-romainvilliers|77700|77": {
   "dept": "77",
   "km": 24.9,
@@ -121,15 +112,6 @@
   "lon": 2.44334,
   "min": 32,
   "minAt": "2026-12-02"
- },
- "bois-colombes|92270|92": {
-  "dept": "92",
-  "km": 15.9,
-  "label": "Bois-Colombes",
-  "lat": 48.91533,
-  "lon": 2.26884,
-  "min": 59,
-  "minAt": "2026-12-04"
  },
  "boissy-saint-léger||94": {
   "dept": "94",
@@ -404,15 +386,6 @@
   "min": 78,
   "minAt": "2026-11-12"
  },
- "domont||95": {
-  "dept": "95",
-  "km": 18.0,
-  "label": "Domont",
-  "lat": 49.02871,
-  "lon": 2.32791,
-  "min": 83,
-  "minAt": "2026-11-25"
- },
  "drancy||93": {
   "km": 3.8,
   "label": "Drancy",
@@ -473,15 +446,6 @@
   "min": 84,
   "minAt": "2026-11-26"
  },
- "gagny||93": {
-  "dept": "93",
-  "km": 5.0,
-  "label": "Gagny",
-  "lat": 48.88191,
-  "lon": 2.54565,
-  "min": 44,
-  "minAt": "2026-12-04"
- },
  "garches||92": {
   "dept": "92",
   "km": 22.6,
@@ -524,15 +488,6 @@
   "lon": 2.45787,
   "min": 74,
   "minAt": "2026-11-12"
- },
- "gournay-sur-marne||93": {
-  "dept": "93",
-  "km": 8.2,
-  "label": "Gournay-sur-Marne",
-  "lat": 48.86071,
-  "lon": 2.57648,
-  "min": 56,
-  "minAt": "2026-12-04"
  },
  "goussainville||95": {
   "km": 13.9,
@@ -948,15 +903,6 @@
   "min": 58,
   "minAt": "2026-11-26"
  },
- "noisiel||77": {
-  "dept": "77",
-  "km": 11.9,
-  "label": "Noisiel",
-  "lat": 48.84729,
-  "lon": 2.6234,
-  "min": 64,
-  "minAt": "2026-11-19"
- },
  "noisy-le-grand||93": {
   "km": 8.6,
   "label": "Noisy-le-Grand",
@@ -1361,15 +1307,6 @@
   "min": 80,
   "minAt": "2026-12-04"
  },
- "santeny|94440|94": {
-  "dept": "94",
-  "km": 20.8,
-  "label": "Santeny",
-  "lat": 48.72565,
-  "lon": 2.57267,
-  "min": 115,
-  "minAt": "2026-11-25"
- },
  "sarcelles||95": {
   "dept": "95",
   "km": 12.3,
@@ -1574,15 +1511,6 @@
   "min": 51,
   "minAt": "2026-11-25"
  },
- "villepinte||93": {
-  "dept": "93",
-  "km": 6.8,
-  "label": "Villepinte",
-  "lat": 48.95651,
-  "lon": 2.53243,
-  "min": 61,
-  "minAt": "2026-11-14"
- },
  "villiers-sur-marne||94": {
   "dept": "94",
   "km": 9.6,
@@ -1636,14 +1564,5 @@
   "lon": 2.21978,
   "min": 121,
   "minAt": "2026-11-17"
- },
- "épinay-sur-seine||93": {
-  "dept": "93",
-  "km": 13.6,
-  "label": "Épinay-sur-Seine",
-  "lat": 48.95527,
-  "lon": 2.31691,
-  "min": 67,
-  "minAt": "2026-12-04"
  }
 }
