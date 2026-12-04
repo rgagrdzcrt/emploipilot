@@ -113,6 +113,15 @@
   "min": 32,
   "minAt": "2026-12-02"
  },
+ "bois-colombes|92270|92": {
+  "dept": "92",
+  "km": 15.9,
+  "label": "Bois-Colombes",
+  "lat": 48.91533,
+  "lon": 2.26884,
+  "min": 59,
+  "minAt": "2026-12-04"
+ },
  "boissy-saint-léger||94": {
   "dept": "94",
   "km": 17.1,
@@ -920,6 +929,15 @@
   "min": 36,
   "minAt": "2026-11-17"
  },
+ "oncy-sur-école||IDF": {
+  "dept": "91",
+  "km": 57.4,
+  "label": "Oncy-sur-École",
+  "lat": 48.38791,
+  "lon": 2.46674,
+  "min": null,
+  "minAt": "2026-12-04"
+ },
  "orly||94": {
   "km": 19.1,
   "label": "Orly",
@@ -1218,6 +1236,15 @@
   "minAt": "2026-11-12"
  },
  "république||": {},
+ "saint-brice-sous-forêt||95": {
+  "dept": "95",
+  "km": 14.7,
+  "label": "Saint-Brice-sous-Forêt",
+  "lat": 49.00169,
+  "lon": 2.35117,
+  "min": 87,
+  "minAt": "2026-12-04"
+ },
  "saint-cloud||92": {
   "km": 20.9,
   "label": "Saint-Cloud",
@@ -1421,6 +1448,15 @@
   "min": 83,
   "minAt": "2026-11-19"
  },
+ "vaucresson||92": {
+  "dept": "92",
+  "km": 24.6,
+  "label": "Vaucresson",
+  "lat": 48.84057,
+  "lon": 2.16348,
+  "min": 86,
+  "minAt": "2026-12-04"
+ },
  "vaujours||93": {
   "dept": "93",
   "km": 7.6,
@@ -1510,6 +1546,15 @@
   "lon": 2.61475,
   "min": 51,
   "minAt": "2026-11-25"
+ },
+ "villepinte||93": {
+  "dept": "93",
+  "km": 6.8,
+  "label": "Villepinte",
+  "lat": 48.95651,
+  "lon": 2.53243,
+  "min": 61,
+  "minAt": "2026-12-04"
  },
  "villiers-sur-marne||94": {
   "dept": "94",
