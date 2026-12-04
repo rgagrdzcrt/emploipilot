@@ -17,6 +17,15 @@
   "min": 70,
   "minAt": "2026-11-13"
  },
+ "antony|92160|92": {
+  "dept": "92",
+  "km": 21.8,
+  "label": "Antony",
+  "lat": 48.75102,
+  "lon": 2.29783,
+  "min": 72,
+  "minAt": "2026-12-04"
+ },
  "arcueil||94": {
   "dept": "94",
   "km": 15.6,
@@ -77,15 +86,6 @@
   "lon": 2.31012,
   "min": 79,
   "minAt": "2026-11-28"
- },
- "bailly-romainvilliers|77700|77": {
-  "dept": "77",
-  "km": 24.9,
-  "label": "Bailly-Romainvilliers",
-  "lat": 48.84898,
-  "lon": 2.81517,
-  "min": 86,
-  "minAt": "2026-11-20"
  },
  "bezons||95": {
   "km": 19.9,
@@ -165,15 +165,6 @@
   "lon": 2.61659,
   "min": 118,
   "minAt": "2026-11-23"
- },
- "bussy-saint-georges||77": {
-  "dept": "77",
-  "km": 18.3,
-  "label": "Bussy-Saint-Georges",
-  "lat": 48.83944,
-  "lon": 2.71534,
-  "min": 74,
-  "minAt": "2026-11-12"
  },
  "cachan||94": {
   "dept": "94",
@@ -630,6 +621,15 @@
   "min": 96,
   "minAt": "2026-11-16"
  },
+ "le plessis-trévise||94": {
+  "dept": "94",
+  "km": 12.3,
+  "label": "Le Plessis-Trévise",
+  "lat": 48.81014,
+  "lon": 2.57623,
+  "min": 68,
+  "minAt": "2026-12-04"
+ },
  "le pré-saint-gervais||93": {
   "dept": "93",
   "km": 6.2,
@@ -789,15 +789,6 @@
   "min": 93,
   "minAt": "2026-12-03"
  },
- "moisselles||95": {
-  "dept": "95",
-  "km": 19.1,
-  "label": "Moisselles",
-  "lat": 49.04677,
-  "lon": 2.34056,
-  "min": 93,
-  "minAt": "2026-11-14"
- },
  "montmorency||95": {
   "dept": "95",
   "km": 15.3,
@@ -894,6 +885,15 @@
   "lon": 2.50964,
   "min": 52,
   "minAt": "2026-11-28"
+ },
+ "neuilly-sur-marne||93": {
+  "dept": "93",
+  "km": 5.8,
+  "label": "Neuilly-sur-Marne",
+  "lat": 48.8649,
+  "lon": 2.53737,
+  "min": 56,
+  "minAt": "2026-12-04"
  },
  "neuilly-sur-seine||92": {
   "km": 16.2,
@@ -1236,15 +1236,6 @@
   "minAt": "2026-11-12"
  },
  "république||": {},
- "saint-brice-sous-forêt||95": {
-  "dept": "95",
-  "km": 14.7,
-  "label": "Saint-Brice-sous-Forêt",
-  "lat": 49.00169,
-  "lon": 2.35117,
-  "min": 87,
-  "minAt": "2026-12-04"
- },
  "saint-cloud||92": {
   "km": 20.9,
   "label": "Saint-Cloud",
@@ -1253,7 +1244,6 @@
   "min": 76,
   "minAt": "2026-11-13"
  },
- "saint-denis-sud||93": {},
  "saint-denis||93": {
   "km": 9.8,
   "label": "Saint-Denis",
@@ -1600,6 +1590,15 @@
   "lon": 2.76449,
   "min": 132,
   "minAt": "2026-11-17"
+ },
+ "vémars|95470|95": {
+  "dept": "95",
+  "km": 19.4,
+  "label": "Vémars",
+  "lat": 49.06907,
+  "lon": 2.57029,
+  "min": 88,
+  "minAt": "2026-12-04"
  },
  "égly||IDF": {
   "dept": "91",
