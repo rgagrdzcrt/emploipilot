@@ -44,14 +44,6 @@
   "min": 68,
   "minAt": "2026-11-14"
  },
- "argenteuil||95": {
-  "km": 18.0,
-  "label": "Argenteuil",
-  "lat": 48.94846,
-  "lon": 2.2482,
-  "min": 70,
-  "minAt": "2026-11-15"
- },
  "asnières-sur-seine||92": {
   "dept": "92",
   "km": 14.2,
@@ -122,6 +114,15 @@
   "min": 32,
   "minAt": "2026-12-02"
  },
+ "bois-colombes|92270|92": {
+  "dept": "92",
+  "km": 15.9,
+  "label": "Bois-Colombes",
+  "lat": 48.91533,
+  "lon": 2.26884,
+  "min": 59,
+  "minAt": "2026-12-05"
+ },
  "boissy-saint-léger||94": {
   "dept": "94",
   "km": 17.1,
@@ -155,15 +156,6 @@
   "lon": 2.2432,
   "min": 77,
   "minAt": "2026-11-12"
- },
- "bry-sur-marne||94": {
-  "dept": "94",
-  "km": 7.7,
-  "label": "Bry-sur-Marne",
-  "lat": 48.83925,
-  "lon": 2.52319,
-  "min": 62,
-  "minAt": "2026-12-05"
  },
  "cachan||94": {
   "dept": "94",
@@ -673,6 +665,15 @@
   "min": 75,
   "minAt": "2026-11-16"
  },
+ "maisons-alfort||94": {
+  "dept": "94",
+  "km": 11.8,
+  "label": "Maisons-Alfort",
+  "lat": 48.80168,
+  "lon": 2.44032,
+  "min": 78,
+  "minAt": "2026-12-05"
+ },
  "maisons-laffitte||IDF": {
   "dept": "78",
   "km": 25.0,
@@ -751,6 +752,15 @@
   "lon": 2.34056,
   "min": 93,
   "minAt": "2026-12-03"
+ },
+ "moissy-cramayel||77": {
+  "dept": "77",
+  "km": 31.9,
+  "label": "Moissy-Cramayel",
+  "lat": 48.62572,
+  "lon": 2.59148,
+  "min": 122,
+  "minAt": "2026-12-05"
  },
  "montmorency||95": {
   "dept": "95",
@@ -1490,6 +1500,15 @@
   "lon": 2.61475,
   "min": 51,
   "minAt": "2026-11-25"
+ },
+ "villepinte||93": {
+  "dept": "93",
+  "km": 6.8,
+  "label": "Villepinte",
+  "lat": 48.95651,
+  "lon": 2.53243,
+  "min": 61,
+  "minAt": "2026-12-05"
  },
  "villiers-sur-marne||94": {
   "dept": "94",
