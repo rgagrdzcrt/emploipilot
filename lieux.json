@@ -26,6 +26,15 @@
   "min": 72,
   "minAt": "2026-12-04"
  },
+ "antony||92": {
+  "dept": "92",
+  "km": 21.8,
+  "label": "Antony",
+  "lat": 48.75102,
+  "lon": 2.29783,
+  "min": 72,
+  "minAt": "2026-12-05"
+ },
  "arcueil||94": {
   "dept": "94",
   "km": 15.6,
@@ -131,7 +140,6 @@
   "min": null,
   "minAt": "2026-11-14"
  },
- "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -147,15 +155,6 @@
   "lon": 2.2432,
   "min": 77,
   "minAt": "2026-11-12"
- },
- "brie-comte-robert||77": {
-  "dept": "77",
-  "km": 25.7,
-  "label": "Brie-Comte-Robert",
-  "lat": 48.68978,
-  "lon": 2.61659,
-  "min": 118,
-  "minAt": "2026-11-23"
  },
  "bry-sur-marne||94": {
   "dept": "94",
@@ -237,15 +236,6 @@
   "lon": 2.5415,
   "min": 81,
   "minAt": "2026-11-14"
- },
- "chessy|77700|77": {
-  "dept": "77",
-  "km": 20.7,
-  "label": "Chessy",
-  "lat": 48.87144,
-  "lon": 2.76478,
-  "min": 106,
-  "minAt": "2026-12-05"
  },
  "chessy||77": {
   "dept": "77",
@@ -524,6 +514,15 @@
   "min": 77,
   "minAt": "2026-11-16"
  },
+ "joinville-le-pont||94": {
+  "dept": "94",
+  "km": 9.3,
+  "label": "Joinville-le-Pont",
+  "lat": 48.82033,
+  "lon": 2.47193,
+  "min": 65,
+  "minAt": "2026-12-05"
+ },
  "la courneuve||93": {
   "km": 6.9,
   "label": "La Courneuve",
@@ -674,15 +673,6 @@
   "min": 75,
   "minAt": "2026-11-16"
  },
- "maisons-alfort||94": {
-  "dept": "94",
-  "km": 11.8,
-  "label": "Maisons-Alfort",
-  "lat": 48.80168,
-  "lon": 2.44032,
-  "min": 78,
-  "minAt": "2026-11-12"
- },
  "maisons-laffitte||IDF": {
   "dept": "78",
   "km": 25.0,
@@ -708,15 +698,6 @@
   "lon": 1.87329,
   "min": 120,
   "minAt": "2026-11-19"
- },
- "mareuil-lès-meaux||77": {
-  "dept": "77",
-  "km": 28.1,
-  "label": "Mareuil-lès-Meaux",
-  "lat": 48.92726,
-  "lon": 2.86788,
-  "min": 108,
-  "minAt": "2026-11-21"
  },
  "marly-la-ville||95": {
   "km": 19.7,
@@ -893,6 +874,15 @@
   "lon": 2.48091,
   "min": 58,
   "minAt": "2026-11-26"
+ },
+ "noisiel||77": {
+  "dept": "77",
+  "km": 11.9,
+  "label": "Noisiel",
+  "lat": 48.84729,
+  "lon": 2.6234,
+  "min": 65,
+  "minAt": "2026-12-05"
  },
  "noisy-le-grand||93": {
   "km": 8.6,
@@ -1243,15 +1233,6 @@
   "min": 80,
   "minAt": "2026-12-03"
  },
- "saint-mard||77": {
-  "dept": "77",
-  "km": 21.2,
-  "label": "Saint-Mard",
-  "lat": 49.0372,
-  "lon": 2.69192,
-  "min": 84,
-  "minAt": "2026-11-27"
- },
  "saint-mard||IDF": {
   "dept": "77",
   "km": 21.2,
@@ -1288,14 +1269,14 @@
   "min": 56,
   "minAt": "2026-11-12"
  },
- "saint-thibault-des-vignes|77400|77": {
-  "dept": "77",
-  "km": 14.8,
-  "label": "Saint-Thibault-des-Vignes",
-  "lat": 48.86172,
-  "lon": 2.67667,
-  "min": 76,
-  "minAt": "2026-11-16"
+ "sannois||95": {
+  "dept": "95",
+  "km": 18.6,
+  "label": "Sannois",
+  "lat": 48.97352,
+  "lon": 2.25369,
+  "min": 80,
+  "minAt": "2026-12-05"
  },
  "sarcelles||95": {
   "dept": "95",
@@ -1509,15 +1490,6 @@
   "lon": 2.61475,
   "min": 51,
   "minAt": "2026-11-25"
- },
- "villepinte||93": {
-  "dept": "93",
-  "km": 6.8,
-  "label": "Villepinte",
-  "lat": 48.95651,
-  "lon": 2.53243,
-  "min": 61,
-  "minAt": "2026-12-04"
  },
  "villiers-sur-marne||94": {
   "dept": "94",
