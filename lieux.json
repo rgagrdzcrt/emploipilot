@@ -35,6 +35,15 @@
   "min": 68,
   "minAt": "2026-11-14"
  },
+ "argenteuil||95": {
+  "dept": "95",
+  "km": 18.0,
+  "label": "Argenteuil",
+  "lat": 48.94846,
+  "lon": 2.2482,
+  "min": 71,
+  "minAt": "2026-12-06"
+ },
  "asnières-sur-seine||92": {
   "dept": "92",
   "km": 14.2,
@@ -114,14 +123,14 @@
   "min": 32,
   "minAt": "2026-12-02"
  },
- "boissy-saint-léger||94": {
-  "dept": "94",
-  "km": 17.1,
-  "label": "Boissy-Saint-Léger",
-  "lat": 48.75128,
-  "lon": 2.52001,
-  "min": 93,
-  "minAt": "2026-12-04"
+ "bois-colombes|92270|92": {
+  "dept": "92",
+  "km": 15.9,
+  "label": "Bois-Colombes",
+  "lat": 48.91533,
+  "lon": 2.26884,
+  "min": 59,
+  "minAt": "2026-12-06"
  },
  "bondy||93": {
   "dept": "93",
@@ -194,6 +203,15 @@
   "min": 67,
   "minAt": "2026-11-06"
  },
+ "chanteloup-en-brie|77600|77": {
+  "dept": "77",
+  "km": 19.3,
+  "label": "Chanteloup-en-Brie",
+  "lat": 48.85986,
+  "lon": 2.74125,
+  "min": 92,
+  "minAt": "2026-12-06"
+ },
  "charenton-le-pont||94": {
   "dept": "94",
   "km": 10.5,
@@ -247,15 +265,6 @@
   "lon": 2.76478,
   "min": 106,
   "minAt": "2026-12-06"
- },
- "chessy||77": {
-  "dept": "77",
-  "km": 20.7,
-  "label": "Chessy",
-  "lat": 48.87144,
-  "lon": 2.76478,
-  "min": 106,
-  "minAt": "2026-11-14"
  },
  "châtillon||92": {
   "km": 18.3,
@@ -378,6 +387,15 @@
   "min": 78,
   "minAt": "2026-11-12"
  },
+ "deuil-la-barre||95": {
+  "dept": "95",
+  "km": 13.6,
+  "label": "Deuil-la-Barre",
+  "lat": 48.97008,
+  "lon": 2.32848,
+  "min": 72,
+  "minAt": "2026-12-06"
+ },
  "drancy||93": {
   "km": 3.8,
   "label": "Drancy",
@@ -420,6 +438,15 @@
   "lon": 2.47351,
   "min": 56,
   "minAt": "2026-11-12"
+ },
+ "fosses||95": {
+  "dept": "95",
+  "km": 21.8,
+  "label": "Fosses",
+  "lat": 49.09881,
+  "lon": 2.50543,
+  "min": 102,
+  "minAt": "2026-12-06"
  },
  "franconville||95": {
   "km": 21.3,
@@ -543,6 +570,15 @@
   "min": 65,
   "minAt": "2026-12-05"
  },
+ "l'haÿ-les-roses||94": {
+  "dept": "94",
+  "km": 17.6,
+  "label": "L'Haÿ-les-Roses",
+  "lat": 48.77685,
+  "lon": 2.34199,
+  "min": 84,
+  "minAt": "2026-12-06"
+ },
  "la courneuve||93": {
   "km": 6.9,
   "label": "La Courneuve",
@@ -568,15 +604,6 @@
   "lon": 2.24441,
   "min": 64,
   "minAt": "2026-11-14"
- },
- "lagny-sur-marne||77": {
-  "dept": "77",
-  "km": 16.5,
-  "label": "Lagny-sur-Marne",
-  "lat": 48.87388,
-  "lon": 2.70579,
-  "min": 76,
-  "minAt": "2026-11-15"
  },
  "le blanc-mesnil||93": {
   "dept": "93",
@@ -604,6 +631,15 @@
   "lon": 2.35582,
   "min": 72,
   "minAt": "2026-11-28"
+ },
+ "le mesnil-amelot||77": {
+  "dept": "77",
+  "km": 15.1,
+  "label": "Le Mesnil-Amelot",
+  "lat": 49.0196,
+  "lon": 2.59354,
+  "min": 77,
+  "minAt": "2026-12-06"
  },
  "le plessis-robinson||92": {
   "km": 21.3,
@@ -1000,15 +1036,6 @@
   "min": 66,
   "minAt": "2026-11-12"
  },
- "paris 14e arrondissement|75014|75": {
-  "dept": "75",
-  "km": 14.4,
-  "label": "Paris 14e Arrondissement",
-  "lat": 48.83011,
-  "lon": 2.32303,
-  "min": 66,
-  "minAt": "2026-12-06"
- },
  "paris 15e arrondissement|75015|75": {
   "dept": "75",
   "km": 15.5,
@@ -1378,15 +1405,6 @@
   "min": 85,
   "minAt": "2026-11-17"
  },
- "sucy-en-brie|94370|94": {
-  "dept": "94",
-  "km": 15.1,
-  "label": "Sucy-en-Brie",
-  "lat": 48.77067,
-  "lon": 2.5284,
-  "min": 77,
-  "minAt": "2026-12-06"
- },
  "sucy-en-brie||94": {
   "dept": "94",
   "km": 15.1,
@@ -1438,6 +1456,15 @@
   "lon": 2.55497,
   "min": 70,
   "minAt": "2026-11-12"
+ },
+ "valenton||94": {
+  "dept": "94",
+  "km": 17.3,
+  "label": "Valenton",
+  "lat": 48.74932,
+  "lon": 2.45916,
+  "min": 88,
+  "minAt": "2026-12-06"
  },
  "vanves||92": {
   "dept": "92",
@@ -1609,6 +1636,15 @@
   "lon": 2.76449,
   "min": 132,
   "minAt": "2026-11-17"
+ },
+ "vémars|95470|95": {
+  "dept": "95",
+  "km": 19.4,
+  "label": "Vémars",
+  "lat": 49.06907,
+  "lon": 2.57029,
+  "min": 88,
+  "minAt": "2026-12-06"
  },
  "égly||IDF": {
   "dept": "91",
