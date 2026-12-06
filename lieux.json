@@ -1,13 +1,4 @@
 {
- "ablon-sur-seine||94": {
-  "dept": "94",
-  "km": 20.4,
-  "label": "Ablon-sur-Seine",
-  "lat": 48.7247,
-  "lon": 2.42285,
-  "min": 84,
-  "minAt": "2026-11-27"
- },
  "alfortville||94": {
   "dept": "94",
   "km": 12.7,
@@ -43,6 +34,15 @@
   "lon": 2.33347,
   "min": 68,
   "minAt": "2026-11-14"
+ },
+ "argenteuil||95": {
+  "dept": "95",
+  "km": 18.0,
+  "label": "Argenteuil",
+  "lat": 48.94846,
+  "lon": 2.2482,
+  "min": 71,
+  "minAt": "2026-12-06"
  },
  "asnières-sur-seine||92": {
   "dept": "92",
@@ -87,6 +87,24 @@
   "lon": 2.31012,
   "min": 79,
   "minAt": "2026-11-28"
+ },
+ "bagnolet||93": {
+  "dept": "93",
+  "km": 6.0,
+  "label": "Bagnolet",
+  "lat": 48.8676,
+  "lon": 2.42502,
+  "min": 50,
+  "minAt": "2026-12-06"
+ },
+ "bessancourt||95": {
+  "dept": "95",
+  "km": 25.1,
+  "label": "Bessancourt",
+  "lat": 49.03776,
+  "lon": 2.20789,
+  "min": 89,
+  "minAt": "2026-12-06"
  },
  "bezons||95": {
   "km": 19.9,
@@ -157,6 +175,15 @@
   "lon": 2.2432,
   "min": 77,
   "minAt": "2026-11-12"
+ },
+ "bussy-saint-georges||77": {
+  "dept": "77",
+  "km": 18.3,
+  "label": "Bussy-Saint-Georges",
+  "lat": 48.83944,
+  "lon": 2.71534,
+  "min": 74,
+  "minAt": "2026-12-06"
  },
  "cachan||94": {
   "dept": "94",
@@ -238,6 +265,15 @@
   "lon": 2.5415,
   "min": 81,
   "minAt": "2026-11-14"
+ },
+ "chessy|77700|77": {
+  "dept": "77",
+  "km": 20.7,
+  "label": "Chessy",
+  "lat": 48.87144,
+  "lon": 2.76478,
+  "min": 106,
+  "minAt": "2026-12-06"
  },
  "chessy||77": {
   "dept": "77",
@@ -462,6 +498,15 @@
   "lon": 2.45787,
   "min": 74,
   "minAt": "2026-11-12"
+ },
+ "gournay-sur-marne||93": {
+  "dept": "93",
+  "km": 8.2,
+  "label": "Gournay-sur-Marne",
+  "lat": 48.86071,
+  "lon": 2.57648,
+  "min": 56,
+  "minAt": "2026-12-06"
  },
  "goussainville||95": {
   "km": 13.9,
@@ -912,6 +957,15 @@
   "min": 51,
   "minAt": "2026-11-12"
  },
+ "noisy-le-sec||93": {
+  "dept": "93",
+  "km": 2.5,
+  "label": "Noisy-le-Sec",
+  "lat": 48.89149,
+  "lon": 2.45675,
+  "min": 36,
+  "minAt": "2026-12-06"
+ },
  "oncy-sur-école||IDF": {
   "dept": "91",
   "km": 57.4,
@@ -1298,6 +1352,15 @@
   "min": 80,
   "minAt": "2026-12-05"
  },
+ "santeny|94440|94": {
+  "dept": "94",
+  "km": 20.8,
+  "label": "Santeny",
+  "lat": 48.72565,
+  "lon": 2.57267,
+  "min": 115,
+  "minAt": "2026-12-06"
+ },
  "sarcelles||95": {
   "dept": "95",
   "km": 12.3,
@@ -1493,6 +1556,15 @@
   "min": 87,
   "minAt": "2026-11-13"
  },
+ "villeneuve-saint-georges||94": {
+  "dept": "94",
+  "km": 18.5,
+  "label": "Villeneuve-Saint-Georges",
+  "lat": 48.73878,
+  "lon": 2.4497,
+  "min": 87,
+  "minAt": "2026-12-06"
+ },
  "villeparisis||77": {
   "dept": "77",
   "km": 10.4,
@@ -1564,5 +1636,14 @@
   "lon": 2.21978,
   "min": 121,
   "minAt": "2026-11-17"
+ },
+ "épinay-sur-seine||93": {
+  "dept": "93",
+  "km": 13.6,
+  "label": "Épinay-sur-Seine",
+  "lat": 48.95527,
+  "lon": 2.31691,
+  "min": 67,
+  "minAt": "2026-12-06"
  }
 }
