@@ -70,15 +70,6 @@
   "min": 50,
   "minAt": "2026-11-12"
  },
- "bagneux||92": {
-  "dept": "92",
-  "km": 17.4,
-  "label": "Bagneux",
-  "lat": 48.79774,
-  "lon": 2.31012,
-  "min": 79,
-  "minAt": "2026-11-28"
- },
  "bagnolet||93": {
   "dept": "93",
   "km": 6.0,
@@ -122,15 +113,6 @@
   "lon": 2.44334,
   "min": 32,
   "minAt": "2026-12-02"
- },
- "bois-colombes|92270|92": {
-  "dept": "92",
-  "km": 15.9,
-  "label": "Bois-Colombes",
-  "lat": 48.91533,
-  "lon": 2.26884,
-  "min": 59,
-  "minAt": "2026-12-05"
  },
  "boissy-saint-léger||94": {
   "dept": "94",
@@ -711,6 +693,15 @@
   "min": 75,
   "minAt": "2026-11-16"
  },
+ "maisons-alfort||94": {
+  "dept": "94",
+  "km": 11.8,
+  "label": "Maisons-Alfort",
+  "lat": 48.80168,
+  "lon": 2.44032,
+  "min": 78,
+  "minAt": "2026-12-06"
+ },
  "maisons-laffitte||IDF": {
   "dept": "78",
   "km": 25.0,
@@ -887,15 +878,6 @@
   "min": 151,
   "minAt": "2026-11-16"
  },
- "neuilly-plaisance||93": {
-  "dept": "93",
-  "km": 4.7,
-  "label": "Neuilly-Plaisance",
-  "lat": 48.86467,
-  "lon": 2.50964,
-  "min": 52,
-  "minAt": "2026-11-28"
- },
  "neuilly-sur-marne||93": {
   "dept": "93",
   "km": 5.8,
@@ -1017,6 +999,15 @@
   "lon": 2.365,
   "min": 66,
   "minAt": "2026-11-12"
+ },
+ "paris 14e arrondissement|75014|75": {
+  "dept": "75",
+  "km": 14.4,
+  "label": "Paris 14e Arrondissement",
+  "lat": 48.83011,
+  "lon": 2.32303,
+  "min": 66,
+  "minAt": "2026-12-06"
  },
  "paris 15e arrondissement|75015|75": {
   "dept": "75",
@@ -1271,6 +1262,15 @@
   "min": 80,
   "minAt": "2026-12-03"
  },
+ "saint-mandé||94": {
+  "dept": "94",
+  "km": 8.4,
+  "label": "Saint-Mandé",
+  "lat": 48.84153,
+  "lon": 2.41944,
+  "min": 66,
+  "minAt": "2026-12-06"
+ },
  "saint-mard||IDF": {
   "dept": "77",
   "km": 21.2,
@@ -1306,6 +1306,15 @@
   "lon": 2.3334,
   "min": 56,
   "minAt": "2026-11-12"
+ },
+ "saint-thibault-des-vignes|77400|77": {
+  "dept": "77",
+  "km": 14.8,
+  "label": "Saint-Thibault-des-Vignes",
+  "lat": 48.86172,
+  "lon": 2.67667,
+  "min": 76,
+  "minAt": "2026-12-06"
  },
  "sannois||95": {
   "dept": "95",
@@ -1368,6 +1377,15 @@
   "lon": 2.3017,
   "min": 85,
   "minAt": "2026-11-17"
+ },
+ "sucy-en-brie|94370|94": {
+  "dept": "94",
+  "km": 15.1,
+  "label": "Sucy-en-Brie",
+  "lat": 48.77067,
+  "lon": 2.5284,
+  "min": 77,
+  "minAt": "2026-12-06"
  },
  "sucy-en-brie||94": {
   "dept": "94",
