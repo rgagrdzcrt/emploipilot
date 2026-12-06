@@ -35,15 +35,6 @@
   "min": 68,
   "minAt": "2026-11-14"
  },
- "argenteuil||95": {
-  "dept": "95",
-  "km": 18.0,
-  "label": "Argenteuil",
-  "lat": 48.94846,
-  "lon": 2.2482,
-  "min": 71,
-  "minAt": "2026-12-06"
- },
  "asnières-sur-seine||92": {
   "dept": "92",
   "km": 14.2,
@@ -176,6 +167,15 @@
   "min": 77,
   "minAt": "2026-11-12"
  },
+ "bry-sur-marne||94": {
+  "dept": "94",
+  "km": 7.7,
+  "label": "Bry-sur-Marne",
+  "lat": 48.83925,
+  "lon": 2.52319,
+  "min": 62,
+  "minAt": "2026-12-06"
+ },
  "bussy-saint-georges||77": {
   "dept": "77",
   "km": 18.3,
@@ -211,15 +211,6 @@
   "lon": 2.59397,
   "min": 67,
   "minAt": "2026-11-06"
- },
- "chanteloup-en-brie|77600|77": {
-  "dept": "77",
-  "km": 19.3,
-  "label": "Chanteloup-en-Brie",
-  "lat": 48.85986,
-  "lon": 2.74125,
-  "min": 92,
-  "minAt": "2026-12-05"
  },
  "charenton-le-pont||94": {
   "dept": "94",
@@ -720,15 +711,6 @@
   "min": 75,
   "minAt": "2026-11-16"
  },
- "maisons-alfort||94": {
-  "dept": "94",
-  "km": 11.8,
-  "label": "Maisons-Alfort",
-  "lat": 48.80168,
-  "lon": 2.44032,
-  "min": 78,
-  "minAt": "2026-12-05"
- },
  "maisons-laffitte||IDF": {
   "dept": "78",
   "km": 25.0,
@@ -1036,15 +1018,6 @@
   "min": 66,
   "minAt": "2026-11-12"
  },
- "paris 14e arrondissement|75014|75": {
-  "dept": "75",
-  "km": 14.4,
-  "label": "Paris 14e Arrondissement",
-  "lat": 48.83011,
-  "lon": 2.32303,
-  "min": 66,
-  "minAt": "2026-11-12"
- },
  "paris 15e arrondissement|75015|75": {
   "dept": "75",
   "km": 15.5,
@@ -1333,15 +1306,6 @@
   "lon": 2.3334,
   "min": 56,
   "minAt": "2026-11-12"
- },
- "saint-thibault-des-vignes|77400|77": {
-  "dept": "77",
-  "km": 14.8,
-  "label": "Saint-Thibault-des-Vignes",
-  "lat": 48.86172,
-  "lon": 2.67667,
-  "min": 76,
-  "minAt": "2026-12-05"
  },
  "sannois||95": {
   "dept": "95",
