@@ -79,6 +79,15 @@
   "min": 50,
   "minAt": "2026-12-06"
  },
+ "bailly-romainvilliers|77700|77": {
+  "dept": "77",
+  "km": 24.9,
+  "label": "Bailly-Romainvilliers",
+  "lat": 48.84898,
+  "lon": 2.81517,
+  "min": 87,
+  "minAt": "2026-12-07"
+ },
  "bessancourt||95": {
   "dept": "95",
   "km": 25.1,
@@ -105,6 +114,15 @@
   "lon": 2.44334,
   "min": 32,
   "minAt": "2026-12-02"
+ },
+ "bois-colombes||92": {
+  "dept": "92",
+  "km": 15.9,
+  "label": "Bois-Colombes",
+  "lat": 48.91533,
+  "lon": 2.26884,
+  "min": 59,
+  "minAt": "2026-12-07"
  },
  "bondy||93": {
   "dept": "93",
@@ -220,6 +238,15 @@
   "lon": 2.5415,
   "min": 81,
   "minAt": "2026-11-14"
+ },
+ "chevilly-larue||94": {
+  "dept": "94",
+  "km": 18.1,
+  "label": "Chevilly-Larue",
+  "lat": 48.76752,
+  "lon": 2.35088,
+  "min": 90,
+  "minAt": "2026-12-07"
  },
  "châtillon||92": {
   "km": 18.3,
@@ -560,6 +587,15 @@
   "min": 72,
   "minAt": "2026-11-28"
  },
+ "le mesnil-amelot||77": {
+  "dept": "77",
+  "km": 15.1,
+  "label": "Le Mesnil-Amelot",
+  "lat": 49.0196,
+  "lon": 2.59354,
+  "min": 77,
+  "minAt": "2026-12-07"
+ },
  "le plessis-robinson||92": {
   "km": 21.3,
   "label": "Le Plessis-Robinson",
@@ -673,6 +709,7 @@
   "min": 106,
   "minAt": "2026-11-12"
  },
+ "marne-la-vallée||77": {},
  "marolles-en-brie|94440|94": {
   "dept": "94",
   "km": 19.3,
@@ -727,14 +764,14 @@
   "min": 122,
   "minAt": "2026-12-05"
  },
- "montmorency||95": {
+ "montmagny||95": {
   "dept": "95",
-  "km": 15.3,
-  "label": "Montmorency",
-  "lat": 48.9894,
-  "lon": 2.32199,
-  "min": 84,
-  "minAt": "2026-11-28"
+  "km": 12.4,
+  "label": "Montmagny",
+  "lat": 48.96767,
+  "lon": 2.34704,
+  "min": 79,
+  "minAt": "2026-12-07"
  },
  "montreuil||93": {
   "km": 5.2,
@@ -1165,14 +1202,6 @@
   "minAt": "2026-11-12"
  },
  "république||": {},
- "saint-cloud||92": {
-  "km": 20.9,
-  "label": "Saint-Cloud",
-  "lat": 48.85059,
-  "lon": 2.21125,
-  "min": 76,
-  "minAt": "2026-11-13"
- },
  "saint-denis||93": {
   "km": 9.8,
   "label": "Saint-Denis",
@@ -1288,15 +1317,6 @@
   "min": 85,
   "minAt": "2026-11-17"
  },
- "sucy-en-brie|94370|94": {
-  "dept": "94",
-  "km": 15.1,
-  "label": "Sucy-en-Brie",
-  "lat": 48.77067,
-  "lon": 2.5284,
-  "min": 77,
-  "minAt": "2026-12-07"
- },
  "sucy-en-brie||94": {
   "dept": "94",
   "km": 15.1,
@@ -1367,6 +1387,15 @@
   "min": 83,
   "minAt": "2026-11-19"
  },
+ "varennes-sur-seine||IDF": {
+  "dept": "77",
+  "km": 67.3,
+  "label": "Varennes-sur-Seine",
+  "lat": 48.37832,
+  "lon": 2.9389,
+  "min": 134,
+  "minAt": "2026-12-07"
+ },
  "vaucresson||92": {
   "dept": "92",
   "km": 24.6,
@@ -1411,15 +1440,6 @@
   "lon": 2.23543,
   "min": 98,
   "minAt": "2026-11-19"
- },
- "villecresnes||94": {
-  "dept": "94",
-  "km": 20.7,
-  "label": "Villecresnes",
-  "lat": 48.72004,
-  "lon": 2.5296,
-  "min": 103,
-  "minAt": "2026-11-29"
  },
  "villejuif||94": {
   "dept": "94",
