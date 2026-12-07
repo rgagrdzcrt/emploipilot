@@ -115,7 +115,6 @@
   "min": null,
   "minAt": "2026-11-14"
  },
- "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -221,15 +220,6 @@
   "lon": 2.5415,
   "min": 81,
   "minAt": "2026-11-14"
- },
- "chessy|77700|77": {
-  "dept": "77",
-  "km": 20.7,
-  "label": "Chessy",
-  "lat": 48.87144,
-  "lon": 2.76478,
-  "min": 106,
-  "minAt": "2026-12-06"
  },
  "châtillon||92": {
   "km": 18.3,
@@ -394,15 +384,6 @@
   "lon": 2.47351,
   "min": 56,
   "minAt": "2026-11-12"
- },
- "fosses||95": {
-  "dept": "95",
-  "km": 21.8,
-  "label": "Fosses",
-  "lat": 49.09881,
-  "lon": 2.50543,
-  "min": 102,
-  "minAt": "2026-12-06"
  },
  "franconville||95": {
   "km": 21.3,
@@ -1306,6 +1287,15 @@
   "lon": 2.3017,
   "min": 85,
   "minAt": "2026-11-17"
+ },
+ "sucy-en-brie|94370|94": {
+  "dept": "94",
+  "km": 15.1,
+  "label": "Sucy-en-Brie",
+  "lat": 48.77067,
+  "lon": 2.5284,
+  "min": 77,
+  "minAt": "2026-12-07"
  },
  "sucy-en-brie||94": {
   "dept": "94",
