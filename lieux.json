@@ -35,15 +35,6 @@
   "min": 68,
   "minAt": "2026-11-14"
  },
- "argenteuil||95": {
-  "dept": "95",
-  "km": 18.0,
-  "label": "Argenteuil",
-  "lat": 48.94846,
-  "lon": 2.2482,
-  "min": 71,
-  "minAt": "2026-12-06"
- },
  "asnières-sur-seine||92": {
   "dept": "92",
   "km": 14.2,
@@ -97,14 +88,6 @@
   "min": 89,
   "minAt": "2026-12-06"
  },
- "bezons||95": {
-  "km": 19.9,
-  "label": "Bezons",
-  "lat": 48.92713,
-  "lon": 2.21488,
-  "min": 71,
-  "minAt": "2026-11-12"
- },
  "bobigny|93000|93": {
   "dept": "93",
   "km": 3.1,
@@ -122,15 +105,6 @@
   "lon": 2.44334,
   "min": 32,
   "minAt": "2026-12-02"
- },
- "bois-colombes|92270|92": {
-  "dept": "92",
-  "km": 15.9,
-  "label": "Bois-Colombes",
-  "lat": 48.91533,
-  "lon": 2.26884,
-  "min": 59,
-  "minAt": "2026-12-06"
  },
  "bondy||93": {
   "dept": "93",
@@ -201,16 +175,7 @@
   "lat": 48.85139,
   "lon": 2.59397,
   "min": 67,
-  "minAt": "2026-11-06"
- },
- "chanteloup-en-brie|77600|77": {
-  "dept": "77",
-  "km": 19.3,
-  "label": "Chanteloup-en-Brie",
-  "lat": 48.85986,
-  "lon": 2.74125,
-  "min": 92,
-  "minAt": "2026-12-06"
+  "minAt": "2026-12-07"
  },
  "charenton-le-pont||94": {
   "dept": "94",
@@ -422,15 +387,6 @@
   "min": null,
   "minAt": "2026-11-19"
  },
- "ferrières-en-brie||77": {
-  "dept": "77",
-  "km": 18.5,
-  "label": "Ferrières-en-Brie",
-  "lat": 48.82469,
-  "lon": 2.70772,
-  "min": 92,
-  "minAt": "2026-12-05"
- },
  "fontenay-sous-bois||94": {
   "km": 6.0,
   "label": "Fontenay-sous-Bois",
@@ -570,15 +526,6 @@
   "min": 65,
   "minAt": "2026-12-05"
  },
- "l'haÿ-les-roses||94": {
-  "dept": "94",
-  "km": 17.6,
-  "label": "L'Haÿ-les-Roses",
-  "lat": 48.77685,
-  "lon": 2.34199,
-  "min": 84,
-  "minAt": "2026-12-06"
- },
  "la courneuve||93": {
   "km": 6.9,
   "label": "La Courneuve",
@@ -631,15 +578,6 @@
   "lon": 2.35582,
   "min": 72,
   "minAt": "2026-11-28"
- },
- "le mesnil-amelot||77": {
-  "dept": "77",
-  "km": 15.1,
-  "label": "Le Mesnil-Amelot",
-  "lat": 49.0196,
-  "lon": 2.59354,
-  "min": 77,
-  "minAt": "2026-12-06"
  },
  "le plessis-robinson||92": {
   "km": 21.3,
@@ -702,15 +640,6 @@
   "min": 120,
   "minAt": "2026-11-15"
  },
- "limeil-brévannes||94": {
-  "dept": "94",
-  "km": 17.3,
-  "label": "Limeil-Brévannes",
-  "lat": 48.74791,
-  "lon": 2.49242,
-  "min": 86,
-  "minAt": "2026-11-28"
- },
  "livry-gargan||93": {
   "dept": "93",
   "km": 3.9,
@@ -728,15 +657,6 @@
   "lon": 2.63607,
   "min": 75,
   "minAt": "2026-11-16"
- },
- "maisons-alfort||94": {
-  "dept": "94",
-  "km": 11.8,
-  "label": "Maisons-Alfort",
-  "lat": 48.80168,
-  "lon": 2.44032,
-  "min": 78,
-  "minAt": "2026-12-06"
  },
  "maisons-laffitte||IDF": {
   "dept": "78",
@@ -1334,15 +1254,6 @@
   "min": 56,
   "minAt": "2026-11-12"
  },
- "saint-thibault-des-vignes|77400|77": {
-  "dept": "77",
-  "km": 14.8,
-  "label": "Saint-Thibault-des-Vignes",
-  "lat": 48.86172,
-  "lon": 2.67667,
-  "min": 76,
-  "minAt": "2026-12-06"
- },
  "sannois||95": {
   "dept": "95",
   "km": 18.6,
@@ -1351,15 +1262,6 @@
   "lon": 2.25369,
   "min": 80,
   "minAt": "2026-12-05"
- },
- "santeny|94440|94": {
-  "dept": "94",
-  "km": 20.8,
-  "label": "Santeny",
-  "lat": 48.72565,
-  "lon": 2.57267,
-  "min": 115,
-  "minAt": "2026-12-06"
  },
  "sarcelles||95": {
   "dept": "95",
@@ -1583,15 +1485,6 @@
   "min": 51,
   "minAt": "2026-11-25"
  },
- "villepinte||93": {
-  "dept": "93",
-  "km": 6.8,
-  "label": "Villepinte",
-  "lat": 48.95651,
-  "lon": 2.53243,
-  "min": 61,
-  "minAt": "2026-12-05"
- },
  "villiers-sur-marne||94": {
   "dept": "94",
   "km": 9.6,
@@ -1636,15 +1529,6 @@
   "lon": 2.76449,
   "min": 132,
   "minAt": "2026-11-17"
- },
- "vémars|95470|95": {
-  "dept": "95",
-  "km": 19.4,
-  "label": "Vémars",
-  "lat": 49.06907,
-  "lon": 2.57029,
-  "min": 88,
-  "minAt": "2026-12-06"
  },
  "égly||IDF": {
   "dept": "91",
