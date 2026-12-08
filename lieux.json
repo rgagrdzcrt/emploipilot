@@ -222,15 +222,6 @@
   "min": 95,
   "minAt": "2026-12-08"
  },
- "charenton-le-pont||94": {
-  "dept": "94",
-  "km": 10.5,
-  "label": "Charenton-le-Pont",
-  "lat": 48.82395,
-  "lon": 2.40713,
-  "min": 72,
-  "minAt": "2026-11-17"
- },
  "charles-de-gaulles aéroport||95": {
   "dept": "95",
   "km": 10.8,
@@ -308,15 +299,6 @@
   "lon": 2.30512,
   "min": 56,
   "minAt": "2026-11-12"
- },
- "collégien||77": {
-  "dept": "77",
-  "km": 16.0,
-  "label": "Collégien",
-  "lat": 48.83034,
-  "lon": 2.6737,
-  "min": 93,
-  "minAt": "2026-11-30"
  },
  "colombes||92": {
   "km": 17.5,
@@ -597,6 +579,15 @@
   "lon": 2.24441,
   "min": 64,
   "minAt": "2026-11-14"
+ },
+ "la queue-en-brie||94": {
+  "dept": "94",
+  "km": 14.8,
+  "label": "La Queue-en-Brie",
+  "lat": 48.78623,
+  "lon": 2.57913,
+  "min": 88,
+  "minAt": "2026-12-08"
  },
  "lagny-sur-marne||77": {
   "dept": "77",
@@ -897,6 +888,15 @@
   "lon": 2.70305,
   "min": 151,
   "minAt": "2026-11-16"
+ },
+ "neuilly-plaisance||93": {
+  "dept": "93",
+  "km": 4.7,
+  "label": "Neuilly-Plaisance",
+  "lat": 48.86467,
+  "lon": 2.50964,
+  "min": 53,
+  "minAt": "2026-12-08"
  },
  "neuilly-sur-marne||93": {
   "dept": "93",
