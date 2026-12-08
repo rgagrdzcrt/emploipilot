@@ -35,6 +35,15 @@
   "min": 68,
   "minAt": "2026-11-14"
  },
+ "argenteuil||95": {
+  "dept": "95",
+  "km": 18.0,
+  "label": "Argenteuil",
+  "lat": 48.94846,
+  "lon": 2.2482,
+  "min": 71,
+  "minAt": "2026-12-08"
+ },
  "asnières-sur-seine||92": {
   "dept": "92",
   "km": 14.2,
@@ -440,6 +449,15 @@
   "min": 56,
   "minAt": "2026-11-12"
  },
+ "fontenay-trésigny||77": {
+  "dept": "77",
+  "km": 36.3,
+  "label": "Fontenay-Trésigny",
+  "lat": 48.70235,
+  "lon": 2.87571,
+  "min": 150,
+  "minAt": "2026-12-08"
+ },
  "franconville||95": {
   "km": 21.3,
   "label": "Franconville",
@@ -633,6 +651,15 @@
   "min": 68,
   "minAt": "2026-12-04"
  },
+ "le pré-saint-gervais||93": {
+  "dept": "93",
+  "km": 6.2,
+  "label": "Le Pré-Saint-Gervais",
+  "lat": 48.88414,
+  "lon": 2.40538,
+  "min": 55,
+  "minAt": "2026-12-08"
+ },
  "le raincy||93": {
   "dept": "93",
   "km": 2.7,
@@ -667,6 +694,15 @@
   "lon": 2.54793,
   "min": 120,
   "minAt": "2026-11-15"
+ },
+ "livry-gargan||93": {
+  "dept": "93",
+  "km": 3.9,
+  "label": "Livry-Gargan",
+  "lat": 48.91766,
+  "lon": 2.53377,
+  "min": 22,
+  "minAt": "2026-12-08"
  },
  "lognes||77": {
   "dept": "77",
@@ -773,6 +809,15 @@
   "lon": 2.59148,
   "min": 122,
   "minAt": "2026-12-05"
+ },
+ "montmagny||95": {
+  "dept": "95",
+  "km": 12.4,
+  "label": "Montmagny",
+  "lat": 48.96767,
+  "lon": 2.34704,
+  "min": 79,
+  "minAt": "2026-12-08"
  },
  "montreuil||93": {
   "km": 5.2,
@@ -904,15 +949,6 @@
   "lon": 2.45675,
   "min": 36,
   "minAt": "2026-12-06"
- },
- "oncy-sur-école||IDF": {
-  "dept": "91",
-  "km": 57.4,
-  "label": "Oncy-sur-École",
-  "lat": 48.38791,
-  "lon": 2.46674,
-  "min": null,
-  "minAt": "2026-12-04"
  },
  "orly||94": {
   "km": 19.1,
@@ -1310,6 +1346,15 @@
   "min": 84,
   "minAt": "2026-11-13"
  },
+ "sevran||93": {
+  "dept": "93",
+  "km": 5.1,
+  "label": "Sevran",
+  "lat": 48.93797,
+  "lon": 2.53129,
+  "min": 42,
+  "minAt": "2026-12-08"
+ },
  "soisy-sous-montmorency||95": {
   "dept": "95",
   "km": 16.4,
@@ -1318,6 +1363,15 @@
   "lon": 2.3017,
   "min": 85,
   "minAt": "2026-11-17"
+ },
+ "stains||93": {
+  "dept": "93",
+  "km": 9.7,
+  "label": "Stains",
+  "lat": 48.9582,
+  "lon": 2.38247,
+  "min": 70,
+  "minAt": "2026-12-08"
  },
  "sucy-en-brie||94": {
   "dept": "94",
@@ -1497,6 +1551,15 @@
   "min": 51,
   "minAt": "2026-11-25"
  },
+ "villepinte||93": {
+  "dept": "93",
+  "km": 6.8,
+  "label": "Villepinte",
+  "lat": 48.95651,
+  "lon": 2.53243,
+  "min": 61,
+  "minAt": "2026-12-08"
+ },
  "villiers-sur-marne||94": {
   "dept": "94",
   "km": 9.6,
@@ -1541,6 +1604,15 @@
   "lon": 2.76449,
   "min": 132,
   "minAt": "2026-11-17"
+ },
+ "vémars|95470|95": {
+  "dept": "95",
+  "km": 19.4,
+  "label": "Vémars",
+  "lat": 49.06907,
+  "lon": 2.57029,
+  "min": 88,
+  "minAt": "2026-12-08"
  },
  "égly||IDF": {
   "dept": "91",
