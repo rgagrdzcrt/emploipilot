@@ -1,166 +1,183 @@
 {
- "collecte": "2026-12-07T15:49:41.318946+00:00",
- "offres_finales": 1319,
- "nouvelles": 400,
+ "collecte": "2026-12-08T01:50:41.186108+00:00",
+ "offres_finales": 1324,
+ "nouvelles": 270,
  "offres_finales_par_source": {
-  "EURES": 491,
-  "Adzuna": 438,
-  "Jooble": 293,
+  "EURES": 497,
+  "Adzuna": 455,
+  "Jooble": 274,
   "HelloWork": 50,
   "SmartRecruiters": 21,
-  "Meteojob": 20,
+  "Meteojob": 21,
   "Indeed": 5,
   "Lever": 1
  },
  "retirees": {
   "à plus de 30 km": 25,
-  "publiées il y a plus de 7 jours (15 pour les stockistes)": 312
+  "publiées il y a plus de 7 jours (15 pour les stockistes)": 240
  },
  "rejets": {
   "aucun métier recherché dans le titre": {
-   "nombre": 604,
+   "nombre": 1241,
    "exemples": [
     "Manutentionnaire (×20)",
-    "Conseiller Patrimonial (×12)",
-    "Hôtesse entreprise dès le (×7)",
-    "Employé de caisse accueil (×7)",
-    "Conseiller Professionnels (×7)",
-    "Conseiller Clientèle TPE (×6)",
-    "Tekkit Connect 100% CDI La grande soirée dédiée aux carrières de la Tech - Station F (×5)",
-    "Conseiller / Conseillère en économie sociale et familiale (×5)",
-    "Employé polyvalent de restauration (×4)",
-    "Consultant support Salesforce expérimenté (×4)",
-    "Technicien Support Jira (×4)",
-    "Assistant ADV SAP (×4)"
+    "Auditeur senior (×15)",
+    "Auditeur junior (×11)",
+    "Agent polyvalent (×10)",
+    "Auditeur (×8)",
+    "Chargé d'assistance (×7)",
+    "Chargé d'accueil bancaire (×7)",
+    "Chargé d'Assistance Utilisateurs (×6)",
+    "Middle Office Cash Management (×6)",
+    "Assistant de Gestion (×6)",
+    "Auditeur sénior (×6)",
+    "Technicien support informatique (×6)"
    ]
   },
   "stage ou alternance": {
-   "nombre": 166,
+   "nombre": 277,
    "exemples": [
+    "STAGE - CONSEILLER CLIENTELE ESSENTIEL (×12)",
     "Conseiller de Vente - Alternance (×9)",
-    "Stage Conseiller de Vente - Développement Commercial - Canada (×6)",
-    "Recherche d'alternant en boutique (×4)",
-    "Stage Vente, Styling & Expérience Client Mode circulaire (×4)",
+    "Stagiaire Hôte d’accueil polyvalent (×6)",
+    "Stage Conseiller de Vente - Développement Commercial - Canada (×5)",
+    "Stage Conseiller Clientèle Essentiel (×4)",
+    "Stage de Vente Conventionné (35h) - La Défense (×4)",
+    "Acheteur IT - Stage (×4)",
+    "STAGE - ANALYSTE ET PROMOTEUR RSE (×4)",
     "TECHNICIEN(NE) FIBRE OPTIQUE EXPÉRIMENTÉ(E) D3 (×4)",
-    "Magasinier / Magasinière cariste (×3)",
-    "Conseiller clientèle assurance (×3)",
-    "Alternance : Serveur - Barista (×3)",
-    "Employé libre service CQP en alternance (×2)",
-    "Apprenti Vendeur Conseil Animalerie (×2)",
-    "Stagiaire de Vente rayon Textile/Chaussure/Sport Collectif 35H (×2)",
-    "Alternance Vendeur point de vente - Rosny-sous-Bois (×2)"
+    "Stage - Data & Actuary CAT NAT (×3)",
+    "Stage - Actuaire Inventaire Non-Vie - IFRS 17 & Solvabilité 2 (×3)",
+    "STAGE - Actuaire Produit (×3)"
    ]
   },
   "CACES exigé": {
-   "nombre": 146,
+   "nombre": 138,
    "exemples": [
+    "Cariste (×16)",
     "Magasinier / Magasinière cariste (×14)",
-    "Cariste (×13)",
-    "Magasinier cariste (×12)",
+    "Magasinier cariste (×11)",
     "Magasinier Cariste (×9)",
-    "Magasinier (×5)",
+    "Gestionnaire de Stocks - CACES R485 (×5)",
     "MAGASINIER CARISTE (×5)",
-    "Magasinier Cariste Confirmé (×5)",
     "Magasinier Cariste C3 (×4)",
+    "Magasinier Cariste Confirmé (×4)",
     "Magasinier cariste Dammartin-en-Goele (×3)",
+    "Magasinier (×3)",
     "Magasinier - cariste (×3)",
-    "Magasinier / cariste (×3)",
-    "Cariste / Magasinier/ (×3)"
+    "Magasinier / cariste (×3)"
    ]
   },
   "entreprise exclue": {
-   "nombre": 128,
+   "nombre": 122,
    "exemples": [
-    "Agent / Agente logistique en magasinage (×12)",
+    "Agent / Agente logistique en magasinage (×13)",
     "Magasinier cariste logistique (×11)",
     "Cariste d'Entrepôt Logistique CACES 3 et 5 (×8)",
-    "Cariste (×7)",
-    "Magasinier / Magasinière (×6)",
-    "Magasinier vendeur / Magasinière vendeuse (×6)",
-    "Vendeur (×5)",
+    "Magasinier vendeur / Magasinière vendeuse (×7)",
+    "Cariste (×6)",
     "Hôte / Hôtesse de caisse (×5)",
     "Vendeur / Vendeuse en prêt-à-porter (×4)",
+    "Employé Libre Service - Rayon Boucherie (×4)",
+    "Employé de Rayon (×4)",
     "Magasinier / Magasinière cariste (×3)",
     "Magasinier Cariste CACES 1-3-5 (×3)",
     "Cariste logistique (×3)"
    ]
   },
-  "métier non collecté (preparation)": {
-   "nombre": 70,
-   "exemples": [
-    "Préparateur de commandes (×6)",
-    "Préparateur de Commandes Secteur Courrier à domicile (×5)",
-    "Préparateur de Commandes CACES 1 (×4)",
-    "Préparateur drive (×3)",
-    "PREPARATEUR DRIVE (×3)",
-    "Préparateur de Commandes - Secteur frais (×3)",
-    "Préparateur de commande URGENT (×3)",
-    "Préparateur de Commande (×3)",
-    "Préparateur de Commandes CACES 1B (×3)",
-    "Préparateur de Commande CACES (×3)",
-    "Préparateur de Commandes (×3)",
-    "Opérateur comptage et préparation de commande (×2)"
-   ]
-  },
-  "écarté par les règles du métier « encadrement »": {
-   "nombre": 63,
-   "exemples": [
-    "Responsable de magasin de détail (×17)",
-    "Directeur Adjoint de Magasin - Secteur de l'optique (×4)",
-    "Directeur de Supermarché - Parcours Certifiant (×3)",
-    "Chef / Cheffe de rayon boulangerie (×2)",
-    "Responsable Boutique (×2)",
-    "Directeur / Directrice de magasin de détail (×2)",
-    "Chef de rayon boulangerie",
-    "chef de rayon patisserie",
-    "Directeur Adjoint de Magasin - 35h - CDI",
-    "Responsable adjoint de magasin",
-    "Store manager",
-    "Responsable magasin"
-   ]
-  },
   "écarté par les règles du métier « stock »": {
-   "nombre": 61,
+   "nombre": 66,
    "exemples": [
+    "Senior Consultant/Manager - Supply-Chain & Logistics - M/F (×5)",
     "Manutentionnaire transport-logistique (×5)",
     "Agent polyvalent – Logistique, Manutention & Maintenance (×4)",
+    "Consultant(e) en Ingénierie des Connaissances - Chaîne d’approvisionnement et ingénierie ( (×3)",
     "Manutentionnaire cariste (×3)",
+    "Responsable Supply Chain entrepôt Anglais courant (×2)",
+    "CDI Gestionnaire de Stock - 35h - La Défense (×2)",
     "TECHNICIEN-LOGISTICIEN-CACES 1,3et 5 (×2)",
     "Chauffeur-magasinier / Chauffeuse-magasinière (×2)",
     "Magasinier cariste / livreur (×2)",
     "MAGASINIER MAINTENANCE (×2)",
-    "Agent de logistique et de manutention en grande distribution (×2)",
-    "Assistant logistique, achats, adv (×2)",
-    "Cariste manutentionnaire (×2)",
-    "Logistics Manager",
-    "Agent d'approvisionnement"
+    "Agent de logistique et de manutention en grande distribution (×2)"
+   ]
+  },
+  "écarté par les règles du métier « encadrement »": {
+   "nombre": 65,
+   "exemples": [
+    "Responsable de magasin de détail (×16)",
+    "Directeur Adjoint de Magasin - Secteur de l'optique (×4)",
+    "Directeur de Supermarché - Parcours Certifiant (×3)",
+    "Directeur adjoint de magasin (×2)",
+    "Chef / Cheffe de rayon boulangerie (×2)",
+    "Responsable de magasin (×2)",
+    "Responsable Boutique (×2)",
+    "RESPONSABLE RAYON PÂTISSERIE (×2)",
+    "Chef de rayon boulangerie",
+    "chef de rayon patisserie",
+    "Responsable de magasin pièces automobiles",
+    "STOKOMANI - Responsable de magasin"
+   ]
+  },
+  "autre métier (informatique, énergie…)": {
+   "nombre": 59,
+   "exemples": [
+    "Consultant Achats Logiciel & Prestation - Oracle Cloud / S2P (×6)",
+    "Technico-commercial (×6)",
+    "Cloud - SRE stockage - Spécialisation CEPH (×5)",
+    "Cloud - Lead SRE stockage (×4)",
+    "Expert Stockage et Sauvegarde (×4)",
+    "Atlassian Consultant - Cloud Practice (×4)",
+    "Presales Storage Architect, Unstructured Data - Expert(e) Avant Vente Architecte (×4)",
+    "Storage & Backup Specialist (F/M) - Spécialiste Stockage & Sauvegarde (×2)",
+    "Evaluation du débit de dose par rayonnement des combustibles au stockage (×2)",
+    "Technico-commercial Industrie (CDI) (×2)",
+    "Technico-commercial Industrie (×2)",
+    "TECHNICO-COMMERCIAL SÉDENTAIRE - MESURE & CONTRÔLE INDUSTRIEL (×2)"
+   ]
+  },
+  "métier non collecté (preparation)": {
+   "nombre": 58,
+   "exemples": [
+    "Opérateur comptage et préparation de commande (×8)",
+    "Préparateur de Commandes CACES 1 (×4)",
+    "Préparateur de commandes (×3)",
+    "Préparateur de Commandes Secteur Courrier à domicile (×3)",
+    "Préparateur de Commande (×3)",
+    "Préparateur de Commandes CACES 1B (×3)",
+    "Préparateur de Commande CACES (×3)",
+    "Préparateur de Commandes (×3)",
+    "Préparateurs de Commandes CACES 1B (×2)",
+    "Préparateur de Commandes C1 (×2)",
+    "Préparateur de commande",
+    "Préparateur de Commandes - Secteur frais"
    ]
   },
   "département exclu (78)": {
-   "nombre": 36,
+   "nombre": 41,
    "exemples": [
+    "EMPLOYÉ COMMERCIAL RAYON PRODUITS FRAIS LIBRE SERVICE (×4)",
+    "Cybersécurité : Extension d'un serveur de collecte de logs : interopérabilité avec des SIE (×2)",
     "Conseiller de Vente (×2)",
     "Employé commercial Liquide",
-    "Employé commercial - Chocolats de Noël",
     "Employé commercial Epicerie",
     "EMPLOYÉ COMMERCIAL CONFIRME RAYON FRAIS LS",
-    "Employé de Rayon Épicerie - Entretien",
     "Employé de Rayon à Service Poissonnerie",
+    "Employé de Rayon Épicerie - Entretien",
     "Manager de Rayons Frais",
     "Employe de Rayon",
     "Employé de Rayon",
-    "Responsable de rayon alimentaire",
-    "MISE EN RAYON EPICERIE APRES-MIDI 14H 20H 6j/7 lundi au samedi"
+    "Responsable de rayon alimentaire"
    ]
   },
   "département exclu (91)": {
-   "nombre": 20,
+   "nombre": 22,
    "exemples": [
-    "Employe Commercial Polyvalent (×3)",
-    "Employé libre service",
-    "Manager de Rayons Frais ou Produits de Grande Consommation",
-    "Employe de Rayon Epicerie Boisson CDI 35H",
-    "Manager de Rayon Pgc",
+    "Employé libre service (×2)",
+    "Manager de Rayons Frais ou Produits de Grande Consommation (×2)",
+    "Employe de Rayon Epicerie Boisson CDI 35H (×2)",
+    "Manager de Rayon Pgc (×2)",
+    "Employe Commercial Polyvalent",
     "Employe de Rayon",
     "Conseiller de vente 14H",
     "Responsable d'Equipe Logistique - Fleury Merogis 91",
@@ -170,42 +187,27 @@
     "Responsable Développement Logistique"
    ]
   },
-  "autre métier (informatique, énergie…)": {
-   "nombre": 17,
-   "exemples": [
-    "Technico-commercial (×6)",
-    "Evaluation du débit de dose par rayonnement des combustibles au stockage (×2)",
-    "Technico-commercial Industrie (×2)",
-    "TECHNICO-COMMERCIAL SÉDENTAIRE - MESURE & CONTRÔLE INDUSTRIEL (×2)",
-    "Technico Commercial Courtage - Assurances Collectives Santé - Prévoyance (×2)",
-    "Storage & Backup Specialist (F/M) - Spécialiste Stockage & Sauvegarde",
-    "Responsable Stockage Energie / BESS C&I",
-    "Ingénieur principal en stockage d'énergie - BESS"
-   ]
-  },
-  "métier non collecté (aeroport)": {
-   "nombre": 7,
-   "exemples": [
-    "Agent de Piste (×4)",
-    "Senior Global Operations Associate - Air freight",
-    "Agent de Transit International - Logistique & Transport",
-    "Agent de Piste Polyvalent"
-   ]
-  },
   "hors Île-de-France": {
    "nombre": 5,
    "exemples": [
+    "Gestionnaire de stocks",
     "Employé de libre-service polyvalent",
-    "CONSEILLER DE VENTE VENDEUR MATERIAUX",
     "VENDEUR (SE) RAYON FROMAGE CHARCUTERIE-TRAITEUR",
     "MODELE BRICO CASH - CAISSIER/VENDEUR POLYVALENT",
     "VENDEUR(SE) Cours des matériaux"
    ]
   },
-  "écarté par les règles du métier « tri »": {
-   "nombre": 2,
+  "métier non collecté (aeroport)": {
+   "nombre": 5,
    "exemples": [
-    "Agent de tri des déchets (×2)"
+    "Agent de Piste (×4)",
+    "Agent de Piste Polyvalent"
+   ]
+  },
+  "écarté par les règles du métier « tri »": {
+   "nombre": 3,
+   "exemples": [
+    "Agent de tri des déchets (×3)"
    ]
   },
   "employeur : hors Île-de-France": {
@@ -225,121 +227,166 @@
  "recherches": [
   {
    "source": "Jooble",
-   "recherche": "stock associate · Paris",
-   "annoncees": 4052,
-   "recues": 50,
-   "retenues": 13,
-   "pages": 1,
+   "recherche": "stockiste · Bondy",
+   "annoncees": 7586,
+   "recues": 250,
+   "retenues": 29,
+   "pages": 5,
    "nouvelles": 1
   },
   {
    "source": "Jooble",
-   "recherche": "employé libre service · Bondy",
-   "annoncees": 3826,
+   "recherche": "gestionnaire de stock · Bondy",
+   "annoncees": 7681,
    "recues": 100,
-   "retenues": 33,
+   "retenues": 23,
    "pages": 2,
    "nouvelles": 0
   },
   {
    "source": "Jooble",
-   "recherche": "conseiller de vente · Bondy",
-   "annoncees": 6297,
+   "recherche": "gestionnaire de stock · Paris",
+   "annoncees": 5074,
    "recues": 100,
-   "retenues": 58,
+   "retenues": 11,
    "pages": 2,
-   "nouvelles": 3
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
-   "recherche": "vendeuse · Bondy",
-   "annoncees": 6182,
-   "recues": 150,
-   "retenues": 76,
-   "pages": 3,
-   "nouvelles": 3
-  },
-  {
-   "source": "Jooble",
-   "recherche": "conseiller de vente · Paris",
-   "annoncees": 7003,
+   "recherche": "employé de réserve · Bondy",
+   "annoncees": 12830,
    "recues": 100,
-   "retenues": 79,
+   "retenues": 4,
+   "pages": 2,
+   "nouvelles": 0
+  },
+  {
+   "source": "Jooble",
+   "recherche": "employé de réserve · Paris",
+   "annoncees": 8297,
+   "recues": 100,
+   "retenues": 12,
+   "pages": 2,
+   "nouvelles": 0
+  },
+  {
+   "source": "Jooble",
+   "recherche": "stock associate · Paris",
+   "annoncees": 4040,
+   "recues": 50,
+   "retenues": 9,
+   "pages": 1,
+   "nouvelles": 0
+  },
+  {
+   "source": "Jooble",
+   "recherche": "responsable de réserve · Bondy",
+   "annoncees": 13874,
+   "recues": 50,
+   "retenues": 2,
+   "pages": 1,
+   "nouvelles": 0
+  },
+  {
+   "source": "Jooble",
+   "recherche": "conseiller de vente · Bondy",
+   "annoncees": 6240,
+   "recues": 100,
+   "retenues": 22,
    "pages": 2,
    "nouvelles": 1
   },
   {
    "source": "Jooble",
-   "recherche": "vendeuse · Paris",
-   "annoncees": 6931,
+   "recherche": "vendeuse · Bondy",
+   "annoncees": 6144,
    "recues": 150,
-   "retenues": 95,
+   "retenues": 29,
    "pages": 3,
-   "nouvelles": 4
+   "nouvelles": 0
+  },
+  {
+   "source": "Jooble",
+   "recherche": "conseiller de vente · Paris",
+   "annoncees": 7057,
+   "recues": 100,
+   "retenues": 8,
+   "pages": 2,
+   "nouvelles": 0
+  },
+  {
+   "source": "Jooble",
+   "recherche": "vendeuse · Paris",
+   "annoncees": 6918,
+   "recues": 150,
+   "retenues": 32,
+   "pages": 3,
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "chef de rang · Paris",
-   "annoncees": 5080,
+   "annoncees": 4993,
    "recues": 100,
-   "retenues": 86,
+   "retenues": 84,
    "pages": 2,
-   "nouvelles": 2
+   "nouvelles": 3
   },
   {
    "source": "EURES",
    "recherche": "stock et réserve",
-   "annoncees": 522,
+   "annoncees": 517,
    "recues": 300,
-   "retenues": 61,
+   "retenues": 63,
    "pages": 6
   },
   {
    "source": "EURES",
    "recherche": "logistique et entrepôt",
-   "annoncees": 371,
-   "recues": 371,
-   "retenues": 27,
+   "annoncees": 377,
+   "recues": 377,
+   "retenues": 30,
    "pages": 8
   },
   {
    "source": "EURES",
    "recherche": "tri",
-   "annoncees": 261,
-   "recues": 261,
+   "annoncees": 254,
+   "recues": 254,
    "retenues": 3,
    "pages": 6
   },
   {
    "source": "EURES",
    "recherche": "rayon",
-   "annoncees": 143,
-   "recues": 143,
-   "retenues": 62,
+   "annoncees": 141,
+   "recues": 141,
+   "retenues": 60,
    "pages": 3
   },
   {
    "source": "EURES",
    "recherche": "magasin et boutique",
-   "annoncees": 394,
-   "recues": 394,
-   "retenues": 36,
+   "annoncees": 381,
+   "recues": 381,
+   "retenues": 33,
    "pages": 8
   },
   {
    "source": "EURES",
    "recherche": "vente (profil de Zia)",
-   "annoncees": 1148,
+   "annoncees": 1136,
    "recues": 300,
-   "retenues": 61,
+   "retenues": 60,
    "pages": 6
   },
   {
    "source": "EURES",
    "recherche": "restauration (profil de Zia)",
-   "annoncees": 687,
+   "annoncees": 661,
    "recues": 300,
-   "retenues": 20,
+   "retenues": 22,
    "pages": 6
   },
   {
@@ -369,33 +416,49 @@
   {
    "source": "Adzuna",
    "recherche": "réserve · Paris",
-   "annoncees": 15,
-   "recues": 15,
+   "annoncees": 16,
+   "recues": 16,
    "retenues": 0,
    "pages": 1
   },
   {
    "source": "Adzuna",
-   "recherche": "vendeur · Bondy",
-   "annoncees": 1855,
+   "recherche": "libre service · Bondy",
+   "annoncees": 41,
+   "recues": 41,
+   "retenues": 34,
+   "pages": 1
+  },
+  {
+   "source": "Adzuna",
+   "recherche": "rayon · Bondy",
+   "annoncees": 101,
    "recues": 50,
-   "retenues": 12,
+   "retenues": 33,
+   "pages": 1
+  },
+  {
+   "source": "Adzuna",
+   "recherche": "vendeur · Bondy",
+   "annoncees": 1847,
+   "recues": 50,
+   "retenues": 10,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "conseiller vente · Bondy",
-   "annoncees": 102,
+   "annoncees": 96,
    "recues": 50,
-   "retenues": 39,
+   "retenues": 38,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "magasinier · Paris",
-   "annoncees": 11,
-   "recues": 11,
-   "retenues": 6,
+   "annoncees": 12,
+   "recues": 12,
+   "retenues": 7,
    "pages": 1
   },
   {
@@ -409,41 +472,41 @@
   {
    "source": "Adzuna",
    "recherche": "libre service · Paris",
-   "annoncees": 33,
-   "recues": 33,
-   "retenues": 29,
+   "annoncees": 35,
+   "recues": 35,
+   "retenues": 28,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "rayon · Paris",
-   "annoncees": 106,
+   "annoncees": 114,
    "recues": 50,
-   "retenues": 25,
+   "retenues": 26,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "vendeur · Paris",
-   "annoncees": 1956,
+   "annoncees": 1943,
    "recues": 50,
-   "retenues": 9,
+   "retenues": 6,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "conseiller vente · Paris",
-   "annoncees": 112,
+   "annoncees": 105,
    "recues": 50,
-   "retenues": 33,
+   "retenues": 32,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "serveur · Paris",
-   "annoncees": 24,
-   "recues": 24,
-   "retenues": 17,
+   "annoncees": 23,
+   "recues": 23,
+   "retenues": 18,
    "pages": 1
   },
   {
@@ -457,72 +520,56 @@
   {
    "source": "Adzuna",
    "recherche": "barista · Paris",
-   "annoncees": 9,
-   "recues": 9,
-   "retenues": 7,
+   "annoncees": 10,
+   "recues": 10,
+   "retenues": 8,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "serveur · Bondy",
-   "annoncees": 26,
-   "recues": 26,
-   "retenues": 19,
+   "annoncees": 25,
+   "recues": 25,
+   "retenues": 20,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "agent logistique · Bondy",
-   "annoncees": 11,
-   "recues": 11,
-   "retenues": 6,
+   "annoncees": 10,
+   "recues": 10,
+   "retenues": 5,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "agent logistique · Paris",
-   "annoncees": 6,
-   "recues": 6,
-   "retenues": 4,
+   "annoncees": 5,
+   "recues": 5,
+   "retenues": 3,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "stock · Bondy",
-   "annoncees": 23,
-   "recues": 23,
-   "retenues": 21,
+   "annoncees": 21,
+   "recues": 21,
+   "retenues": 20,
    "pages": 1
   },
   {
    "source": "Adzuna",
    "recherche": "stock · Paris",
-   "annoncees": 14,
-   "recues": 14,
-   "retenues": 13,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "agent entrepot · Bondy",
-   "annoncees": 0,
-   "recues": 0,
-   "retenues": 0,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "agent entrepot · Paris",
-   "annoncees": 0,
-   "recues": 0,
-   "retenues": 0,
+   "annoncees": 13,
+   "recues": 13,
+   "retenues": 12,
    "pages": 1
   },
   {
    "source": "SmartRecruiters",
    "recherche": "Groupement Mousquetaires (Intermarché, Netto, Bricorama)",
    "annoncees": 500,
-   "recues": 271,
+   "recues": 270,
    "retenues": 48,
    "pages": 0
   },
@@ -545,7 +592,7 @@
   {
    "source": "SmartRecruiters",
    "recherche": "SMCP (Sandro, Maje, Claudie Pierlot)",
-   "annoncees": 99,
+   "annoncees": 100,
    "recues": 43,
    "retenues": 36,
    "pages": 0
@@ -585,19 +632,19 @@
   {
    "source": "SmartRecruiters",
    "recherche": "H&M",
-   "annoncees": 10,
-   "recues": 7,
-   "retenues": 7,
+   "annoncees": 7,
+   "recues": 4,
+   "retenues": 4,
    "pages": 0
   }
  ],
  "joobleSuite": "magasinier hospitalier · Paris",
  "joobleRendement": {
   "stockiste · Bondy": {
-   "nouvelles": 1.64,
-   "pages": 16.63,
-   "vides": 3,
-   "vu": "2026-12-06"
+   "nouvelles": 2.15,
+   "pages": 16.64,
+   "vides": 0,
+   "vu": "2026-12-08"
   },
   "stockiste · Paris": {
    "nouvelles": 0.44,
@@ -654,28 +701,28 @@
    "vu": "2026-12-07"
   },
   "gestionnaire de stock · Bondy": {
-   "nouvelles": 0.62,
+   "nouvelles": 0.43,
    "pages": 6.66,
-   "vides": 4,
-   "vu": "2026-12-06"
+   "vides": 5,
+   "vu": "2026-12-08"
   },
   "gestionnaire de stock · Paris": {
-   "nouvelles": 0.48,
-   "pages": 6.48,
-   "vides": 4,
-   "vu": "2026-12-06"
+   "nouvelles": 0.34,
+   "pages": 6.54,
+   "vides": 5,
+   "vu": "2026-12-08"
   },
   "employé de réserve · Bondy": {
-   "nouvelles": 0.64,
-   "pages": 6.58,
-   "vides": 4,
-   "vu": "2026-12-06"
+   "nouvelles": 0.45,
+   "pages": 6.61,
+   "vides": 5,
+   "vu": "2026-12-08"
   },
   "employé de réserve · Paris": {
-   "nouvelles": 0.39,
-   "pages": 6.64,
-   "vides": 4,
-   "vu": "2026-12-06"
+   "nouvelles": 0.27,
+   "pages": 6.65,
+   "vides": 5,
+   "vu": "2026-12-08"
   },
   "employé de stock · Bondy": {
    "nouvelles": 0.26,
@@ -690,10 +737,10 @@
    "vu": "2026-12-07"
   },
   "stock associate · Paris": {
-   "nouvelles": 1.7,
+   "nouvelles": 1.19,
    "pages": 3.32,
-   "vides": 0,
-   "vu": "2026-12-07"
+   "vides": 1,
+   "vu": "2026-12-08"
   },
   "stockiste luxe · Paris": {
    "nouvelles": 0.1,
@@ -702,10 +749,10 @@
    "vu": "2026-12-07"
   },
   "responsable de réserve · Bondy": {
-   "nouvelles": 0.24,
-   "pages": 3.24,
-   "vides": 4,
-   "vu": "2026-12-06"
+   "nouvelles": 0.17,
+   "pages": 3.27,
+   "vides": 5,
+   "vu": "2026-12-08"
   },
   "responsable de réserve · Paris": {
    "nouvelles": 0.0,
@@ -1206,16 +1253,16 @@
    "vu": "2026-12-04"
   },
   "conseiller de vente · Bondy": {
-   "nouvelles": 4.79,
-   "pages": 6.65,
+   "nouvelles": 4.35,
+   "pages": 6.66,
    "vides": 0,
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "vendeuse · Bondy": {
-   "nouvelles": 6.97,
-   "pages": 9.98,
-   "vides": 0,
-   "vu": "2026-12-07"
+   "nouvelles": 4.88,
+   "pages": 9.99,
+   "vides": 1,
+   "vu": "2026-12-08"
   },
   "employé libre service · Paris": {
    "nouvelles": 0.69,
@@ -1248,16 +1295,16 @@
    "vu": "2026-12-05"
   },
   "conseiller de vente · Paris": {
-   "nouvelles": 4.74,
+   "nouvelles": 3.32,
    "pages": 6.66,
-   "vides": 0,
-   "vu": "2026-12-07"
+   "vides": 1,
+   "vu": "2026-12-08"
   },
   "vendeuse · Paris": {
-   "nouvelles": 7.66,
-   "pages": 9.28,
-   "vides": 0,
-   "vu": "2026-12-07"
+   "nouvelles": 5.36,
+   "pages": 9.5,
+   "vides": 1,
+   "vu": "2026-12-08"
   },
   "serveur · Paris": {
    "nouvelles": 1.85,
@@ -1266,10 +1313,10 @@
    "vu": "2026-12-06"
   },
   "chef de rang · Paris": {
-   "nouvelles": 17.25,
+   "nouvelles": 15.07,
    "pages": 6.66,
    "vides": 0,
-   "vu": "2026-12-07"
+   "vu": "2026-12-08"
   },
   "barista · Paris": {
    "nouvelles": 0.92,

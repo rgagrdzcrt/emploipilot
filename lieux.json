@@ -97,6 +97,15 @@
   "min": 89,
   "minAt": "2026-12-06"
  },
+ "bezons||95": {
+  "dept": "95",
+  "km": 19.9,
+  "label": "Bezons",
+  "lat": 48.92713,
+  "lon": 2.21488,
+  "min": 71,
+  "minAt": "2026-12-08"
+ },
  "bobigny|93000|93": {
   "dept": "93",
   "km": 3.1,
@@ -133,6 +142,7 @@
   "min": null,
   "minAt": "2026-11-14"
  },
+ "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -193,6 +203,15 @@
   "lon": 2.59397,
   "min": 67,
   "minAt": "2026-12-07"
+ },
+ "chanteloup-en-brie|77600|77": {
+  "dept": "77",
+  "km": 19.3,
+  "label": "Chanteloup-en-Brie",
+  "lat": 48.85986,
+  "lon": 2.74125,
+  "min": 95,
+  "minAt": "2026-12-08"
  },
  "charenton-le-pont||94": {
   "dept": "94",
@@ -404,6 +423,15 @@
   "min": null,
   "minAt": "2026-11-19"
  },
+ "ferrières-en-brie||77": {
+  "dept": "77",
+  "km": 18.5,
+  "label": "Ferrières-en-Brie",
+  "lat": 48.82469,
+  "lon": 2.70772,
+  "min": 83,
+  "minAt": "2026-12-08"
+ },
  "fontenay-sous-bois||94": {
   "km": 6.0,
   "label": "Fontenay-sous-Bois",
@@ -471,14 +499,6 @@
   "lon": 2.57648,
   "min": 56,
   "minAt": "2026-12-06"
- },
- "goussainville||95": {
-  "km": 13.9,
-  "label": "Goussainville",
-  "lat": 49.02773,
-  "lon": 2.46692,
-  "min": 81,
-  "minAt": "2026-11-12"
  },
  "grands magasins||75": {},
  "hardricourt||IDF": {
@@ -560,6 +580,15 @@
   "min": 64,
   "minAt": "2026-11-14"
  },
+ "lagny-sur-marne||77": {
+  "dept": "77",
+  "km": 16.5,
+  "label": "Lagny-sur-Marne",
+  "lat": 48.87388,
+  "lon": 2.70579,
+  "min": 78,
+  "minAt": "2026-12-08"
+ },
  "le blanc-mesnil||93": {
   "dept": "93",
   "km": 4.2,
@@ -587,15 +616,6 @@
   "min": 72,
   "minAt": "2026-11-28"
  },
- "le mesnil-amelot||77": {
-  "dept": "77",
-  "km": 15.1,
-  "label": "Le Mesnil-Amelot",
-  "lat": 49.0196,
-  "lon": 2.59354,
-  "min": 77,
-  "minAt": "2026-12-07"
- },
  "le plessis-robinson||92": {
   "km": 21.3,
   "label": "Le Plessis-Robinson",
@@ -612,15 +632,6 @@
   "lon": 2.57623,
   "min": 68,
   "minAt": "2026-12-04"
- },
- "le pré-saint-gervais||93": {
-  "dept": "93",
-  "km": 6.2,
-  "label": "Le Pré-Saint-Gervais",
-  "lat": 48.88414,
-  "lon": 2.40538,
-  "min": 55,
-  "minAt": "2026-11-14"
  },
  "le raincy||93": {
   "dept": "93",
@@ -657,15 +668,6 @@
   "min": 120,
   "minAt": "2026-11-15"
  },
- "livry-gargan||93": {
-  "dept": "93",
-  "km": 3.9,
-  "label": "Livry-Gargan",
-  "lat": 48.91766,
-  "lon": 2.53377,
-  "min": 22,
-  "minAt": "2026-12-05"
- },
  "lognes||77": {
   "dept": "77",
   "km": 13.5,
@@ -674,6 +676,15 @@
   "lon": 2.63607,
   "min": 75,
   "minAt": "2026-11-16"
+ },
+ "maisons-alfort||94": {
+  "dept": "94",
+  "km": 11.8,
+  "label": "Maisons-Alfort",
+  "lat": 48.80168,
+  "lon": 2.44032,
+  "min": 78,
+  "minAt": "2026-12-08"
  },
  "maisons-laffitte||IDF": {
   "dept": "78",
@@ -709,7 +720,6 @@
   "min": 106,
   "minAt": "2026-11-12"
  },
- "marne-la-vallée||77": {},
  "marolles-en-brie|94440|94": {
   "dept": "94",
   "km": 19.3,
@@ -763,15 +773,6 @@
   "lon": 2.59148,
   "min": 122,
   "minAt": "2026-12-05"
- },
- "montmagny||95": {
-  "dept": "95",
-  "km": 12.4,
-  "label": "Montmagny",
-  "lat": 48.96767,
-  "lon": 2.34704,
-  "min": 79,
-  "minAt": "2026-12-07"
  },
  "montreuil||93": {
   "km": 5.2,
@@ -1028,15 +1029,6 @@
   "min": 53,
   "minAt": "2026-11-12"
  },
- "paris 20e arrondissement|75020|75": {
-  "dept": "75",
-  "km": 7.8,
-  "label": "Paris 20e Arrondissement",
-  "lat": 48.86337,
-  "lon": 2.39715,
-  "min": 49,
-  "minAt": "2026-11-16"
- },
  "paris 2e arrondissement|75002|75": {
   "dept": "75",
   "km": 11.3,
@@ -1202,6 +1194,16 @@
   "minAt": "2026-11-12"
  },
  "république||": {},
+ "saint-cloud||92": {
+  "dept": "92",
+  "km": 20.9,
+  "label": "Saint-Cloud",
+  "lat": 48.85059,
+  "lon": 2.21125,
+  "min": 74,
+  "minAt": "2026-12-08"
+ },
+ "saint-denis-sud||93": {},
  "saint-denis||93": {
   "km": 9.8,
   "label": "Saint-Denis",
@@ -1264,6 +1266,15 @@
   "min": 56,
   "minAt": "2026-11-12"
  },
+ "saint-thibault-des-vignes|77400|77": {
+  "dept": "77",
+  "km": 14.8,
+  "label": "Saint-Thibault-des-Vignes",
+  "lat": 48.86172,
+  "lon": 2.67667,
+  "min": 83,
+  "minAt": "2026-12-08"
+ },
  "sannois||95": {
   "dept": "95",
   "km": 18.6,
@@ -1298,15 +1309,6 @@
   "lon": 2.78475,
   "min": 84,
   "minAt": "2026-11-13"
- },
- "sevran||93": {
-  "dept": "93",
-  "km": 5.1,
-  "label": "Sevran",
-  "lat": 48.93797,
-  "lon": 2.53129,
-  "min": 42,
-  "minAt": "2026-11-30"
  },
  "soisy-sous-montmorency||95": {
   "dept": "95",
@@ -1548,14 +1550,5 @@
   "lon": 2.21978,
   "min": 121,
   "minAt": "2026-11-17"
- },
- "épinay-sur-seine||93": {
-  "dept": "93",
-  "km": 13.6,
-  "label": "Épinay-sur-Seine",
-  "lat": 48.95527,
-  "lon": 2.31691,
-  "min": 67,
-  "minAt": "2026-12-06"
  }
 }
