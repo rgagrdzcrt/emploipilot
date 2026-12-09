@@ -142,6 +142,15 @@
   "min": 59,
   "minAt": "2026-12-07"
  },
+ "bondy|93140|93": {
+  "dept": "93",
+  "km": 0.0,
+  "label": "Bondy",
+  "lat": 48.90365,
+  "lon": 2.48526,
+  "min": null,
+  "minAt": "2026-12-09"
+ },
  "bondy||93": {
   "dept": "93",
   "km": 0.0,
@@ -212,6 +221,24 @@
   "min": 67,
   "minAt": "2026-12-07"
  },
+ "chanteloup-en-brie|77600|77": {
+  "dept": "77",
+  "km": 19.3,
+  "label": "Chanteloup-en-Brie",
+  "lat": 48.85986,
+  "lon": 2.74125,
+  "min": 95,
+  "minAt": "2026-12-09"
+ },
+ "charenton-le-pont||94": {
+  "dept": "94",
+  "km": 10.5,
+  "label": "Charenton-le-Pont",
+  "lat": 48.82395,
+  "lon": 2.40713,
+  "min": 72,
+  "minAt": "2026-12-09"
+ },
  "charles-de-gaulles aéroport||95": {
   "dept": "95",
   "km": 10.8,
@@ -247,15 +274,6 @@
   "lon": 2.5415,
   "min": 81,
   "minAt": "2026-11-14"
- },
- "chessy|77700|77": {
-  "dept": "77",
-  "km": 20.7,
-  "label": "Chessy",
-  "lat": 48.87144,
-  "lon": 2.76478,
-  "min": 106,
-  "minAt": "2026-12-09"
  },
  "chevilly-larue||94": {
   "dept": "94",
@@ -377,15 +395,6 @@
   "lon": 2.45298,
   "min": 78,
   "minAt": "2026-11-12"
- },
- "deuil-la-barre||95": {
-  "dept": "95",
-  "km": 13.6,
-  "label": "Deuil-la-Barre",
-  "lat": 48.97008,
-  "lon": 2.32848,
-  "min": 72,
-  "minAt": "2026-12-06"
  },
  "drancy||93": {
   "km": 3.8,
@@ -667,15 +676,6 @@
   "min": 120,
   "minAt": "2026-11-15"
  },
- "livry-gargan||93": {
-  "dept": "93",
-  "km": 3.9,
-  "label": "Livry-Gargan",
-  "lat": 48.91766,
-  "lon": 2.53377,
-  "min": 22,
-  "minAt": "2026-12-08"
- },
  "lognes||77": {
   "dept": "77",
   "km": 13.5,
@@ -773,15 +773,6 @@
   "min": 93,
   "minAt": "2026-12-03"
  },
- "moissy-cramayel||77": {
-  "dept": "77",
-  "km": 31.9,
-  "label": "Moissy-Cramayel",
-  "lat": 48.62572,
-  "lon": 2.59148,
-  "min": 122,
-  "minAt": "2026-12-05"
- },
  "montreuil||93": {
   "km": 5.2,
   "label": "Montreuil",
@@ -798,6 +789,15 @@
   "lon": 2.31621,
   "min": 70,
   "minAt": "2026-11-12"
+ },
+ "montsoult||95": {
+  "dept": "95",
+  "km": 22.3,
+  "label": "Montsoult",
+  "lat": 49.06858,
+  "lon": 2.31183,
+  "min": 90,
+  "minAt": "2026-12-09"
  },
  "montsoult||IDF": {
   "dept": "95",
@@ -921,6 +921,15 @@
   "min": 92,
   "minAt": "2026-11-13"
  },
+ "ormesson-sur-marne||94": {
+  "dept": "94",
+  "km": 13.3,
+  "label": "Ormesson-sur-Marne",
+  "lat": 48.78814,
+  "lon": 2.5342,
+  "min": 90,
+  "minAt": "2026-12-09"
+ },
  "ozoir-la-ferrière||77": {
   "km": 20.5,
   "label": "Ozoir-la-Ferrière",
@@ -964,15 +973,6 @@
   "lon": 2.41541,
   "min": 69,
   "minAt": "2026-12-03"
- },
- "paris 13e arrondissement|75013|75": {
-  "dept": "75",
-  "km": 12.0,
-  "label": "Paris 13e Arrondissement",
-  "lat": 48.83019,
-  "lon": 2.365,
-  "min": 66,
-  "minAt": "2026-11-12"
  },
  "paris 15e arrondissement|75015|75": {
   "dept": "75",
@@ -1264,6 +1264,15 @@
   "lon": 2.3334,
   "min": 56,
   "minAt": "2026-11-12"
+ },
+ "saint-thibault-des-vignes|77400|77": {
+  "dept": "77",
+  "km": 14.8,
+  "label": "Saint-Thibault-des-Vignes",
+  "lat": 48.86172,
+  "lon": 2.67667,
+  "min": 83,
+  "minAt": "2026-12-09"
  },
  "sannois||95": {
   "dept": "95",
