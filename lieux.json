@@ -106,15 +106,6 @@
   "min": 89,
   "minAt": "2026-12-06"
  },
- "bezons||95": {
-  "dept": "95",
-  "km": 19.9,
-  "label": "Bezons",
-  "lat": 48.92713,
-  "lon": 2.21488,
-  "min": 71,
-  "minAt": "2026-12-08"
- },
  "bobigny|93000|93": {
   "dept": "93",
   "km": 3.1,
@@ -160,6 +151,7 @@
   "min": null,
   "minAt": "2026-11-14"
  },
+ "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -396,6 +388,7 @@
   "min": 78,
   "minAt": "2026-11-12"
  },
+ "delle||IDF": {},
  "drancy||93": {
   "km": 3.8,
   "label": "Drancy",
@@ -421,6 +414,24 @@
   "lon": 2.99964,
   "min": null,
   "minAt": "2026-11-19"
+ },
+ "ferrières-en-brie||77": {
+  "dept": "77",
+  "km": 18.5,
+  "label": "Ferrières-en-Brie",
+  "lat": 48.82469,
+  "lon": 2.70772,
+  "min": 83,
+  "minAt": "2026-12-09"
+ },
+ "fontainebleau||77": {
+  "dept": "77",
+  "km": 57.4,
+  "label": "Fontainebleau",
+  "lat": 48.40781,
+  "lon": 2.70278,
+  "min": 116,
+  "minAt": "2026-12-09"
  },
  "fontenay-sous-bois||94": {
   "km": 6.0,
@@ -456,15 +467,6 @@
   "min": 84,
   "minAt": "2026-11-26"
  },
- "garges-lès-gonesse||95": {
-  "dept": "95",
-  "km": 9.6,
-  "label": "Garges-lès-Gonesse",
-  "lat": 48.96975,
-  "lon": 2.40086,
-  "min": 74,
-  "minAt": "2026-12-03"
- },
  "gennevilliers||92": {
   "km": 14.3,
   "label": "Gennevilliers",
@@ -498,6 +500,15 @@
   "lon": 2.57648,
   "min": 56,
   "minAt": "2026-12-06"
+ },
+ "goussainville||95": {
+  "dept": "95",
+  "km": 13.9,
+  "label": "Goussainville",
+  "lat": 49.02773,
+  "lon": 2.46692,
+  "min": 81,
+  "minAt": "2026-12-09"
  },
  "grands magasins||75": {},
  "hardricourt||IDF": {
@@ -579,6 +590,15 @@
   "min": 64,
   "minAt": "2026-11-14"
  },
+ "la queue-en-brie||94": {
+  "dept": "94",
+  "km": 14.8,
+  "label": "La Queue-en-Brie",
+  "lat": 48.78623,
+  "lon": 2.57913,
+  "min": 88,
+  "minAt": "2026-12-09"
+ },
  "lagny-sur-marne||77": {
   "dept": "77",
   "km": 16.5,
@@ -650,15 +670,6 @@
   "min": 30,
   "minAt": "2026-12-01"
  },
- "les clayes-sous-bois||IDF": {
-  "dept": "78",
-  "km": 37.9,
-  "label": "Les Clayes-sous-Bois",
-  "lat": 48.81651,
-  "lon": 1.98385,
-  "min": 118,
-  "minAt": "2026-11-17"
- },
  "levallois-perret||92": {
   "dept": "92",
   "km": 14.5,
@@ -675,6 +686,15 @@
   "lon": 2.54793,
   "min": 120,
   "minAt": "2026-11-15"
+ },
+ "livry-gargan||93": {
+  "dept": "93",
+  "km": 3.9,
+  "label": "Livry-Gargan",
+  "lat": 48.91766,
+  "lon": 2.53377,
+  "min": 22,
+  "minAt": "2026-12-09"
  },
  "lognes||77": {
   "dept": "77",
@@ -772,6 +792,15 @@
   "lon": 2.34056,
   "min": 93,
   "minAt": "2026-12-03"
+ },
+ "montmagny||95": {
+  "dept": "95",
+  "km": 12.4,
+  "label": "Montmagny",
+  "lat": 48.96767,
+  "lon": 2.34704,
+  "min": 79,
+  "minAt": "2026-12-09"
  },
  "montreuil||93": {
   "km": 5.2,
@@ -973,6 +1002,24 @@
   "lon": 2.41541,
   "min": 69,
   "minAt": "2026-12-03"
+ },
+ "paris 13e arrondissement|75013|75": {
+  "dept": "75",
+  "km": 12.0,
+  "label": "Paris 13e Arrondissement",
+  "lat": 48.83019,
+  "lon": 2.365,
+  "min": 66,
+  "minAt": "2026-12-09"
+ },
+ "paris 14e arrondissement|75014|75": {
+  "dept": "75",
+  "km": 14.4,
+  "label": "Paris 14e Arrondissement",
+  "lat": 48.83011,
+  "lon": 2.32303,
+  "min": 66,
+  "minAt": "2026-12-09"
  },
  "paris 15e arrondissement|75015|75": {
   "dept": "75",
@@ -1406,6 +1453,15 @@
   "min": 83,
   "minAt": "2026-11-19"
  },
+ "vaujours||93": {
+  "dept": "93",
+  "km": 7.6,
+  "label": "Vaujours",
+  "lat": 48.93408,
+  "lon": 2.57833,
+  "min": 43,
+  "minAt": "2026-12-09"
+ },
  "vauréal||IDF": {
   "dept": "95",
   "km": 36.4,
@@ -1522,7 +1578,6 @@
   "min": 49,
   "minAt": "2026-11-13"
  },
- "vineuil||": {},
  "vitry-sur-seine||94": {
   "dept": "94",
   "km": 14.3,
@@ -1540,6 +1595,15 @@
   "lon": 2.76449,
   "min": 132,
   "minAt": "2026-11-17"
+ },
+ "vémars|95470|95": {
+  "dept": "95",
+  "km": 19.4,
+  "label": "Vémars",
+  "lat": 49.06907,
+  "lon": 2.57029,
+  "min": 88,
+  "minAt": "2026-12-09"
  },
  "égly||IDF": {
   "dept": "91",
