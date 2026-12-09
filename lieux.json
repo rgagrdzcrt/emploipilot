@@ -151,7 +151,6 @@
   "min": null,
   "minAt": "2026-11-14"
  },
- "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -213,15 +212,6 @@
   "min": 67,
   "minAt": "2026-12-07"
  },
- "chanteloup-en-brie|77600|77": {
-  "dept": "77",
-  "km": 19.3,
-  "label": "Chanteloup-en-Brie",
-  "lat": 48.85986,
-  "lon": 2.74125,
-  "min": 95,
-  "minAt": "2026-12-08"
- },
  "charles-de-gaulles aéroport||95": {
   "dept": "95",
   "km": 10.8,
@@ -257,6 +247,15 @@
   "lon": 2.5415,
   "min": 81,
   "minAt": "2026-11-14"
+ },
+ "chessy|77700|77": {
+  "dept": "77",
+  "km": 20.7,
+  "label": "Chessy",
+  "lat": 48.87144,
+  "lon": 2.76478,
+  "min": 106,
+  "minAt": "2026-12-09"
  },
  "chevilly-larue||94": {
   "dept": "94",
@@ -414,15 +413,6 @@
   "min": null,
   "minAt": "2026-11-19"
  },
- "ferrières-en-brie||77": {
-  "dept": "77",
-  "km": 18.5,
-  "label": "Ferrières-en-Brie",
-  "lat": 48.82469,
-  "lon": 2.70772,
-  "min": 83,
-  "minAt": "2026-12-08"
- },
  "fontenay-sous-bois||94": {
   "km": 6.0,
   "label": "Fontenay-sous-Bois",
@@ -579,15 +569,6 @@
   "lon": 2.24441,
   "min": 64,
   "minAt": "2026-11-14"
- },
- "la queue-en-brie||94": {
-  "dept": "94",
-  "km": 14.8,
-  "label": "La Queue-en-Brie",
-  "lat": 48.78623,
-  "lon": 2.57913,
-  "min": 88,
-  "minAt": "2026-12-08"
  },
  "lagny-sur-marne||77": {
   "dept": "77",
@@ -801,15 +782,6 @@
   "min": 122,
   "minAt": "2026-12-05"
  },
- "montmagny||95": {
-  "dept": "95",
-  "km": 12.4,
-  "label": "Montmagny",
-  "lat": 48.96767,
-  "lon": 2.34704,
-  "min": 79,
-  "minAt": "2026-12-08"
- },
  "montreuil||93": {
   "km": 5.2,
   "label": "Montreuil",
@@ -826,15 +798,6 @@
   "lon": 2.31621,
   "min": 70,
   "minAt": "2026-11-12"
- },
- "montsoult||95": {
-  "dept": "95",
-  "km": 22.3,
-  "label": "Montsoult",
-  "lat": 49.06858,
-  "lon": 2.31183,
-  "min": 90,
-  "minAt": "2026-11-21"
  },
  "montsoult||IDF": {
   "dept": "95",
@@ -1302,15 +1265,6 @@
   "min": 56,
   "minAt": "2026-11-12"
  },
- "saint-thibault-des-vignes|77400|77": {
-  "dept": "77",
-  "km": 14.8,
-  "label": "Saint-Thibault-des-Vignes",
-  "lat": 48.86172,
-  "lon": 2.67667,
-  "min": 83,
-  "minAt": "2026-12-08"
- },
  "sannois||95": {
   "dept": "95",
   "km": 18.6,
@@ -1442,33 +1396,6 @@
   "lon": 2.28637,
   "min": 83,
   "minAt": "2026-11-19"
- },
- "varennes-sur-seine||IDF": {
-  "dept": "77",
-  "km": 67.3,
-  "label": "Varennes-sur-Seine",
-  "lat": 48.37832,
-  "lon": 2.9389,
-  "min": 134,
-  "minAt": "2026-12-07"
- },
- "vaucresson||92": {
-  "dept": "92",
-  "km": 24.6,
-  "label": "Vaucresson",
-  "lat": 48.84057,
-  "lon": 2.16348,
-  "min": 86,
-  "minAt": "2026-12-04"
- },
- "vaujours||93": {
-  "dept": "93",
-  "km": 7.6,
-  "label": "Vaujours",
-  "lat": 48.93408,
-  "lon": 2.57833,
-  "min": 43,
-  "minAt": "2026-11-30"
  },
  "vauréal||IDF": {
   "dept": "95",
@@ -1604,15 +1531,6 @@
   "lon": 2.76449,
   "min": 132,
   "minAt": "2026-11-17"
- },
- "vémars|95470|95": {
-  "dept": "95",
-  "km": 19.4,
-  "label": "Vémars",
-  "lat": 49.06907,
-  "lon": 2.57029,
-  "min": 88,
-  "minAt": "2026-12-08"
  },
  "égly||IDF": {
   "dept": "91",
