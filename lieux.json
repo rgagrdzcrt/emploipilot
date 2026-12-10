@@ -1285,15 +1285,6 @@
   "min": 84,
   "minAt": "2026-11-19"
  },
- "saint-maur-des-fossés||94": {
-  "dept": "94",
-  "km": 11.5,
-  "label": "Saint-Maur-des-Fossés",
-  "lat": 48.79994,
-  "lon": 2.4918,
-  "min": 70,
-  "minAt": "2026-12-02"
- },
  "saint-ouen-sur-seine||93": {
   "dept": "93",
   "km": 11.1,
