@@ -159,6 +159,15 @@
   "min": 77,
   "minAt": "2026-11-12"
  },
+ "brie-comte-robert||77": {
+  "dept": "77",
+  "km": 25.7,
+  "label": "Brie-Comte-Robert",
+  "lat": 48.68978,
+  "lon": 2.61659,
+  "min": 118,
+  "minAt": "2026-12-11"
+ },
  "bry-sur-marne||94": {
   "dept": "94",
   "km": 7.7,
@@ -258,6 +267,24 @@
   "min": 81,
   "minAt": "2026-11-14"
  },
+ "chessy|77700|77": {
+  "dept": "77",
+  "km": 20.7,
+  "label": "Chessy",
+  "lat": 48.87144,
+  "lon": 2.76478,
+  "min": 106,
+  "minAt": "2026-12-11"
+ },
+ "chessy||77": {
+  "dept": "77",
+  "km": 20.7,
+  "label": "Chessy",
+  "lat": 48.87144,
+  "lon": 2.76478,
+  "min": 106,
+  "minAt": "2026-12-11"
+ },
  "chevilly-larue||94": {
   "dept": "94",
   "km": 18.1,
@@ -290,6 +317,15 @@
   "lon": 2.66878,
   "min": 67,
   "minAt": "2026-11-12"
+ },
+ "clichy-sous-bois||93": {
+  "dept": "93",
+  "km": 4.0,
+  "label": "Clichy-sous-Bois",
+  "lat": 48.90645,
+  "lon": 2.53953,
+  "min": 43,
+  "minAt": "2026-12-11"
  },
  "clichy||92": {
   "dept": "92",
@@ -441,6 +477,15 @@
   "min": 150,
   "minAt": "2026-12-08"
  },
+ "fosses||95": {
+  "dept": "95",
+  "km": 21.8,
+  "label": "Fosses",
+  "lat": 49.09881,
+  "lon": 2.50543,
+  "min": 102,
+  "minAt": "2026-12-11"
+ },
  "franconville||95": {
   "km": 21.3,
   "label": "Franconville",
@@ -457,6 +502,15 @@
   "lon": 2.32454,
   "min": 84,
   "minAt": "2026-11-26"
+ },
+ "garches||92": {
+  "dept": "92",
+  "km": 22.6,
+  "label": "Garches",
+  "lat": 48.84709,
+  "lon": 2.18829,
+  "min": 79,
+  "minAt": "2026-12-11"
  },
  "garges-lès-gonesse||95": {
   "dept": "95",
@@ -554,6 +608,15 @@
   "lon": 2.47193,
   "min": 65,
   "minAt": "2026-12-05"
+ },
+ "l'haÿ-les-roses||94": {
+  "dept": "94",
+  "km": 17.6,
+  "label": "L'Haÿ-les-Roses",
+  "lat": 48.77685,
+  "lon": 2.34199,
+  "min": 84,
+  "minAt": "2026-12-11"
  },
  "la courneuve||93": {
   "km": 6.9,
@@ -739,7 +802,6 @@
   "min": 106,
   "minAt": "2026-11-12"
  },
- "marne-la-vallée||77": {},
  "marolles-en-brie|94440|94": {
   "dept": "94",
   "km": 19.3,
@@ -784,6 +846,15 @@
   "lon": 2.34056,
   "min": 93,
   "minAt": "2026-12-03"
+ },
+ "montmagny||95": {
+  "dept": "95",
+  "km": 12.4,
+  "label": "Montmagny",
+  "lat": 48.96767,
+  "lon": 2.34704,
+  "min": 79,
+  "minAt": "2026-12-11"
  },
  "montreuil||93": {
   "km": 5.2,
@@ -1058,6 +1129,15 @@
   "min": 53,
   "minAt": "2026-11-12"
  },
+ "paris 20e arrondissement|75020|75": {
+  "dept": "75",
+  "km": 7.8,
+  "label": "Paris 20e Arrondissement",
+  "lat": 48.86337,
+  "lon": 2.39715,
+  "min": 49,
+  "minAt": "2026-12-11"
+ },
  "paris 2e arrondissement|75002|75": {
   "dept": "75",
   "km": 11.3,
@@ -1223,6 +1303,15 @@
   "minAt": "2026-11-12"
  },
  "république||": {},
+ "saint-brice-sous-forêt||95": {
+  "dept": "95",
+  "km": 14.7,
+  "label": "Saint-Brice-sous-Forêt",
+  "lat": 49.00169,
+  "lon": 2.35117,
+  "min": 87,
+  "minAt": "2026-12-11"
+ },
  "saint-cloud||92": {
   "dept": "92",
   "km": 20.9,
@@ -1241,15 +1330,6 @@
   "min": 57,
   "minAt": "2026-11-12"
  },
- "saint-leu-la-forêt||95": {
-  "dept": "95",
-  "km": 21.5,
-  "label": "Saint-Leu-la-Forêt",
-  "lat": 49.0133,
-  "lon": 2.24294,
-  "min": 80,
-  "minAt": "2026-12-03"
- },
  "saint-mandé||94": {
   "dept": "94",
   "km": 8.4,
@@ -1267,6 +1347,15 @@
   "lon": 2.69192,
   "min": 84,
   "minAt": "2026-11-19"
+ },
+ "saint-maur-des-fossés||94": {
+  "dept": "94",
+  "km": 11.5,
+  "label": "Saint-Maur-des-Fossés",
+  "lat": 48.79994,
+  "lon": 2.4918,
+  "min": 81,
+  "minAt": "2026-12-11"
  },
  "saint-ouen-sur-seine||93": {
   "dept": "93",
@@ -1312,15 +1401,6 @@
   "lon": 2.38241,
   "min": 81,
   "minAt": "2026-11-17"
- },
- "sceaux||92": {
-  "dept": "92",
-  "km": 19.7,
-  "label": "Sceaux",
-  "lat": 48.77719,
-  "lon": 2.29615,
-  "min": 80,
-  "minAt": "2026-11-27"
  },
  "serris||77": {
   "km": 22.8,
@@ -1390,6 +1470,15 @@
   "lon": 2.38699,
   "min": 90,
   "minAt": "2026-11-12"
+ },
+ "torcy|71210|77": {
+  "dept": "77",
+  "km": 13.3,
+  "label": "Torcy",
+  "lat": 48.84628,
+  "lon": 2.64446,
+  "min": 86,
+  "minAt": "2026-12-11"
  },
  "torcy||77": {
   "dept": "77",
@@ -1587,5 +1676,14 @@
   "lon": 2.21978,
   "min": 121,
   "minAt": "2026-11-17"
+ },
+ "épinay-sur-seine||93": {
+  "dept": "93",
+  "km": 13.6,
+  "label": "Épinay-sur-Seine",
+  "lat": 48.95527,
+  "lon": 2.31691,
+  "min": 67,
+  "minAt": "2026-12-11"
  }
 }
