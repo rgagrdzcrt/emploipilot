@@ -7,8 +7,8 @@
     "vente",
     "restauration"
   ],
-  "categoriesEnPause": ["rayon", "vente", "restauration"],
-  "_notePause": "Zia a un emploi (12/12/2026) : ses métiers ne sont plus collectés. Ses annonces déjà reçues restent jusqu'à la purge habituelle. Pour reprendre, vider cette liste.",
+  "categoriesEnPause": ["rayon", "vente", "restauration", "tri", "encadrement"],
+  "_notePause": "Zia a un emploi (12/12/2026) : rayon, vente et restauration ne sont plus collectés. Ryan ne cherche que du stock et de la logistique (12/12/2026) : tri et encadrement aussi en pause. Les annonces déjà reçues restent jusqu'à la purge habituelle. Pour reprendre un métier, le retirer de cette liste.",
   "feeds": [],
   "profilRecherche": {
     "enabled": true,

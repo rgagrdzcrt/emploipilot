@@ -11,36 +11,36 @@
 /* ---------- Jetons ---------- */
 :root {
   color-scheme: light;
-  --bg: #f3f3ef; --surface: #ffffff; --surface-2: #f8f8f5; --surface-3: #ececE6;
-  --ink: #121316; --ink-2: #383a40; --muted: #5c5e65; --faint: #8b8d93;
-  --line: #e2e2db; --line-strong: #c8c8bf;
-  --brand: #121316; --brand-ink: #ffffff; --focus: #2a4fc4;
-  --signal: #ffc21c; --signal-ink: #121316; --signal-soft: #fff2c7; --signal-text: #6b4d00;
+  --bg: #f4f5f7; --surface: #ffffff; --surface-2: #f8f9fb; --surface-3: #eceef2;
+  --ink: #141821; --ink-2: #353b48; --muted: #646b7a; --faint: #959cab;
+  --line: #e4e7ec; --line-strong: #cdd2da;
+  --brand: #1e3a8a; --brand-ink: #ffffff; --focus: #2563eb;
+  --signal: #f97316; --signal-ink: #141821; --signal-soft: #fff1e6; --signal-text: #b54708;
   --accent: var(--signal); --accent-soft: var(--signal-soft); --accent-ink: var(--signal-text);
-  --ok: #1d7a4b; --wait: #9a5800; --talk: #2a4fc4; --no: #b42a22;
-  --st-examiner: #5c5e65; --st-postuler: #6b4d00; --st-envoyee: var(--ok); --st-entretien: var(--talk);
-  --st-relancer: var(--wait); --st-refus: var(--no); --st-ignoree: #5c5e65;
-  --stock: var(--ink); --encadrement: var(--ink); --tri: var(--ink); --prepa: var(--ink); --aero: var(--ink); --rayon: var(--ink); --vente: var(--ink);
-  --radius-sm: 8px; --radius: 12px; --radius-lg: 12px;
+  --ok: #15803d; --wait: #b45309; --talk: #1d4ed8; --no: #b91c1c;
+  --st-examiner: #646b7a; --st-postuler: #b54708; --st-envoyee: var(--ok); --st-entretien: var(--talk);
+  --st-relancer: var(--wait); --st-refus: var(--no); --st-ignoree: #646b7a;
+  --stock: var(--brand); --encadrement: var(--ink); --tri: var(--ink); --prepa: var(--ink); --aero: var(--ink); --rayon: var(--ink); --vente: var(--ink);
+  --radius-sm: 8px; --radius: 12px; --radius-lg: 16px;
   --shadow-xs: none;
-  --shadow-sm: 0 1px 2px rgba(18, 19, 22, .05), 0 3px 10px rgba(18, 19, 22, .05);
-  --shadow: 0 1px 2px rgba(18, 19, 22, .05), 0 8px 24px rgba(18, 19, 22, .07);
-  --shadow-lg: 0 2px 6px rgba(18, 19, 22, .08), 0 18px 48px rgba(18, 19, 22, .16);
-  --nav-bg: rgba(255, 255, 255, .88);
-  --display: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  --label: 500 12px/16px var(--mono);
+  --shadow-sm: 0 1px 2px rgba(20, 24, 33, .04), 0 2px 8px rgba(20, 24, 33, .05);
+  --shadow: 0 1px 2px rgba(20, 24, 33, .05), 0 6px 18px rgba(20, 24, 33, .07);
+  --shadow-lg: 0 2px 6px rgba(20, 24, 33, .08), 0 16px 40px rgba(20, 24, 33, .14);
+  --nav-bg: rgba(255, 255, 255, .92);
+  --display: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --label: 600 12px/16px var(--sans);
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0e0f11; --surface: #17181b; --surface-2: #1c1d21; --surface-3: #26272c;
-  --ink: #ededE8; --ink-2: #c8c9c4; --muted: #9d9fa4; --faint: #6f7177;
-  --line: #2a2b30; --line-strong: #3d3e44;
-  --brand: #ededE8; --brand-ink: #121316; --focus: #8aa2ff;
-  --signal: #ffc933; --signal-soft: #2f2711; --signal-text: #ffd666;
-  --ok: #4cc38a; --wait: #f0a845; --talk: #8aa2ff; --no: #f2786d;
-  --st-examiner: #a3a5aa; --st-postuler: #ffd666; --st-ignoree: #a3a5aa;
+  --bg: #0c0e13; --surface: #151922; --surface-2: #1a1f2a; --surface-3: #232a37;
+  --ink: #eef0f4; --ink-2: #c9ceda; --muted: #9aa2b1; --faint: #6b7385;
+  --line: #262c39; --line-strong: #373e4d;
+  --brand: #8fb0ff; --brand-ink: #0c0e13; --focus: #8fb0ff;
+  --signal: #fb923c; --signal-soft: #2b1d12; --signal-text: #fdba74;
+  --ok: #4ade80; --wait: #fbbf24; --talk: #93b4ff; --no: #f87171;
+  --st-examiner: #9aa2b1; --st-postuler: #fdba74; --st-ignoree: #9aa2b1;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
   --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .35);
   --shadow-lg: 0 2px 6px rgba(0, 0, 0, .5), 0 24px 60px rgba(0, 0, 0, .6);
@@ -682,3 +682,9 @@ td { padding: 12px 16px; font-size: 14px; }
   .q-main button { font-size: 15px; }
   .top h1 { font-size: 27px; }
 }
+
+/* ---------- Refonte du 12/12/2026 : bleu nuit et orange, police Inter, en-tête plus calme ---------- */
+.hero-art, .top .eyebrow, .top .motto { display: none !important; }
+.apps-search { flex: 1 1 240px; min-width: 0; max-width: 420px; height: 40px; padding: 0 14px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); color: var(--ink); font: inherit; }
+.apps-search::placeholder { color: var(--faint); }
+.apps-search:focus { outline: 2px solid var(--focus); outline-offset: 1px; }

@@ -58,13 +58,6 @@ function quaiCard(o) {
     + `<button class="prep-main" onclick="prep('${o.id}')">Préparer${ic('arrow')}</button></div></article>`;
 }
 
-/** Relance : jours écoulés depuis l'envoi (J+n). */
-function quaiDelay(o) {
-  if (o.status !== 'À relancer' || !o.appliedDate) return '';
-  const days = Math.max(0, Math.floor((Date.now() - new Date(o.appliedDate + 'T12:00:00')) / 864e5));
-  return ` <span class="q-delay" title="Jours depuis l’envoi">J+${days}</span>`;
-}
-
 /** Tri et file : fermer, rang, métier parcouru, avancement, puis l'offre. */
 function quaiPilotHead(o, cat, total) {
   const n = pilot.i + 1, label = pilot.mode === 'triage' ? 'Tri' : pilot.single ? 'Préparer' : 'File';
@@ -279,7 +272,6 @@ function quaiGo(dest) {
   const reach = sel => setTimeout(() => document.querySelector(sel)?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 380);
   const apps = filter => { uiAppsFilter = filter; tab('applications'); uiRenderApps(); };
   ({
-    relances: () => apps('À relancer'),
     entretiens: () => apps('Entretien'),
     backup: () => { tab('export'); reach('#downloadData'); },
     types: () => { tab('profile'); reach('#jobTypes'); },
@@ -289,20 +281,12 @@ function quaiGo(dest) {
   }[dest] || (() => tab(dest)))();
 }
 
-/** Bloc « À surveiller » : relances, entretiens, mails récents. */
+/** Bloc « À surveiller » : entretiens. */
 function quaiWatchHtml() {
-  const relances = offers.filter(o => o.status === 'À relancer').length;
   const talks = offers.filter(o => o.status === 'Entretien').length;
-  let mails = 0;
-  if (ACTIVE_PROFILE.mails) {
-    const recent = Date.now() - 14 * 864e5;
-    mails = ((uiMailData().mails) || []).filter(m => ['entretien', 'action', 'reponse'].includes(m.label) && m.at >= recent).length;
-  }
   const s = n => (n > 1 ? 's' : '');
   const rows = [
-    relances && ['relances', 'wait', 'clock', `${relances} relance${s(relances)} à faire`, `Sans réponse depuis ${RELANCE_DAYS} jours ou plus`],
     talks && ['entretiens', 'talk', 'calendar', `${talks} entretien${s(talks)}`, 'Suivi des candidatures'],
-    mails && ['mails', 'ok', 'inbox', `${mails} mail${s(mails)} à lire`, 'Réponses et entretiens des 14 derniers jours'],
   ].filter(Boolean);
   return rows.length
     ? rows.map(([go, tone, icon, t, sub]) => `<button type="button" class="q-li" data-go="${go}"><span class="q-ico ${tone}">${ic(icon)}</span>`
@@ -392,18 +376,6 @@ if (QUAI) {
   window.updatePilotBar = function () { quaiPilotBar.apply(this, arguments); quaiRefresh(); };
   const quaiSyncState = setSyncState;
   window.setSyncState = function (text, error) { quaiSyncState.apply(this, arguments); quaiSync(text, error); };
-  // Pastille de Suivi : les relances à faire (le total des candidatures est dans l'onglet).
-  const quaiCounts = uiRefreshCounts;
-  window.uiRefreshCounts = function () {
-    quaiCounts.apply(this, arguments);
-    if (typeof offers === 'undefined') return;
-    const n = offers.filter(o => o.status === 'À relancer').length;
-    document.querySelectorAll('[data-nav-count="applications"]').forEach(el => {
-      el.textContent = n || '';
-      el.hidden = !n;
-      el.title = n ? n + ' relance' + (n > 1 ? 's' : '') + ' à faire' : '';
-    });
-  };
 
   document.addEventListener('DOMContentLoaded', () => {
     quaiNav();

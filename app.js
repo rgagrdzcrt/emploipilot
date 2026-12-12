@@ -92,7 +92,7 @@ if (location.protocol === 'http:' || location.protocol === 'https:') {
       applySyncCache(); // statuts posés sur un autre appareil
       render(); // d'abord l'affichage : un stockage plein ne doit jamais vider la liste
       storeOffers();
-      autoRelances();
+      migrateRelances();
       afterRemoteLoad();
     })
     .catch(error => console.error('Chargement des offres :', error));

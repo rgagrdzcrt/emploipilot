@@ -78,16 +78,16 @@ test('« À postuler » : règles d’intitulé limitées aux métiers de la log
     ACTIVE_PROFILE: ryan, CATS: ryan.cats, categoryOf: o => o.category || 'stock', sectorOf: o => o.sector || '',
   });
   const cases = [
-    // Encadrement (revue du 21/11/2026) : chefs de rayon et de caisse oui, responsables ou adjoints de magasin non.
-    ['Responsable de point de vente', 'encadrement', '', true], ['Chef de caisse', 'encadrement', '', false],
-    ['Responsable adjoint de magasin', 'encadrement', '', true], ['Chef de rayon fruits et légumes', 'encadrement', '', false],
-    ['Manager Drive (F/H) - Hypermarché', 'encadrement', '', false],
+    // Encadrement et tri : hors du périmètre de Ryan depuis le 12/12/2026 (stock et logistique seulement).
+    ['Responsable de point de vente', 'encadrement', '', true], ['Chef de caisse', 'encadrement', '', true],
+    ['Responsable adjoint de magasin', 'encadrement', '', true], ['Chef de rayon fruits et légumes', 'encadrement', '', true],
+    ['Manager Drive (F/H) - Hypermarché', 'encadrement', '', true],
     // Stock : ni gros sites, quai, manutention ou livraison ; « Stock Manager », chef d'équipe et coordinateur restent.
     ['Responsable de Secteur Logistique H/F', 'stock', '', true], ['Chef d’équipe logistique', 'stock', '', false],
-    ['Agent de quai H/F', 'stock', '', true], ['Agent de quai H/F', 'tri', '', false], ['MAGASINIER LIVREUR', 'stock', '', true],
+    ['Agent de quai H/F', 'stock', '', true], ['Agent de quai H/F', 'tri', '', true], ['MAGASINIER LIVREUR', 'stock', '', true],
     ['Stock Manager H/F', 'stock', '', false], ['Coordinateur logistique', 'stock', '', false],
     ['Préparateur de commandes vendeur', 'stock', '', true],
-    ['Agent de tri', 'tri', 'CACES 1 obligatoire.', true], ['Agent de tri', 'tri', '', false],
+    ['Agent de tri', 'tri', 'CACES 1 obligatoire.', true], ['Agent de tri', 'tri', '', true],
   ];
   for (const [title, category, notes, expected] of cases) {
     assert.strictEqual(r.isPurged({ status: 'À postuler', title, category, notes }), expected, title);
@@ -109,7 +109,7 @@ test('profil de Ryan : chaque onglet a libellé, icône, CV, modèle de lettre, 
   vm.runInContext(read('letters.js') + ';this.__lt = LETTER_TAILOR;', ctx);
   const html = read('index.html'), pilot = read('pilot.js');
   // Préparation de commandes et logistique aéroport retirées le 27/11/2026.
-  assert.deepStrictEqual([...ryan.cats], ['stock', 'encadrement', 'tri']);
+  assert.deepStrictEqual([...ryan.cats], ['stock']);
   for (const c of ryan.cats) {
     assert.ok(ctx.__info[c] && ctx.__info[c].label, `libellé ${c}`);
     assert.ok(html.includes(`<symbol id="i-${ctx.__info[c].icon}"`), `icône ${c}`);
@@ -374,7 +374,7 @@ test('niveaux RGRD : cœur de cible, bon, repli (choix du 26/11/2026)', () => {
     ['EMPLOYÉ(E) LOGISTIQUE ET RÉASSORT BOUTIQUE', 'stock', 'coeur'],
     ['Magasinier H/F', 'stock', 'bon'], ['Magasinier - Préparateur de commandes', 'stock', 'bon'],
     ['Agent logistique H/F', 'stock', 'repli'], ['Opérateur polyvalent logistique', 'stock', 'repli'],
-    ['Agent logistique - préparateur en extra', 'stock', 'repli'], ['Manager de rayon frais', 'encadrement', 'repli'],
+    ['Agent logistique - préparateur en extra', 'stock', 'repli'],
   ];
   for (const [title, category, tier] of cases) assert.strictEqual(t.tierOf({ title, category }), tier, title);
   // Recherche pilotée par le CV (26/11/2026) : responsable logistique dans la santé et magasinier chez un

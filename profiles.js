@@ -31,7 +31,7 @@ const ZCRT_PROFILES = {
     design: 'quai',
     // Encadrement : CV « rayon » (chef de rayon chez Monoprix, référent chez E.Leclerc), comme la lettre.
     cv: {
-      stock: 'CV_Ryan_Gazard_stock.pdf', tri: 'CV_Ryan_Gazard_stock.pdf', encadrement: 'CV_Ryan_Gazard_rayon.pdf',
+      stock: 'CV_Ryan_Gazard_stock.pdf',
     },
     ns: '',                      // clés historiques, sans suffixe
     syncFile: 'zcrt-suivi.json', // lu aussi par mail.py (tri Gmail)
@@ -41,7 +41,8 @@ const ZCRT_PROFILES = {
     // en magasin, logistique aéroport, tri (sans inventoriste depuis le 21/11/2026).
     // Préparation de commandes et logistique aéroport retirées le 27/11/2026 (offres sans intérêt pour
     // Ryan) : plus collectées (sources.json), ni versées dans l'onglet Stock (collect.py, prep_named_first).
-    cats: ['stock', 'encadrement', 'tri'],
+    // Stock & logistique seulement (12/12/2026) : tri et encadrement retirés, non collectés (sources.json).
+    cats: ['stock'],
     tag: 'Logistique & magasin',  // étiquette du bandeau d'accueil
     // Tri au doigt : préparateur de commandes en dernier (surqualifié, gardé en solution de repli).
     // Remplacé par les niveaux ci-dessous (tiers), qui le mettent aussi en repli.
@@ -56,7 +57,7 @@ const ZCRT_PROFILES = {
     // (prestataires) les postes de logistique et de magasin ; plus d'aéroport depuis le 27/11/2026 ;
     // sous minFit points d'adéquation au CV (pilot.js, cvFit), une offre « bon » passe en repli.
     tiers: {
-      repliCats: ['tri', 'encadrement'],
+      repliCats: [],
       coeur: /stockist|stockman|r[eé]assort|(?:gestionnaire|coordinat|responsable|charg[eé]|contr[oô]l|adjoint|assistant|technicien|agent|employ[eé])\S*(?:\s+\S+){0,3}?\s+(?:de\s+|des\s+|du\s+|en\s+|aux\s+)?stocks?\b|stock\s+(?:manager|controller|associate)|logisticien/i,
       coeurSectors: {
         // Pas « Agent de service logistique » (EHPAD, hôpital : entretien et repas).

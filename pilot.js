@@ -4,7 +4,7 @@
  * - File de candidature : ouvre l'annonce, copie la lettre personnalisée,
  *   marque la candidature envoyée.
  * - Modèles de lettre par métier et « Mes infos » à copier en un clic.
- * - Score de priorité (zone, contrat, fraîcheur) et relances automatiques.
+ * - Score de priorité (zone, contrat, fraîcheur).
  * - Synchronisation téléphone / PC via un gist GitHub secret.
  *
  * Chargé avant le script principal d'index.html : ce fichier ne fait que
@@ -65,7 +65,6 @@ function purgeOffers() {
   offers = kept;
   storeOffers();
 }
-const RELANCE_DAYS = 7;
 
 const RYAN_TEMPLATES = {
   stock: `Madame, Monsieur,
@@ -307,29 +306,6 @@ function fillTemplate(o) {
     .replace(/\{(\w+)\}/g, (m, k) => (k in vars ? (vars[k] || '') : m))
     .replace(/^[ \t]*—[ \t]*|[ \t]*—[ \t]*$/gm, '') // « tél — e-mail » avec une info vide
     .replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
-}
-
-/** Message de relance pour une candidature restée sans réponse. */
-function relanceText(o) {
-  const i = infosOf();
-  const company = (!o.company || /à vérifier/i.test(o.company)) ? '' : o.company;
-  let poste = cleanTitle(o.title);
-  if (poste && !/^[A-ZÀ-Ý]{2}/.test(poste)) poste = poste.charAt(0).toLowerCase() + poste.slice(1);
-  const de = /^[aeiouyhàâéèêëîïôûü]/i.test(poste) ? "d'" : 'de ';
-  const quand = o.appliedDate
-    ? 'Le ' + new Date(o.appliedDate + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }) + ', je'
-    : "Il y a quelques jours, j'";
-  const signature = [[i.prenom, i.nom].filter(Boolean).join(' '), i.telephone, i.email].filter(Boolean).join(' — ');
-  return `Objet : Relance – candidature au poste ${de}${poste}
-
-Bonjour,
-
-${quand}${quand.endsWith("j'") ? 'ai' : ' vous ai'} envoyé ma candidature pour le poste ${de}${poste}${company ? ' chez ' + company : ''}. Je me permets de revenir vers vous, car ce poste m'intéresse toujours beaucoup.
-
-Je suis disponible ${i.disponibilite || 'rapidement'} et je peux venir en entretien quand cela vous convient.
-
-Bien cordialement,
-${signature}`.trim();
 }
 
 /* ---------- Score : adéquation entre l'offre et le CV du métier ----------
@@ -617,18 +593,11 @@ function setTrack(o, status) {
   if (status === 'Candidature envoyée' && !o.appliedDate) o.appliedDate = today();
 }
 
-function autoRelances() {
-  const limit = Date.now() - RELANCE_DAYS * 864e5;
+/** Les relances sont retirées (12/12/2026) : une candidature « À relancer » redevient « Candidature envoyée ». La date d'envoi est gardée. */
+function migrateRelances() {
   let n = 0;
-  offers.forEach(o => {
-    // Pas de relance quand l'entreprise a déjà répondu par e-mail.
-    if (o.status === 'Candidature envoyée' && !o.relanceAuto && o.mailKind !== 'reponse' && o.appliedDate && Date.parse(o.appliedDate) <= limit) {
-      setTrack(o, 'À relancer');
-      o.relanceAuto = true;
-      n++;
-    }
-  });
-  if (n) { save(); toast(n + ' candidature(s) à relancer'); }
+  offers.forEach(o => { if (o.status === 'À relancer') { setTrack(o, 'Candidature envoyée'); n++; } });
+  if (n) save();
 }
 
 /* ---------- Niveaux d'intérêt (profiles.js, tiers ; profil de Ryan, 26/11/2026) ---------- */
@@ -1014,19 +983,6 @@ function drawPilot() {
   const chips = INFO_FIELDS.filter(([k]) => infos[k])
     .map(([k, label]) => `<button class="chip" data-copy="${k}" title="${esc(infos[k])}">${esc(label)}</button>`).join('');
   const cv = cvOf(cat);
-  if (o.status === 'À relancer') {
-    card.innerHTML = `${head}
-    <div class="pilot-hint">Sans réponse depuis ${RELANCE_DAYS} jours ou plus : envoie ce message par e-mail, sur le site de l’annonce ou appelle le recruteur.</div>
-    <textarea id="pilotLetter" rows="12" aria-label="Message de relance">${esc(relanceText(o))}</textarea>
-    <div class="pilot-chips"><span class="small muted">Copier :</span> <button class="chip" data-copy="__letter">Message de relance</button> ${chips}</div>
-    <div class="pilot-actions">
-      <button data-act="go"><kbd>Entrée</kbd> Ouvrir l’annonce + copier le message</button>
-      <button class="ok" data-act="relanced"><kbd>Espace</kbd> Relance envoyée</button>
-      <button class="ghost" data-act="skip"><kbd>→</kbd> Plus tard</button>
-      <button class="ghost" data-act="undo" ${pilot.undo.length ? '' : 'disabled'}><kbd>←</kbd> Annuler</button>
-    </div>`;
-    return;
-  }
   if (QUAI) { card.innerHTML = quaiQueueBody(head, o, cv, chips); return; }
   card.innerHTML = `${head}
     <div class="pilot-hint">CV à joindre : <b>${cv ? esc(cv) : 'à définir dans Critères & modèles'}</b></div>
@@ -1186,7 +1142,7 @@ function initSwipe() {
 
 function pilotAct(action) {
   // File de candidature : « Candidature envoyée » fait s'envoler la carte avec un tampon ENVOYÉE.
-  if ((action === 'sent' || action === 'relanced') && pilot.mode === 'queue' && !pilot.flying && currentOffer()) {
+  if (action === 'sent' && pilot.mode === 'queue' && !pilot.flying && currentOffer()) {
     pilot.flying = true;
     return sentOut(() => { pilotAct(action); pilot.flying = false; });
   }
@@ -1215,7 +1171,6 @@ function pilotAct(action) {
   if (action === 'open') { if (o.url) window.open(o.url, '_blank', 'noopener'); return; }
   // Lettre affichée (modifications comprises) en fichier PDF ; pas pour un message de relance.
   if (action === 'pdf') {
-    if (isRelanceOpen()) return;
     if (typeof downloadLetterPdf !== 'function') { toast('Recharge la page pour télécharger la lettre en PDF'); return; }
     downloadLetterPdf(letterText(), o);
     return;
@@ -1226,17 +1181,15 @@ function pilotAct(action) {
     return;
   }
   if (action === 'skip') { pilot.i++; return drawPilot(); }
-  const status = { apply: 'À postuler', ignore: 'Ignorée', sent: 'Candidature envoyée', relanced: 'Candidature envoyée' }[action];
+  const status = { apply: 'À postuler', ignore: 'Ignorée', sent: 'Candidature envoyée' }[action];
   if (!status) return;
   pilot.undo.push({ id: o.id, status: o.status, appliedDate: o.appliedDate, i: pilot.i });
   setTrack(o, status);
-  if (action === 'relanced') { o.relanceDate = today(); toast('Relance notée'); }
   pilot.i++;
   save();
   drawPilot();
 }
 
-function isRelanceOpen() { const o = currentOffer(); return !!o && o.status === 'À relancer'; }
 
 function pilotKey(e) {
   if (!pilot) return;
@@ -1249,7 +1202,7 @@ function pilotKey(e) {
   const k = e.key.toLowerCase();
   const map = pilot.mode === 'triage'
     ? { a: 'apply', x: 'ignore', o: 'open', arrowright: 'skip', arrowleft: 'undo' }
-    : { enter: 'go', ' ': isRelanceOpen() ? 'relanced' : 'sent', o: 'open', p: 'pdf', x: 'ignore', arrowright: 'skip', arrowleft: 'undo' };
+    : { enter: 'go', ' ': 'sent', o: 'open', p: 'pdf', x: 'ignore', arrowright: 'skip', arrowleft: 'undo' };
   if (map[k]) { e.preventDefault(); pilotAct(map[k]); }
 }
 
@@ -1407,7 +1360,6 @@ async function readGist(id) {
   const mailFile = gist.files && gist.files[MAIL_FILE];
   if (mailFile) {
     store(MAIL_CACHE, mailFile.truncated ? await (await fetch(mailFile.raw_url)).text() : mailFile.content);
-    if (typeof uiRenderMails === 'function') uiRenderMails();
   }
   const file = gist.files && gist.files[SYNC_FILE];
   if (!file) return {};
@@ -1571,7 +1523,6 @@ function enableSync() {
 
 function disableSync() {
   [SYNC_TOKEN, SYNC_GIST, SYNC_CACHE, MAIL_CACHE].forEach(k => store(k, null));
-  if (typeof uiRenderMails === 'function') uiRenderMails();
   setSyncState('Synchronisation désactivée sur cet appareil');
 }
 
@@ -1595,7 +1546,6 @@ function mottos() {
     'Tes objectifs se fichent de ton humeur.',
     'Aujourd’hui, tu fais ce que les autres repoussent à demain.',
     'Gagne la matinée, et tu gagnes la journée.',
-    'Le silence d’un recruteur n’est pas une réponse. Relance.',
     `${fem('Dur', 'Dure')} aujourd’hui, ${fem('fier', 'fière')} demain.`,
     'Le bon moment ne vient pas. Il se crée.',
     'Ton futur employeur est quelque part dans cette liste. Trouve-le.',
@@ -1743,7 +1693,7 @@ function pilotInit() {
     navigator.serviceWorker.register('sw.js').catch(() => {});
   }
 
-  autoRelances();
+  migrateRelances();
   updatePilotBar();
   syncNow();
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') syncNow(); });

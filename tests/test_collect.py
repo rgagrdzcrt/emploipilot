@@ -190,7 +190,7 @@ class Pause(unittest.TestCase):
         self.assertEqual([o["category"] for o in kept], ["stock", "tri"])
 
     def test_metiers_de_ryan_jamais_en_pause(self):
-        self.assertFalse({"stock", "tri", "encadrement"} & collect.PAUSED_CATEGORIES)
+        self.assertFalse({"stock"} & collect.PAUSED_CATEGORIES)
 
 
 class Caces(unittest.TestCase):

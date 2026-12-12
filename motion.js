@@ -9,7 +9,7 @@ const MOTION_OK = !(window.matchMedia && matchMedia('(prefers-reduced-motion: re
 
 /* ---------- Listes en cascade (changement d'onglet, de métier, de filtre) ---------- */
 
-const STAGGER_LISTS = ['jobs', 'queueRows', 'applicationRows', 'appsKanban', 'mailRows'];
+const STAGGER_LISTS = ['jobs', 'queueRows', 'applicationRows', 'appsKanban'];
 
 function staggerIn(el) {
   if (!MOTION_OK || !el) return;
