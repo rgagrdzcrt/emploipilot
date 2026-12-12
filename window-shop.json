@@ -1,5 +1,5 @@
 {
-  "_note": "Recherches Vinted préparées pour Zia (chine.html). Chaque recherche ouvre vinted.fr avec les filtres déjà réglés : catégorie, prix maximum, taille (une fois réglée dans la page) et tri « plus récents d'abord ». Rien n'est récupéré sur Vinted : la page ne fait que préparer les liens. Pour ajouter une recherche : une ligne { \"q\": \"mots tapés dans Vinted\", \"label\": \"nom affiché\" } dans le groupe voulu.",
+  "_note": "Recherches Vinted préparées pour Zia (window-shop.html, « Window Shop »). Chaque recherche ouvre vinted.fr avec les filtres déjà réglés : catégorie, prix maximum, taille (une fois réglée dans la page) et tri « plus récents d'abord ». Rien n'est récupéré sur Vinted : la page ne fait que préparer les liens. Pour ajouter une recherche : une ligne { \"q\": \"mots tapés dans Vinted\", \"label\": \"nom affiché\" } dans le groupe voulu.",
   "pour": "Zia",
   "maj": "2026-12-12",
   "tailles": { "pointure": "", "vetements": "S / 36" },

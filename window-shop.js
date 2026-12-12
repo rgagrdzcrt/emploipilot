@@ -1,12 +1,12 @@
-/* Chine — recherches Vinted préparées pour Zia (chine.html, chine.json).
+/* Window Shop — recherches Vinted préparées pour Zia (window-shop.html, window-shop.json).
  *
  * Rien n'est lu sur Vinted : la page compose seulement des liens de recherche
  * (mots, catégorie, prix maximum, taille, plus récents d'abord) et garde sur
  * l'appareil les réglages, les favoris et la dernière ouverture de chaque recherche. */
 'use strict';
 
-/** Règles pures (testées par tests/chine.test.js, sans navigateur). */
-var ChineCore = (function () {
+/** Règles pures (testées par tests/window-shop.test.js, sans navigateur). */
+var WindowShopCore = (function () {
   const VINTED = 'https://www.vinted.fr/catalog';
   // Recherche personnelle sur tout Vinted : ni catégorie ni taille.
   const TOUT = { id: 'tout', titre: 'Tout Vinted', court: 'Vinted', catalog: [], taille: null, budget: 40 };
@@ -158,9 +158,9 @@ var ChineCore = (function () {
 
 /* ---------- Page ---------- */
 (function () {
-  if (typeof document === 'undefined' || !document.getElementById('chine')) return;
-  const C = ChineCore;
-  const KEY = 'chine_v1';
+  if (typeof document === 'undefined' || !document.getElementById('app')) return;
+  const C = WindowShopCore;
+  const KEY = 'windowshop_v1';
   const TOUR_SIZE = 8;
   const $ = sel => document.querySelector(sel);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -592,16 +592,16 @@ var ChineCore = (function () {
     const total = all().filter(s => !s.custom).length;
     $('#count').textContent = total;
     $('#maj').textContent = new Date(data.maj + 'T12:00:00').toLocaleDateString('fr-FR');
-    $('#chine').classList.remove('is-loading');
+    $('#app').classList.remove('is-loading');
     render();
   }
 
-  fetch('chine.json', { cache: 'no-cache' })
+  fetch('window-shop.json', { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(d => { data = d; init(); })
     .catch(() => {
       $('#panel').innerHTML = empty('Les recherches n’ont pas pu se charger. Vérifie la connexion puis recharge la page.');
-      $('#chine').classList.remove('is-loading');
+      $('#app').classList.remove('is-loading');
     });
 
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1')) {

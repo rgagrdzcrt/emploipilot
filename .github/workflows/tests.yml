@@ -26,4 +26,4 @@ jobs:
       - name: Syntaxe des scripts du site
         run: for f in *.js; do node --check "$f"; done
       - name: Règles du site (JavaScript)
-        run: node --test tests/front.test.js tests/chine.test.js
+        run: node --test tests/front.test.js tests/window-shop.test.js

@@ -1,5 +1,5 @@
-// Tests de la page Chine (chine.js, chine.json), sans navigateur ni réseau.
-// Lancer : node --test tests/chine.test.js
+// Tests de la page Window Shop (window-shop.js, window-shop.json), sans navigateur ni réseau.
+// Lancer : node --test tests/window-shop.test.js
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert');
@@ -10,12 +10,12 @@ const vm = require('vm');
 const root = path.join(__dirname, '..');
 const read = f => fs.readFileSync(path.join(root, f), 'utf8');
 
-// Sans « document », chine.js ne définit que ses règles (ChineCore).
+// Sans « document », window-shop.js ne définit que ses règles (WindowShopCore).
 const ctx = {};
 vm.createContext(ctx);
-vm.runInContext(read('chine.js') + ';this.C = ChineCore;', ctx);
+vm.runInContext(read('window-shop.js') + ';this.C = WindowShopCore;', ctx);
 const C = ctx.C;
-const data = JSON.parse(read('chine.json'));
+const data = JSON.parse(read('window-shop.json'));
 const settings = C.defaultSettings(data);
 
 test('données : chaque rayon a une catégorie, un prix maximum et une taille', () => {
