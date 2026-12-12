@@ -39,15 +39,25 @@ class Logique(unittest.TestCase):
     def test_rien_avant_9h(self):
         self.assertEqual(rappels.plan(0, at(8, 30), day()), [])
 
-    def test_premier_rappel_a_9h_sans_candidature(self):
+    def test_invitation_du_matin_puis_rappel_a_l_heure_suivante(self):
         items = rappels.plan(0, at(9, 7), day())
-        self.assertEqual(keys(items), ["nudge"])
-        self.assertIn("c'est l'heure", items[0][1])
+        self.assertEqual(keys(items), ["invite"])
+        self.assertEqual(items[0][1], "Aujourd'hui : 2 sessions de 25")
+        self.assertIn("Lance la première", items[0][2])
+        apres = day(done=["invite"], last_nudge=at(9, 7).timestamp())
+        self.assertEqual(rappels.plan(0, at(9, 37), apres), [])
+        self.assertIn("c'est l'heure", rappels.plan(0, at(10, 10), apres)[0][1])
+
+    def test_invitation_donne_la_progression(self):
+        items = rappels.plan(10, at(9, 7), day())
+        self.assertEqual(keys(items), ["invite"])
+        self.assertIn("Tu es déjà à 10", items[0][2])
+        self.assertIn("Encore 15", items[0][2])
 
     def test_un_rappel_par_heure(self):
         premier = at(9, 7).timestamp()
-        self.assertEqual(rappels.plan(3, at(9, 37), day(last_nudge=premier)), [])
-        self.assertEqual(keys(rappels.plan(3, at(10, 10), day(last_nudge=premier))), ["nudge"])
+        self.assertEqual(rappels.plan(3, at(9, 37), day(done=["invite"], last_nudge=premier)), [])
+        self.assertEqual(keys(rappels.plan(3, at(10, 10), day(done=["invite"], last_nudge=premier))), ["nudge"])
 
     def test_fin_de_session_1_annoncee_une_fois(self):
         items = rappels.plan(25, at(14), day())
@@ -137,6 +147,15 @@ class Passage(unittest.TestCase):
         etat = json.loads(ecritures[0])
         self.assertEqual(etat["milestone"], 10)
         self.assertEqual(self.passage(entries, etat, at(8, 30)), ([], []))
+
+    def test_invitation_du_matin_une_seule_fois(self):
+        envoyes, ecritures = self.passage({}, None, at(9, 7))
+        self.assertEqual(envoyes, ["Aujourd'hui : 2 sessions de 25"])
+        etat = json.loads(ecritures[0])
+        self.assertEqual(etat["done"], ["invite"])
+        self.assertEqual(self.passage({}, etat, at(9, 37)), ([], []))
+        envoyes, _ = self.passage({}, etat, at(10, 10))
+        self.assertEqual(envoyes, ["Session 1 : c'est l'heure"])
 
 
 if __name__ == "__main__":

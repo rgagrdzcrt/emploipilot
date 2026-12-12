@@ -2,6 +2,7 @@
 
 Lancé toutes les demi-heures par .github/workflows/rappels.yml. Lit les candidatures du gist de synchronisation
 (zcrt-suivi.json, mis à jour par le site peu après chaque modification). Envoie :
+- une invitation chaque jour, au premier passage après 9 h : « Aujourd'hui : 2 sessions de 25 » ;
 - deux sessions de 25 candidatures par jour, à l'heure de Paris : un rappel par heure entre 9 h et 21 h tant que
   la journée n'est pas bouclée, un message à la fin de la session 1 (25) et à la fin de la journée (50) ;
 - un message à chaque palier de candidatures envoyées au total (MILESTONES), une seule fois. Au premier passage,
@@ -85,6 +86,15 @@ def nudge_text(sent):
     return f"Session 2 : {sent}/{DAY_GOAL}", f"Encore {DAY_GOAL - sent} pour boucler la journée."
 
 
+def invite_text(sent):
+    """Invitation du matin : les deux sessions de la journée, avec la progression si on a déjà commencé."""
+    titre = "Aujourd'hui : 2 sessions de 25"
+    if sent == 0:
+        return titre, f"Session 1 : {SESSION_GOAL} candidatures, puis session 2 : {SESSION_GOAL} de plus. Lance la première."
+    return titre, (f"Tu es déjà à {sent}. Encore {SESSION_GOAL - sent} pour la session 1, "
+                   f"puis {SESSION_GOAL} pour la session 2.")
+
+
 def plan(sent, now, state):
     """Rappels à envoyer maintenant, sous la forme (clé, titre, message) : au plus un par passage.
 
@@ -99,6 +109,8 @@ def plan(sent, now, state):
     if sent >= SESSION_GOAL and "session1" not in done:
         return [("session1", "Session 1 terminée",
                  f"{sent} candidatures aujourd'hui. Session 2 : encore {DAY_GOAL - sent} pour boucler la journée.")]
+    if "invite" not in done and sent < SESSION_GOAL and now.hour in HOURS:
+        return [("invite", *invite_text(sent))]
     if now.hour in HOURS and (last is None or now.timestamp() - last >= NUDGE_EVERY):
         return [("nudge", *nudge_text(sent))]
     return []
@@ -130,12 +142,12 @@ def main():
     sent = sent_today(entries, today)
     envoyes = 0
     for key, title, message in plan(sent, now, state):
-        if not mail.send_ntfy(title, message, tags=("bell",) if key == "nudge" else ("tada",)):
+        if not mail.send_ntfy(title, message, tags=("bell",) if key in ("nudge", "invite") else ("tada",)):
             continue  # non envoyé : repris au passage suivant
         envoyes += 1
-        if key == "nudge":
-            state["last_nudge"] = now.timestamp()
-        else:
+        if key in ("nudge", "invite"):
+            state["last_nudge"] = now.timestamp()  # l'invitation compte comme rappel de l'heure
+        if key != "nudge":
             for name in (["session1", "done"] if key == "done" else [key]):
                 if name not in state["done"]:
                     state["done"].append(name)
