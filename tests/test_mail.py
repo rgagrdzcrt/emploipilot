@@ -6,9 +6,11 @@ import base64
 import contextlib
 import io
 import json
+import os
 import pathlib
 import sys
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 import mail  # noqa: E402
@@ -267,6 +269,43 @@ class Reclassement(unittest.TestCase):
                          [("Amazon", "Préparateur de commandes H/F", "Indeed")])
         rows = json.loads(files[mail.MAIL_FILE]["content"])["mails"]
         self.assertEqual([(r["id"], r["label"]) for r in rows], [("a", "accuse")])
+
+
+class Paliers(unittest.TestCase):
+    def test_seules_les_candidatures_envoyees_comptent(self):
+        entries = {
+            "a": {"status": "Candidature envoyée"},
+            "b": {"status": "À relancer"},
+            "c": {"status": "Entretien"},
+            "d": {"status": "Refus"},
+            "e": {"status": "À postuler"},
+            "f": {"status": "Ignorée"},
+            "g": {"status": "Archivée", "archivedFrom": "Refus"},
+            "h": {"status": "Archivée", "archivedFrom": "À postuler"},
+            "i": {"status": "Archivée"},
+        }
+        self.assertEqual(mail.sent_count(entries), 5)
+
+    def test_premier_passage_se_cale_sans_alerter(self):
+        self.assertEqual(mail.milestone_step(40, None), (None, 25))
+        self.assertEqual(mail.milestone_step(3, None), (None, 0))
+
+    def test_chaque_palier_n_est_annonce_qu_une_fois(self):
+        self.assertEqual(mail.milestone_step(10, 0), (10, 10))
+        self.assertEqual(mail.milestone_step(12, 10), (None, 10))
+        self.assertEqual(mail.milestone_step(27, 10), (25, 25))
+        self.assertEqual(mail.milestone_step(27, 25), (None, 25))
+
+    def test_plusieurs_paliers_d_un_coup_annoncent_le_plus_haut(self):
+        self.assertEqual(mail.milestone_step(60, 0), (50, 50))
+
+    def test_baisse_du_compte_ne_reannonce_rien(self):
+        self.assertEqual(mail.milestone_step(20, 25), (None, 25))
+
+    def test_sans_topic_ntfy_n_appelle_rien(self):
+        with mock.patch.dict(os.environ, {"NTFY_TOPIC": ""}), \
+                mock.patch.object(mail, "urlopen", side_effect=AssertionError("appel réseau")):
+            self.assertFalse(mail.send_ntfy("titre", "message"))
 
 
 if __name__ == "__main__":

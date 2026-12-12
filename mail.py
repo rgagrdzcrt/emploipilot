@@ -7,6 +7,7 @@ ZCRT — tri des e-mails de candidature (Gmail).
 - Dans Gmail : libellés « ZCRT/… » et archivage du seul bruit évident.
   Aucune suppression : le droit demandé est gmail.modify et aucun appel de suppression n'existe ici.
 - Met à jour le statut de la candidature dans le gist et envoie une alerte ntfy.
+- Prévient aussi par ntfy à chaque palier de candidatures envoyées (voir MILESTONES).
 - Candidature faite hors du site (HelloWork, Meteojob, site d'une enseigne…) : l'accusé de réception
   l'ajoute au suivi (reliée à l'offre si elle est déjà sur le site, sinon poste et entreprise lus au mieux).
 
@@ -47,6 +48,8 @@ RATE_WAITS = (20, 40, 65, 65, 65)
 
 # Candidatures auxquelles un e-mail peut se rapporter.
 APPLIED_STATUSES = {"Candidature envoyée", "À relancer", "Entretien", "Refus"}
+# Paliers de candidatures envoyées : une notification ntfy à chacun, une seule fois.
+MILESTONES = (10, 25, 50, 75, 100, 150, 200, 250, 300, 400, 500, 750, 1000)
 # Offres mises de côté : un accusé de réception (ou une réponse nette) prouve que la candidature est partie.
 PENDING_STATUS = "À postuler"
 SENT_PROOF_KINDS = {"accuse", "entretien", "refus"}
@@ -909,17 +912,43 @@ def apply_to_entry(entry, mail, kind, now_ms):
     return sent_now
 
 
-def send_alert(lines, urgent):
+def sent_count(entries):
+    """Candidatures réellement envoyées : envoyée, relancée, en entretien ou refusée. Une candidature archivée
+    compte selon son statut d'origine (archivedFrom), et non comme « Archivée »."""
+    total = 0
+    for entry in entries.values():
+        status = entry.get("archivedFrom") if entry.get("status") == "Archivée" else entry.get("status")
+        if status in APPLIED_STATUSES:
+            total += 1
+    return total
+
+
+def milestone_step(total, recorded):
+    """Renvoie (palier à annoncer ou None, palier à garder en mémoire).
+
+    Premier passage (recorded None) : on se cale sur le palier déjà atteint sans rien annoncer, pour qu'un
+    historique ancien ne déclenche pas une cascade de notifications. Si plusieurs paliers sont franchis d'un
+    coup, seul le plus haut est annoncé. Une baisse du compte (candidature supprimée) n'annonce rien."""
+    reached = max((p for p in MILESTONES if p <= total), default=0)
+    if recorded is None:
+        return None, reached
+    if reached > recorded:
+        return reached, reached
+    return None, recorded
+
+
+def send_ntfy(title, message, urgent=False, tags=("envelope",)):
+    """Envoie une notification ntfy. Renvoie True si elle est partie, False si non configurée ou en erreur."""
     topic = os.environ.get("NTFY_TOPIC", "").strip()
-    if not topic or not lines:
-        return
+    if not topic:
+        return False
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     owner, _, name = repo.partition("/")
     payload = {
         "topic": topic,
-        "title": f"ZCRT : {len(lines)} réponse(s) d'entreprise",
-        "message": "\n".join(lines[:15]),
-        "tags": ["envelope"],
+        "title": title,
+        "message": message,
+        "tags": list(tags),
         "priority": 4 if urgent else 3,
     }
     if owner and name:
@@ -934,8 +963,15 @@ def send_alert(lines, urgent):
         with urlopen(request, timeout=20):
             pass
         print("Alerte envoyée.")
+        return True
     except (HTTPError, URLError, TimeoutError) as exc:
         print(f"Alerte non envoyée ({type(exc).__name__}).")
+        return False
+
+
+def send_alert(lines, urgent):
+    if lines:
+        send_ntfy(f"ZCRT : {len(lines)} réponse(s) d'entreprise", "\n".join(lines[:15]), urgent)
 
 
 # ---------------------------------------------------------------- Programme
@@ -1204,10 +1240,18 @@ def main():
         if not d["label"] or d["label"] == "bruit":
             continue
         mails[mail["id"]] = mail_row(mail, d)
+    # Paliers de candidatures envoyées : une notification par palier. Si ntfy échoue, le palier n'est pas
+    # enregistré : il sera réessayé au passage suivant.
+    sent_total = sent_count(entries)
+    palier, milestone = milestone_step(sent_total, mail_state.get("milestone"))
+    if palier and not send_ntfy(f"ZCRT : palier de {palier} candidatures",
+                                f"Tu as envoyé {sent_total} candidatures au total.", tags=("tada",)):
+        milestone = mail_state.get("milestone")
     account = mail_state.get("account") or gmail.call("/profile").get("emailAddress", "")
     files = {MAIL_FILE: {"content": json.dumps({
         "version": 1, "lastRun": now_ms, "account": account,
         "processed": processed[-PROCESSED_KEEP:],
+        "milestone": milestone,
         "mails": sorted(mails.values(), key=lambda m: m["at"], reverse=True)[:MAILS_KEEP],
     }, ensure_ascii=False)}}
     if changed:
