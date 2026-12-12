@@ -142,7 +142,6 @@
   "min": null,
   "minAt": "2026-11-14"
  },
- "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -186,15 +185,6 @@
   "min": 74,
   "minAt": "2026-12-06"
  },
- "cachan||94": {
-  "dept": "94",
-  "km": 16.8,
-  "label": "Cachan",
-  "lat": 48.79135,
-  "lon": 2.33152,
-  "min": 80,
-  "minAt": "2026-12-04"
- },
  "champigny-sur-marne||94": {
   "dept": "94",
   "km": 10.0,
@@ -212,15 +202,6 @@
   "lon": 2.59397,
   "min": 67,
   "minAt": "2026-12-07"
- },
- "chanteloup-en-brie|77600|77": {
-  "dept": "77",
-  "km": 19.3,
-  "label": "Chanteloup-en-Brie",
-  "lat": 48.85986,
-  "lon": 2.74125,
-  "min": 95,
-  "minAt": "2026-12-09"
  },
  "charenton-le-pont||94": {
   "dept": "94",
@@ -414,6 +395,15 @@
   "lon": 2.4442,
   "min": 36,
   "minAt": "2026-11-13"
+ },
+ "enghien-les-bains||95": {
+  "dept": "95",
+  "km": 15.1,
+  "label": "Enghien-les-Bains",
+  "lat": 48.97097,
+  "lon": 2.30536,
+  "min": 67,
+  "minAt": "2026-12-12"
  },
  "ermont||95": {
   "dept": "95",
@@ -863,6 +853,15 @@
   "lat": 49.04677,
   "lon": 2.34056,
   "min": 97,
+  "minAt": "2026-12-12"
+ },
+ "montigny-lès-cormeilles||95": {
+  "dept": "95",
+  "km": 23.5,
+  "label": "Montigny-lès-Cormeilles",
+  "lat": 48.99333,
+  "lon": 2.19375,
+  "min": 93,
   "minAt": "2026-12-12"
  },
  "montreuil||93": {

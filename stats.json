@@ -1,143 +1,143 @@
 {
- "collecte": "2026-12-12T08:51:49.417792+00:00",
- "offres_finales": 1276,
- "nouvelles": 527,
+ "collecte": "2026-12-12T09:25:39.633530+00:00",
+ "offres_finales": 1289,
+ "nouvelles": 425,
  "offres_finales_par_source": {
-  "Adzuna": 509,
-  "EURES": 401,
-  "Jooble": 272,
+  "Adzuna": 513,
+  "EURES": 402,
+  "Jooble": 278,
   "HelloWork": 45,
-  "Meteojob": 23,
-  "SmartRecruiters": 19,
+  "Meteojob": 24,
+  "SmartRecruiters": 20,
   "Indeed": 5,
   "Lever": 2
  },
  "retirees": {
   "à plus de 30 km": 21,
-  "publiées il y a plus de 7 jours (15 pour les stockistes)": 596
+  "publiées il y a plus de 7 jours (15 pour les stockistes)": 391
  },
  "rejets": {
   "aucun métier recherché dans le titre": {
-   "nombre": 2588,
+   "nombre": 1838,
    "exemples": [
-    "Hôte d'accueil caisse polyvalent (×26)",
-    "Agent d'Accueil Polyvalent (×19)",
-    "Responsable des Achats — (×17)",
-    "Commercial sédentaire (×16)",
-    "Agent de préadmissions — (×14)",
-    "Hôte d'accueil Paris (×14)",
-    "Agent d'accueil — (×14)",
-    "[EDS]RECEPTIONNISTE CHECK UP CENTER (×14)",
-    "Assistant administratif (×13)",
-    "Agent d'accueil et d'admissions CDD — (×13)",
-    "AGENT DE RESTAURATION ET DE MENAGE (×13)",
-    "Agent de restauration — (×13)"
+    "Hôte d'accueil caisse polyvalent (×20)",
+    "Agent d'Accueil Polyvalent (×14)",
+    "Commercial sédentaire (×13)",
+    "Responsable des Achats — (×12)",
+    "ASH — (×12)",
+    "Manutentionnaire (×12)",
+    "Agent d'accueil — (×11)",
+    "Responsable showroom (×11)",
+    "Médecin MPR (×10)",
+    "[EDS]RECEPTIONNISTE CHECK UP CENTER (×10)",
+    "Agent de restauration — (×10)",
+    "AGENT DE RESTAURATION ET DE MENAGE (×10)"
    ]
   },
   "stage ou alternance": {
-   "nombre": 332,
+   "nombre": 302,
    "exemples": [
     "Conseiller de Vente - Alternance (×42)",
-    "Alternance Vendeur conseil (×15)",
-    "Stagiaire Assistant Demand Planning (×8)",
-    "Stockiste - Stage (2 mois) (×7)",
-    "STAGE - Chef de Projet SI Supply Junior (×5)",
-    "Stage de Vente Conventionné (35h) - La Défense (×5)",
-    "Recherche d'alternant en boutique (×5)",
-    "Assistant administratif — (×4)",
-    "Stagiaire en Opérations (×4)",
+    "Alternance Vendeur conseil (×11)",
+    "Stockiste - Stage (2 mois) (×6)",
+    "Stagiaire Assistant Demand Planning (×4)",
+    "Stage de Vente Conventionné (35h) - La Défense (×4)",
+    "Recherche d'alternant en boutique (×4)",
     "Stage Vente, Styling & Expérience Client Mode circulaire (×4)",
     "ALTERNANCE - SERVEUR (×4)",
-    "Stagiaire Restauration/Service (×3)"
+    "Assistant administratif — (×3)",
+    "STAGE - Chef de Projet SI Supply Junior (×3)",
+    "Stagiaire Restauration/Service (×3)",
+    "Magasinier / Magasinière cariste (×3)"
    ]
   },
   "CACES exigé": {
-   "nombre": 177,
+   "nombre": 168,
    "exemples": [
-    "Magasinier Cariste (×21)",
+    "Magasinier Cariste (×20)",
     "Cariste (×16)",
     "Magasinier / Magasinière cariste (×14)",
     "Magasinier cariste (×12)",
-    "Magasinier (×8)",
-    "Gestionnaire de Stocks - CACES R485 (×7)",
-    "CARISTE-MAGASINIER-CACES 3 (×7)",
-    "MAGASINIER CARISTE (×6)",
-    "Agent Logistique CACES 3 (×3)",
+    "Magasinier (×7)",
+    "CARISTE-MAGASINIER-CACES 3 (×6)",
+    "Gestionnaire de Stocks - CACES R485 (×5)",
+    "MAGASINIER CARISTE (×5)",
     "Magasinier Cariste CACES 3 (×3)",
+    "Agent Logistique CACES 3 (×2)",
     "Magasinier Cariste C1 (×2)",
-    "Magasinier Cariste - secteur Agro alimentaire (×2)"
+    "MAGASINIER CARISTE - ARGENTEUIL (95) (×2)"
    ]
   },
   "écarté par les règles du métier « stock »": {
-   "nombre": 167,
+   "nombre": 143,
    "exemples": [
-    "Technicien logistique — (×23)",
-    "Responsable d'entrepôt logistique - CDI - Aulnay sous Bois (×5)",
-    "Agent logistique événementiel et protocole (×5)",
+    "Technicien logistique — (×16)",
+    "Responsable d'entrepôt logistique - CDI - Aulnay sous Bois (×4)",
     "CDI - Coordinateur Approvisionnement Matières et Composants Métier Chaussure (×4)",
-    "Agent d'approvisionnement (×4)",
-    "CDI Gestionnaire de Stock - 35h - La Défense (×4)",
-    "Agent Polyvalent Logistique/Moyens Généraux (×4)",
+    "Agent logistique événementiel et protocole (×4)",
     "Responsable Transport & Performance Logistique - D (×4)",
+    "Agent d'approvisionnement (×3)",
+    "Agent Polyvalent Logistique/Moyens Généraux (×3)",
     "Magasinier - chauffeur livreur (×3)",
     "Technicien logistique (×3)",
     "Responsable d'exploitation logistique - marguerite (×3)",
-    "Responsable d'exploitation logistique - Marguerite (×3)"
-   ]
-  },
-  "métier non collecté (preparation)": {
-   "nombre": 129,
-   "exemples": [
-    "Préparateur de commandes (×16)",
-    "PREPARATEUR(TRICE) DE COMMANDE (×10)",
-    "Préparateur de Commandes (×10)",
-    "Préparateur de commandes - 174 € - Traiteur (×7)",
-    "Préparateur de Commandes - Secteur frais (×6)",
-    "Préparateur de commande (×6)",
-    "Préparateur de commande URGENT (×5)",
-    "Préparateur de commandes du (×4)",
-    "Préparateur de Commandes CACES 1B (×4)",
-    "Préparateur de commande polyvalent (×3)",
-    "Opérateur comptage et préparation de commande (×3)",
-    "Préparateur/trice de commande pains et cafés à PARIS (×3)"
+    "Responsable d'exploitation logistique - Marguerite (×3)",
+    "Responsable du pôle logistique du site de Paris (×3)"
    ]
   },
   "entreprise exclue": {
-   "nombre": 116,
+   "nombre": 107,
    "exemples": [
-    "Manutentionnaire - Agents de tri (×11)",
-    "Magasinier(ère) réceptionniste/Logisticien (×9)",
+    "Manutentionnaire - Agents de tri (×9)",
+    "Magasinier(ère) réceptionniste/Logisticien (×7)",
     "Magasinier / Magasinière cariste (×7)",
-    "Manutentionnaire - Lecteur / Trieur d’adresse (×6)",
-    "Magasinier Cariste (×6)",
+    "Manutentionnaire - Lecteur / Trieur d’adresse (×5)",
+    "Magasinier Cariste (×5)",
     "Vendeur / Vendeuse en prêt-à-porter (×5)",
-    "Agent Logistique (×4)",
     "Vendeur (×4)",
     "Chef de Rang (×4)",
     "Magasinier Cariste CACES 1-3-5 (×4)",
     "Magasinier (×4)",
-    "Magasinier cariste logistique (×4)"
+    "Magasinier cariste logistique (×4)",
+    "Agent Logistique (×3)"
+   ]
+  },
+  "métier non collecté (preparation)": {
+   "nombre": 103,
+   "exemples": [
+    "Préparateur de commandes (×13)",
+    "Préparateur de Commandes (×10)",
+    "PREPARATEUR(TRICE) DE COMMANDE (×7)",
+    "Préparateur de commandes - 174 € - Traiteur (×6)",
+    "Préparateur de Commandes - Secteur frais (×4)",
+    "Préparateur de commande (×4)",
+    "Préparateur de commande URGENT (×4)",
+    "Préparateur de Commandes CACES 1B (×4)",
+    "Préparateur de commande polyvalent (×3)",
+    "Opérateur comptage et préparation de commande (×3)",
+    "Preparateur de Commandes (×3)",
+    "Préparateur de Commande (×3)"
    ]
   },
   "autre métier (informatique, énergie…)": {
-   "nombre": 82,
+   "nombre": 59,
    "exemples": [
-    "Technico-commercial sédentaire (×9)",
-    "Technico-commercial sédentaire Atlantic Systems (×8)",
-    "Technico-commercial Sédentaire Hotline (×8)",
-    "Conseiller technico commercial (×7)",
-    "Cloud - Lead SRE stockage (×6)",
-    "Cloud - SRE stockage - Spécialisation CEPH (×6)",
-    "Storage & Backup Specialist (F/M) - Spécialiste Stockage & Sauvegarde (×6)",
-    "Ingénieur(e) Stockage/ Sauvegarde - Aéroline - Île-de-France (×3)",
+    "Technico-commercial sédentaire (×7)",
+    "Technico-commercial Sédentaire Hotline (×6)",
+    "Technico-commercial sédentaire Atlantic Systems (×6)",
+    "Conseiller technico commercial (×5)",
+    "Cloud - Lead SRE stockage (×3)",
+    "Cloud - SRE stockage - Spécialisation CEPH (×3)",
+    "Storage & Backup Specialist (F/M) - Spécialiste Stockage & Sauvegarde (×3)",
     "Technico-commercial agence (×3)",
     "Administrateur Systèmes, Serveurs & Cloud - Freelance (×3)",
     "Administrateur serveurs et cloud (infrastructure hybride) - Freelance (×3)",
-    "CLOUD - SRE STOCKAGE (×2)"
+    "Ingénieur(e) Stockage/ Sauvegarde - Aéroline - Île-de-France (×2)",
+    "Ingénieur Technico-Commercial Ventilation (×2)"
    ]
   },
   "écarté par les règles du métier « encadrement »": {
-   "nombre": 57,
+   "nombre": 56,
    "exemples": [
     "Directeur de magasin Retail (×4)",
     "Responsable de magasin de détail (×3)",
@@ -148,18 +148,18 @@
     "Responsable de magasin (×2)",
     "Responsable de Boutique - Retail premium (×2)",
     "Directeur de magasin adjoint (×2)",
-    "RESPONSABLE BOUTIQUE - PARIS FRANCS BOURGEOIS - BOUTIQUE - CDI 35h",
     "Assistant manager en restauration rapide - traiteur",
-    "Chef de rayon pâtisserie"
+    "Chef de rayon pâtisserie",
+    "Chef de rayon boulangerie"
    ]
   },
   "département exclu (78)": {
-   "nombre": 40,
+   "nombre": 38,
    "exemples": [
-    "Conseiller Commercial Vente à Distance - - Marché des Entreprises (×3)",
-    "Vendeur - magasinier (×3)",
     "EMPLOYÉ COMMERCIAL RAYON PRODUITS FRAIS LIBRE SERVICE (×3)",
     "Conseiller de vente (×2)",
+    "Vendeur - magasinier (×2)",
+    "Conseiller Commercial Vente à Distance - - Marché des Entreprises (×2)",
     "Employée, employé de rayon charcuterie libre service (×2)",
     "Vendeur au rayon charcuterie (×2)",
     "Employé de rayon à service fruits & légumes (×2)",
@@ -203,24 +203,23 @@
     "Agent de Piste"
    ]
   },
-  "inventoriste": {
-   "nombre": 5,
-   "exemples": [
-    "INVENTORISTES (×3)",
-    "Inventoriste",
-    "Chargé-e de l'inventaire et des données locales - contractuel.le"
-   ]
-  },
   "écarté par les règles du métier « tri »": {
    "nombre": 4,
    "exemples": [
     "Agent de tri des déchets (×4)"
    ]
   },
-  "hors Île-de-France": {
+  "inventoriste": {
    "nombre": 4,
    "exemples": [
-    "Gestionnaire de stocks",
+    "INVENTORISTES (×2)",
+    "Inventoriste",
+    "Chargé-e de l'inventaire et des données locales - contractuel.le"
+   ]
+  },
+  "hors Île-de-France": {
+   "nombre": 3,
+   "exemples": [
     "VENDEUR (SE) RAYON FROMAGE CHARCUTERIE-TRAITEUR",
     "MODELE BRICO CASH - CAISSIER/VENDEUR POLYVALENT",
     "VENDEUR(SE) Cours des matériaux"
@@ -244,52 +243,25 @@
   {
    "source": "Jooble",
    "recherche": "stockiste · Bondy",
-   "annoncees": 7596,
+   "annoncees": 7563,
    "recues": 250,
-   "retenues": 61,
+   "retenues": 63,
    "pages": 5,
-   "nouvelles": 4
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "stockiste · Paris",
-   "annoncees": 4921,
+   "annoncees": 4855,
    "recues": 250,
    "retenues": 51,
    "pages": 5,
-   "nouvelles": 1
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "agent de stock · Bondy",
-   "annoncees": 12016,
-   "recues": 100,
-   "retenues": 4,
-   "pages": 2,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "gestionnaire de stock · Bondy",
-   "annoncees": 7749,
-   "recues": 100,
-   "retenues": 33,
-   "pages": 2,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "gestionnaire de stock · Paris",
-   "annoncees": 5124,
-   "recues": 100,
-   "retenues": 33,
-   "pages": 2,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "employé de réserve · Bondy",
-   "annoncees": 11754,
+   "annoncees": 12009,
    "recues": 100,
    "retenues": 4,
    "pages": 2,
@@ -298,7 +270,7 @@
   {
    "source": "Jooble",
    "recherche": "employé de réserve · Paris",
-   "annoncees": 7595,
+   "annoncees": 7580,
    "recues": 100,
    "retenues": 3,
    "pages": 2,
@@ -307,7 +279,7 @@
   {
    "source": "Jooble",
    "recherche": "employé de stock · Bondy",
-   "annoncees": 11754,
+   "annoncees": 11747,
    "recues": 50,
    "retenues": 7,
    "pages": 1,
@@ -316,27 +288,9 @@
   {
    "source": "Jooble",
    "recherche": "stock associate · Paris",
-   "annoncees": 3952,
+   "annoncees": 3929,
    "recues": 50,
    "retenues": 11,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "stockiste luxe · Paris",
-   "annoncees": 1623,
-   "recues": 100,
-   "retenues": 33,
-   "pages": 2,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "responsable de réserve · Bondy",
-   "annoncees": 12944,
-   "recues": 50,
-   "retenues": 3,
    "pages": 1,
    "nouvelles": 0
   },
@@ -347,7 +301,7 @@
    "recues": 50,
    "retenues": 22,
    "pages": 1,
-   "nouvelles": 4
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
@@ -355,33 +309,6 @@
    "annoncees": 464,
    "recues": 50,
    "retenues": 16,
-   "pages": 1,
-   "nouvelles": 2
-  },
-  {
-   "source": "Jooble",
-   "recherche": "magasinier hospitalier · Bondy",
-   "annoncees": 2205,
-   "recues": 50,
-   "retenues": 3,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "AP-HP logistique · Paris",
-   "annoncees": 10349,
-   "recues": 50,
-   "retenues": 17,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "technicien logistique hospitalier · Paris",
-   "annoncees": 2083,
-   "recues": 50,
-   "retenues": 0,
    "pages": 1,
    "nouvelles": 0
   },
@@ -414,84 +341,12 @@
   },
   {
    "source": "Jooble",
-   "recherche": "magasinier matériel médical · Bondy",
-   "annoncees": 659,
-   "recues": 50,
-   "retenues": 1,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "logistique matériel médical · Paris",
-   "annoncees": 6070,
-   "recues": 50,
-   "retenues": 1,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "gestionnaire de stock dispositifs médicaux · Paris",
-   "annoncees": 928,
-   "recues": 50,
-   "retenues": 1,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "Bastide le Confort Médical (entreprise) · Bondy",
-   "annoncees": 7,
-   "recues": 7,
-   "retenues": 1,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "Orkyn (entreprise) · Bondy",
-   "annoncees": 0,
-   "recues": 0,
-   "retenues": 0,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "LVL Médical (entreprise) · Bondy",
-   "annoncees": 0,
-   "recues": 0,
-   "retenues": 0,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "SOS Oxygène (entreprise) · Bondy",
-   "annoncees": 8,
-   "recues": 8,
-   "retenues": 0,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "Asten Santé (entreprise) · Bondy",
-   "annoncees": 0,
-   "recues": 0,
-   "retenues": 0,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
    "recherche": "employé de rayon · Bondy",
-   "annoncees": 3710,
+   "annoncees": 3792,
    "recues": 100,
-   "retenues": 26,
+   "retenues": 25,
    "pages": 2,
-   "nouvelles": 2
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
@@ -518,52 +373,34 @@
    "recues": 150,
    "retenues": 56,
    "pages": 3,
-   "nouvelles": 3
-  },
-  {
-   "source": "Jooble",
-   "recherche": "employé commercial · Paris",
-   "annoncees": 8859,
-   "recues": 50,
-   "retenues": 3,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "vendeur · Paris",
-   "annoncees": 7001,
-   "recues": 50,
-   "retenues": 16,
-   "pages": 1,
    "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "conseiller de vente · Paris",
-   "annoncees": 7001,
+   "annoncees": 6964,
    "recues": 100,
-   "retenues": 52,
+   "retenues": 53,
    "pages": 2,
-   "nouvelles": 3
+   "nouvelles": 2
   },
   {
    "source": "Jooble",
    "recherche": "vendeuse · Paris",
-   "annoncees": 6910,
+   "annoncees": 6880,
    "recues": 150,
-   "retenues": 75,
+   "retenues": 76,
    "pages": 3,
-   "nouvelles": 5
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "chef de rang · Paris",
-   "annoncees": 4544,
+   "annoncees": 4483,
    "recues": 100,
    "retenues": 83,
    "pages": 2,
-   "nouvelles": 5
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
@@ -572,48 +409,39 @@
    "recues": 100,
    "retenues": 33,
    "pages": 2,
-   "nouvelles": 1
-  },
-  {
-   "source": "Jooble",
-   "recherche": "magasinier · Paris",
-   "annoncees": 4457,
-   "recues": 100,
-   "retenues": 36,
-   "pages": 2,
    "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "magasinier · Saint-Denis",
-   "annoncees": 5071,
+   "annoncees": 5057,
    "recues": 50,
    "retenues": 21,
    "pages": 1,
-   "nouvelles": 1
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "magasinier · Aulnay-sous-Bois",
-   "annoncees": 6664,
+   "annoncees": 6642,
    "recues": 50,
    "retenues": 18,
    "pages": 1,
-   "nouvelles": 1
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "logisticien · Paris",
-   "annoncees": 884,
+   "annoncees": 881,
    "recues": 50,
-   "retenues": 20,
+   "retenues": 19,
    "pages": 1,
    "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "coordinateur logistique · Bondy",
-   "annoncees": 9732,
+   "annoncees": 9693,
    "recues": 50,
    "retenues": 5,
    "pages": 1,
@@ -622,34 +450,34 @@
   {
    "source": "Jooble",
    "recherche": "responsable logistique · Bondy",
-   "annoncees": 9732,
+   "annoncees": 9693,
    "recues": 100,
-   "retenues": 24,
+   "retenues": 26,
    "pages": 2,
-   "nouvelles": 2
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "responsable logistique · Paris",
-   "annoncees": 6665,
+   "annoncees": 6621,
    "recues": 100,
    "retenues": 17,
    "pages": 2,
-   "nouvelles": 1
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "chef d'équipe logistique · Paris",
-   "annoncees": 2888,
+   "annoncees": 2871,
    "recues": 100,
-   "retenues": 25,
+   "retenues": 24,
    "pages": 2,
    "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "assistant logistique · Bondy",
-   "annoncees": 3521,
+   "annoncees": 3508,
    "recues": 50,
    "retenues": 8,
    "pages": 1,
@@ -658,37 +486,19 @@
   {
    "source": "Jooble",
    "recherche": "logistics coordinator · Paris",
-   "annoncees": 6819,
+   "annoncees": 6762,
    "recues": 50,
    "retenues": 16,
    "pages": 1,
-   "nouvelles": 1
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
    "recherche": "agent de tri · Bondy",
-   "annoncees": 3208,
+   "annoncees": 3197,
    "recues": 100,
    "retenues": 16,
    "pages": 2,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "agent logistique · Saint-Denis",
-   "annoncees": 1510,
-   "recues": 50,
-   "retenues": 17,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
-   "recherche": "économe · Bondy",
-   "annoncees": 4371,
-   "recues": 50,
-   "retenues": 2,
-   "pages": 1,
    "nouvelles": 0
   },
   {
@@ -702,21 +512,12 @@
   },
   {
    "source": "Jooble",
-   "recherche": "Darty (entreprise) · Paris",
-   "annoncees": 12,
-   "recues": 12,
-   "retenues": 4,
-   "pages": 1,
-   "nouvelles": 0
-  },
-  {
-   "source": "Jooble",
    "recherche": "Fnac (entreprise) · Paris",
    "annoncees": 16,
    "recues": 16,
    "retenues": 2,
    "pages": 1,
-   "nouvelles": 1
+   "nouvelles": 0
   },
   {
    "source": "Jooble",
@@ -730,11 +531,11 @@
   {
    "source": "Jooble",
    "recherche": "H&M (entreprise) · Paris",
-   "annoncees": 10,
-   "recues": 10,
+   "annoncees": 9,
+   "recues": 9,
    "retenues": 3,
    "pages": 1,
-   "nouvelles": 1
+   "nouvelles": 2
   },
   {
    "source": "Jooble",
@@ -748,7 +549,7 @@
   {
    "source": "Jooble",
    "recherche": "responsable logistique hôpital · Paris",
-   "annoncees": 1384,
+   "annoncees": 1365,
    "recues": 50,
    "retenues": 16,
    "pages": 1,
@@ -757,9 +558,9 @@
   {
    "source": "Jooble",
    "recherche": "logistique hospitalière · Bondy",
-   "annoncees": 10653,
+   "annoncees": 10625,
    "recues": 50,
-   "retenues": 5,
+   "retenues": 6,
    "pages": 1,
    "nouvelles": 0
   },
@@ -798,8 +599,8 @@
   {
    "source": "EURES",
    "recherche": "magasin et boutique",
-   "annoncees": 325,
-   "recues": 325,
+   "annoncees": 323,
+   "recues": 323,
    "retenues": 25,
    "pages": 7
   },
@@ -814,7 +615,7 @@
   {
    "source": "EURES",
    "recherche": "restauration (profil de Zia)",
-   "annoncees": 597,
+   "annoncees": 596,
    "recues": 300,
    "retenues": 20,
    "pages": 6
@@ -985,7 +786,7 @@
    "annoncees": 0,
    "recues": 0,
    "retenues": 0,
-   "pages": 0
+   "pages": 1
   },
   {
    "source": "Adzuna",
@@ -993,7 +794,7 @@
    "annoncees": 0,
    "recues": 0,
    "retenues": 0,
-   "pages": 0
+   "pages": 1
   },
   {
    "source": "SmartRecruiters",
@@ -1071,15 +872,15 @@
  "joobleSuite": "agent logistique hospitalier · Bondy",
  "joobleRendement": {
   "stockiste · Bondy": {
-   "nouvelles": 12.19,
+   "nouvelles": 8.53,
    "pages": 16.65,
-   "vides": 0,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "stockiste · Paris": {
-   "nouvelles": 2.32,
+   "nouvelles": 1.62,
    "pages": 16.65,
-   "vides": 0,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "stockiste · Saint-Denis": {
@@ -1107,9 +908,9 @@
    "vu": "2026-12-11"
   },
   "agent de stock · Bondy": {
-   "nouvelles": 0.7,
-   "pages": 6.54,
-   "vides": 1,
+   "nouvelles": 0.49,
+   "pages": 6.58,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "agent de stock · Paris": {
@@ -1149,15 +950,15 @@
    "vu": "2026-12-12"
   },
   "employé de réserve · Paris": {
-   "nouvelles": 2.79,
+   "nouvelles": 1.95,
    "pages": 6.66,
-   "vides": 1,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "employé de stock · Bondy": {
-   "nouvelles": 0.79,
+   "nouvelles": 0.55,
    "pages": 3.32,
-   "vides": 1,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "employé de stock · Paris": {
@@ -1167,9 +968,9 @@
    "vu": "2026-12-11"
   },
   "stock associate · Paris": {
-   "nouvelles": 1.71,
+   "nouvelles": 1.2,
    "pages": 3.32,
-   "vides": 1,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "stockiste luxe · Paris": {
@@ -1239,9 +1040,9 @@
    "vu": "2026-12-11"
   },
   "magasinier · Bondy": {
-   "nouvelles": 1.22,
-   "pages": 6.48,
-   "vides": 0,
+   "nouvelles": 0.85,
+   "pages": 6.54,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "magasinier · Paris": {
@@ -1251,9 +1052,9 @@
    "vu": "2026-12-12"
   },
   "magasinier · Saint-Denis": {
-   "nouvelles": 4.84,
-   "pages": 3.2,
-   "vides": 0,
+   "nouvelles": 3.39,
+   "pages": 3.24,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "magasinier · Montreuil": {
@@ -1263,9 +1064,9 @@
    "vu": "2026-12-11"
   },
   "magasinier · Aulnay-sous-Bois": {
-   "nouvelles": 1.7,
-   "pages": 2.94,
-   "vides": 0,
+   "nouvelles": 1.19,
+   "pages": 3.06,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "logisticien · Bondy": {
@@ -1275,15 +1076,15 @@
    "vu": "2026-12-06"
   },
   "logisticien · Paris": {
-   "nouvelles": 3.14,
-   "pages": 3.2,
-   "vides": 1,
+   "nouvelles": 2.2,
+   "pages": 3.24,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "coordinateur logistique · Bondy": {
-   "nouvelles": 1.4,
-   "pages": 2.94,
-   "vides": 1,
+   "nouvelles": 0.98,
+   "pages": 3.06,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "coordinateur logistique · Paris": {
@@ -1293,15 +1094,15 @@
    "vu": "2026-12-11"
   },
   "responsable logistique · Bondy": {
-   "nouvelles": 2.25,
-   "pages": 6.17,
-   "vides": 0,
+   "nouvelles": 1.57,
+   "pages": 6.32,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "responsable logistique · Paris": {
-   "nouvelles": 1.87,
-   "pages": 6.58,
-   "vides": 0,
+   "nouvelles": 1.31,
+   "pages": 6.61,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "chef d'équipe logistique · Bondy": {
@@ -1311,15 +1112,15 @@
    "vu": "2026-12-06"
   },
   "chef d'équipe logistique · Paris": {
-   "nouvelles": 0.95,
-   "pages": 6.54,
-   "vides": 1,
+   "nouvelles": 0.66,
+   "pages": 6.58,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "assistant logistique · Bondy": {
-   "nouvelles": 2.1,
-   "pages": 2.94,
-   "vides": 1,
+   "nouvelles": 1.47,
+   "pages": 3.06,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "assistant logistique · Paris": {
@@ -1329,9 +1130,9 @@
    "vu": "2026-12-11"
   },
   "logistics coordinator · Paris": {
-   "nouvelles": 1.36,
-   "pages": 3.24,
-   "vides": 0,
+   "nouvelles": 0.95,
+   "pages": 3.27,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "logisticien e-commerce · Paris": {
@@ -1353,9 +1154,9 @@
    "vu": "2026-11-27"
   },
   "agent de tri · Bondy": {
-   "nouvelles": 1.78,
-   "pages": 6.48,
-   "vides": 1,
+   "nouvelles": 1.25,
+   "pages": 6.54,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "agent logistique · Saint-Denis": {
@@ -1365,9 +1166,9 @@
    "vu": "2026-12-12"
   },
   "Sephora (entreprise) · Paris": {
-   "nouvelles": 0.87,
-   "pages": 3.2,
-   "vides": 1,
+   "nouvelles": 0.61,
+   "pages": 3.24,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "Aroma-Zone (entreprise) · Paris": {
@@ -1419,9 +1220,9 @@
    "vu": "2026-12-12"
   },
   "Fnac (entreprise) · Paris": {
-   "nouvelles": 1.45,
-   "pages": 3.24,
-   "vides": 0,
+   "nouvelles": 1.01,
+   "pages": 3.27,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "Boulanger (entreprise) · Paris": {
@@ -1443,8 +1244,8 @@
    "vu": "2026-12-11"
   },
   "Mango (entreprise) · Paris": {
-   "nouvelles": 2.58,
-   "pages": 3.24,
+   "nouvelles": 2.81,
+   "pages": 3.27,
    "vides": 0,
    "vu": "2026-12-12"
   },
@@ -1467,15 +1268,15 @@
    "vu": "2026-12-11"
   },
   "H&M (entreprise) · Paris": {
-   "nouvelles": 2.61,
-   "pages": 3.27,
+   "nouvelles": 3.83,
+   "pages": 3.29,
    "vides": 0,
    "vu": "2026-12-12"
   },
   "Galeries Lafayette (entreprise) · Paris": {
-   "nouvelles": 4.32,
-   "pages": 3.14,
-   "vides": 1,
+   "nouvelles": 3.02,
+   "pages": 3.2,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "Printemps (entreprise) · Paris": {
@@ -1491,9 +1292,9 @@
    "vu": "2026-12-11"
   },
   "responsable logistique hôpital · Paris": {
-   "nouvelles": 0.7,
-   "pages": 2.94,
-   "vides": 1,
+   "nouvelles": 0.49,
+   "pages": 3.06,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "responsable logistique clinique · Paris": {
@@ -1503,21 +1304,21 @@
    "vu": "2026-12-11"
   },
   "logistique hospitalière · Bondy": {
-   "nouvelles": 0.7,
-   "pages": 2.94,
-   "vides": 1,
+   "nouvelles": 0.49,
+   "pages": 3.06,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "agent logistique hospitalier · Bondy": {
-   "nouvelles": 4.62,
-   "pages": 3.24,
-   "vides": 0,
+   "nouvelles": 3.23,
+   "pages": 3.27,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "agent logistique hospitalier · Paris": {
-   "nouvelles": 2.0,
-   "pages": 2.77,
-   "vides": 0,
+   "nouvelles": 1.4,
+   "pages": 2.94,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "magasinier hospitalier · Bondy": {
@@ -1563,9 +1364,9 @@
    "vu": "2026-11-26"
   },
   "Geodis (entreprise) · Bondy": {
-   "nouvelles": 1.4,
-   "pages": 2.94,
-   "vides": 1,
+   "nouvelles": 0.98,
+   "pages": 3.06,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "ID Logistics (entreprise) · Bondy": {
@@ -1623,15 +1424,15 @@
    "vu": "2026-12-11"
   },
   "CEVA Logistics (entreprise) · Bondy": {
-   "nouvelles": 0.91,
-   "pages": 3.24,
-   "vides": 1,
+   "nouvelles": 0.64,
+   "pages": 3.27,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "Dachser (entreprise) · Bondy": {
-   "nouvelles": 0.7,
-   "pages": 2.94,
-   "vides": 1,
+   "nouvelles": 0.49,
+   "pages": 3.06,
+   "vides": 2,
    "vu": "2026-12-12"
   },
   "DB Schenker (entreprise) · Bondy": {
@@ -1671,27 +1472,27 @@
    "vu": "2026-12-07"
   },
   "employé de rayon · Bondy": {
-   "nouvelles": 3.4,
-   "pages": 5.88,
-   "vides": 0,
-   "vu": "2026-12-12"
-  },
-  "vendeur · Bondy": {
-   "nouvelles": 1.75,
-   "pages": 3.06,
+   "nouvelles": 2.38,
+   "pages": 6.12,
    "vides": 1,
    "vu": "2026-12-12"
   },
+  "vendeur · Bondy": {
+   "nouvelles": 1.22,
+   "pages": 3.14,
+   "vides": 2,
+   "vu": "2026-12-12"
+  },
   "conseiller de vente · Bondy": {
-   "nouvelles": 4.44,
+   "nouvelles": 4.11,
    "pages": 6.66,
    "vides": 0,
    "vu": "2026-12-12"
   },
   "vendeuse · Bondy": {
-   "nouvelles": 5.18,
+   "nouvelles": 3.63,
    "pages": 9.99,
-   "vides": 0,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "employé libre service · Paris": {
@@ -1725,15 +1526,15 @@
    "vu": "2026-12-12"
   },
   "conseiller de vente · Paris": {
-   "nouvelles": 8.08,
+   "nouvelles": 7.66,
    "pages": 6.66,
    "vides": 0,
    "vu": "2026-12-12"
   },
   "vendeuse · Paris": {
-   "nouvelles": 13.22,
-   "pages": 9.98,
-   "vides": 0,
+   "nouvelles": 9.25,
+   "pages": 9.99,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "serveur · Paris": {
@@ -1743,9 +1544,9 @@
    "vu": "2026-12-06"
   },
   "chef de rang · Paris": {
-   "nouvelles": 10.29,
+   "nouvelles": 7.2,
    "pages": 6.66,
-   "vides": 0,
+   "vides": 1,
    "vu": "2026-12-12"
   },
   "barista · Paris": {
