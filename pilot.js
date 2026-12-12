@@ -204,6 +204,25 @@ function migrateCartierGazard() {
   store(PROFILE, JSON.stringify(profile));
   return true;
 }
+/* Archivage (12/12/2026) : les candidatures envoyées jusqu'au 12/12 passent une seule fois en
+ * « Archivée », sans rien supprimer. Le statut d'origine est gardé (archivedFrom) : le changer ramène
+ * la candidature. Les entretiens restent visibles (décision de Ryan, 12/12) : statuts du bot, à vérifier. */
+const ARCHIVE_STATUSES = ['Candidature envoyée', 'À relancer', 'Refus'];
+const ARCHIVE_BEFORE = Date.UTC(2026, 11, 13); // candidatures jusqu'au 12/12/2026 incluse
+function archiveOldApplications(list = offers) {
+  const now = Date.now();
+  let n = 0;
+  list.forEach(o => {
+    if (!ARCHIVE_STATUSES.includes(o.status) || o.archivedFrom) return; // restaurée : jamais réarchivée
+    if ((Date.parse(o.appliedDate || '') || o.trackedAt || 0) >= ARCHIVE_BEFORE) return;
+    o.archivedFrom = o.status;
+    o.archivedAt = now;
+    o.status = 'Archivée';
+    o.trackedAt = now; // la synchro envoie le changement aux autres appareils
+    n++;
+  });
+  return n;
+}
 function cvOf(cat) { return (profile.cv || {})[cat] || (ACTIVE_PROFILE.cv || {})[cat] || ''; }
 
 function jobCategory(o) {
@@ -436,12 +455,10 @@ function hidingType(o) {
   return JOB_TYPES.find(t => hidden.includes(t.id) && matchesType(t, o) && (!stockiste || STOCKISTE_TYPES_KEPT.includes(t.id)));
 }
 
-/** Départements où seuls les stockistes restent visibles (profil de Ryan, 21/11/2026 : 92, 77, 94),
- * sauf pour les onglets exemptés (Aéroport : Orly) ; 75 et 93 toujours gardés. */
+/** Départements masqués (profil de Ryan, 12/12/2026) : 92, 77 et 95. Seuls 75, 93 et 94 restent. */
 function zoneHides(o) {
   const z = ACTIVE_PROFILE.zones;
-  if (!z || !(z.stockisteOnly || []).includes(deptOf(o))) return false;
-  return !(z.exemptCats || []).includes(categoryOf(o)) && !isStockiste(o);
+  return !!z && (z.hidden || []).includes(deptOf(o));
 }
 
 function tooOld(o) {
@@ -468,7 +485,7 @@ function isHiddenType(o) {
 
 /** Statuts retirés de « Offres repérées » et du compteur « Offres affichées » : seules les offres
  * à examiner y restent (« À postuler » a son onglet, les autres sont dans Candidatures). */
-const HORS_REPEREES = ['À postuler', 'Ignorée', 'Candidature envoyée', 'Entretien', 'Refus', 'À relancer'];
+const HORS_REPEREES = ['À postuler', 'Ignorée', 'Candidature envoyée', 'Entretien', 'Refus', 'À relancer', 'Archivée'];
 
 /** Offres repérées d'une catégorie, comptées exactement comme la liste (doublons, masquage, statuts). */
 function repereesOf(cat) {
@@ -484,7 +501,7 @@ function hiddenReason(o) {
   if (tooOld(o)) return 'publiée il y a plus de ' + maxAgeDays(o) + ' j';
   const type = hidingType(o);
   if (type) return 'type masqué « ' + type.label + ' »';
-  if (zoneHides(o)) return 'en ' + deptOf(o) + ', seuls les stockistes sont gardés';
+  if (zoneHides(o)) return 'en ' + deptOf(o) + ', zone non retenue';
   if (sectorHides(o)) return 'secteur masqué « ' + sectorLabel(sectorOf(o)) + ' »';
   const t = norm(o.title || '');
   const word = excludedWords().find(w => t.includes(w));
@@ -544,8 +561,9 @@ function today() { return new Date().toLocaleDateString('sv-SE'); }
 
 /* ---------- Objectif du jour ---------- */
 
-const DEFAULT_DAILY_GOAL = 50;   // par session
-const GOAL_SESSIONS = 2;         // la journée est coupée en deux sessions de travail
+const DEFAULT_DAILY_GOAL = 25;   // objectif de la journée (12/12/2026)
+const GOAL_SESSIONS = 1;         // une seule session par jour
+const DAY_CAP = 40;              // plafond : au-delà, un avertissement (la qualité passe avant le volume)
 let lastGoalCount = null;
 
 /** Objectif d'une session (le réglage « Objectif » des critères). */
@@ -566,7 +584,9 @@ function updateGoal() {
   const session = Math.min(GOAL_SESSIONS, Math.floor(sent / goal) + 1);
   const inSession = sent >= dayGoal ? goal : sent - (session - 1) * goal;
   const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
-  set('goalSession', sent >= dayGoal ? 'Journée bouclée' : 'Session ' + session + '/' + GOAL_SESSIONS);
+  set('goalSession', sent >= dayGoal ? 'Journée bouclée' : GOAL_SESSIONS > 1 ? 'Session ' + session + '/' + GOAL_SESSIONS : 'Journée en cours');
+  const bar2 = document.getElementById('goalFill2')?.parentElement;
+  if (bar2) bar2.style.display = GOAL_SESSIONS > 1 ? '' : 'none';
   set('goalToday', inSession);
   set('goalTarget', goal);
   set('goalDay', sent + ' / ' + dayGoal);
@@ -579,6 +599,9 @@ function updateGoal() {
   }
   document.getElementById('goalBox')?.classList.toggle('done', sent >= dayGoal);
   if (lastGoalCount !== null && sent > lastGoalCount) {
+    if (lastGoalCount < DAY_CAP && sent >= DAY_CAP) {
+      setTimeout(() => toast('⚠️ Plafond de ' + DAY_CAP + ' candidatures atteint : on ralentit, la qualité passe avant le volume.'), 1600);
+    }
     if (lastGoalCount < dayGoal && sent >= dayGoal) {
       setTimeout(() => toast('🎉 Journée bouclée : ' + sent + ' candidatures !'), 800);
     } else if (lastGoalCount < goal && sent >= goal) {
@@ -1622,6 +1645,12 @@ function pilotInit() {
   if (!profile.goalMigrated) {
     if (Number(profile.dailyGoal) === 10) delete profile.dailyGoal;
     profile.goalMigrated = true;
+    store(PROFILE, JSON.stringify(profile));
+  }
+  // Archivage des candidatures jusqu'au 12/12/2026 : une seule fois (voir archiveOldApplications).
+  if (!profile.archiveMigrated) {
+    if (archiveOldApplications()) storeOffers();
+    profile.archiveMigrated = true;
     store(PROFILE, JSON.stringify(profile));
   }
 

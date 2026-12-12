@@ -10,8 +10,9 @@ const UI_STATUS = {
   'À relancer': { key: 'relancer', icon: 'bell' },
   'Refus': { key: 'refus', icon: 'xcircle' },
   'Ignorée': { key: 'ignoree', icon: 'eyeoff' },
+  'Archivée': { key: 'archivee', icon: 'package' },
 };
-const UI_ALL_STATUSES = ['À examiner', 'À postuler', 'Candidature envoyée', 'Entretien', 'À relancer', 'Refus', 'Ignorée'];
+const UI_ALL_STATUSES = ['À examiner', 'À postuler', 'Candidature envoyée', 'Entretien', 'À relancer', 'Refus', 'Ignorée', 'Archivée'];
 const UI_APP_COLUMNS = ['À relancer', 'Candidature envoyée', 'Entretien', 'Refus'];
 
 function uiEsc(s) {
@@ -173,14 +174,14 @@ function uiRenderApps() {
   const bar = document.getElementById('appsFilters');
   if (bar) {
     const count = s => list.filter(o => o.status === s).length;
-    const present = UI_APP_COLUMNS.filter(s => count(s));
+    const present = [...UI_APP_COLUMNS, 'Archivée'].filter(s => count(s));
     if (uiAppsFilter !== 'all' && !present.includes(uiAppsFilter)) uiAppsFilter = 'all';
     bar.innerHTML = `<button class="seg${uiAppsFilter === 'all' ? ' active' : ''}" data-apps-filter="all">Toutes <b>${list.length}</b></button>` +
       present.map(s => `<button class="seg${uiAppsFilter === s ? ' active' : ''}" data-apps-filter="${uiEsc(s)}">${ic(UI_STATUS[s].icon)}${uiEsc(s)} <b>${count(s)}</b></button>`).join('');
   }
 
   document.querySelectorAll('#applicationRows tr[data-status]').forEach(tr => {
-    tr.hidden = uiAppsFilter !== 'all' && tr.dataset.status !== uiAppsFilter;
+    tr.hidden = uiAppsFilter === 'all' ? tr.dataset.status === 'Archivée' : tr.dataset.status !== uiAppsFilter;
   });
 
   if (view === 'kanban') {

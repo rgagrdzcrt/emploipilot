@@ -225,13 +225,14 @@ test('stockistes : 15 jours et jamais masqués par un type, sauf cariste et dire
   const t = new Function('norm', 'profile', 'ACTIVE_PROFILE', 'parseDate', 'offerDate', 'deptOf', 'categoryOf',
     src.slice(a, b) + '\nfunction hiddenTypes() { return DEFAULT_HIDDEN_TYPES; }\nreturn { maxAgeDays, hidingType, tooOld, zoneHides };')(
     s => String(s || '').toLowerCase(), {}, { zones: ryan.zones }, s => (s ? new Date(s) : null), o => o.date, o => o.dept, o => o.category);
-  // Zones de Ryan : 93 et 75 toujours ; en 92, 77 et 94, seulement les stockistes (Orly compris depuis le 27/11/2026).
-  assert.deepStrictEqual([...ryan.zones.stockisteOnly], ['92', '77', '94']);
+  // Zones de Ryan (12/12/2026) : 75, 93 et 94 ; 92, 77 et 95 masqués, stockistes compris.
+  assert.deepStrictEqual([...ryan.zones.hidden], ['92', '77', '95']);
   assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '77', category: 'stock' }), true);
-  assert.strictEqual(t.zoneHides({ title: 'Stockiste H/F', dept: '92', category: 'stock' }), false);
+  assert.strictEqual(t.zoneHides({ title: 'Stockiste H/F', dept: '92', category: 'stock' }), true);
+  assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '75', category: 'stock' }), false);
   assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '93', category: 'stock' }), false);
-  assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '95', category: 'stock' }), false);
-  assert.strictEqual(t.zoneHides({ title: 'Magasinier Orly', dept: '94', category: 'stock' }), true);
+  assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '95', category: 'stock' }), true);
+  assert.strictEqual(t.zoneHides({ title: 'Magasinier Orly', dept: '94', category: 'stock' }), false);
   const daysAgo = n => new Date(Date.now() - n * 864e5).toISOString();
   assert.strictEqual(t.maxAgeDays({ title: 'Stockiste H/F' }), 15);
   assert.strictEqual(t.maxAgeDays({ title: 'Employé de réserve' }), 15);
@@ -403,4 +404,39 @@ test('niveaux RGRD : cœur de cible, bon, repli (choix du 26/11/2026)', () => {
   assert.deepStrictEqual(t.REPEATS.get('b'), ['Gonesse', 'Roissy']); // du plus proche au plus loin
   const triaged = [o('a', 'ADECCO', 'Roissy', 70, 'Ignorée'), o('b', 'Adecco', 'Bondy', 20)];
   assert.deepStrictEqual(t.collapseRepeats(triaged).map(x => x.id), ['a']); // la carte ignorée emporte le groupe
+});
+
+test('objectif : 25 par jour en une session, avertissement au plafond de 40', () => {
+  const src = read('pilot.js');
+  assert.match(src, /const DEFAULT_DAILY_GOAL = 25;/);
+  assert.match(src, /const GOAL_SESSIONS = 1;/);
+  assert.match(src, /const DAY_CAP = 40;/);
+});
+
+test('archivage : seules les candidatures jusqu’au 12/12 passent en « Archivée », une seule fois', () => {
+  const src = read('pilot.js');
+  const a = src.indexOf('const ARCHIVE_STATUSES'), b = src.indexOf('function cvOf(', a);
+  assert.ok(a >= 0 && b > a);
+  const archive = new Function(src.slice(a, b) + String.fromCharCode(10) + 'return archiveOldApplications;')();
+  const list = [
+    { id: 'a', status: 'Candidature envoyée', appliedDate: '2026-11-21' },
+    { id: 'b', status: 'À relancer', appliedDate: '2026-12-12' },
+    { id: 'c', status: 'Entretien', appliedDate: '2026-10-03' },
+    { id: 'd', status: 'À relancer', appliedDate: '2026-12-13' },
+    { id: 'e', status: 'À postuler' },
+    { id: 'f', status: 'Refus', appliedDate: '2026-11-02' },
+    { id: 'g', status: 'Candidature envoyée', appliedDate: '2026-11-20', archivedFrom: 'Refus' },
+  ];
+  assert.strictEqual(archive(list), 3);
+  assert.deepStrictEqual(list.map(o => o.status), ['Archivée', 'Archivée', 'Entretien', 'À relancer', 'À postuler', 'Archivée', 'Candidature envoyée']);
+  assert.strictEqual(list[0].archivedFrom, 'Candidature envoyée');
+  assert.strictEqual(archive(list), 0); // une seule fois
+});
+
+test('archivée : hors des repérées, dans le filtre, et jamais purgée', () => {
+  const src = read('pilot.js');
+  assert.match(src, /const HORS_REPEREES = \[[^\]]*'Archivée'\];/);
+  assert.match(src, /profile\.archiveMigrated/);
+  assert.doesNotMatch(src, /SENT_PURGE_STATUSES = \[[^\]]*Archivée/);
+  assert.match(read('ui.js'), /UI_ALL_STATUSES = \[[^\]]*'Archivée'\]/);
 });

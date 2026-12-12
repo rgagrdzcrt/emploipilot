@@ -105,9 +105,9 @@ const ZCRT_PROFILES = {
     // Remise à zéro des candidatures (19/11/2026) : celles envoyées avant le 12/11 (statut envoyée,
     // à relancer ou refus) sont supprimées partout (pilot.js, isPurged). Les entretiens restent.
     purgeSentBefore: Date.UTC(2026, 10, 12),
-    // Zones (21/11/2026) : le 93 et le 75 d'abord ; en 92, 77 et 94, seuls les stockistes restent
-    // visibles (pilot.js, zoneHides). Le 95 garde la règle des 60 min.
-    zones: { stockisteOnly: ['92', '77', '94'] },
+    // Zones (12/12/2026) : 75, 93 et 94 seulement. Le 92, le 77 et le 95 sont masqués, stockistes
+    // compris (pilot.js, zoneHides). Les autres départements gardent la règle de trajet (60 min).
+    zones: { hidden: ['92', '77', '95'] },
     // Offres non voulues (mêmes règles que collect.py) : retirées de « À postuler ».
     unwanted: {
       // Autre métier, poste trop senior, cariste / CACES, poste mêlé de vente.
