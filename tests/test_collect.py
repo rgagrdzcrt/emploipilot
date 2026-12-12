@@ -5,6 +5,7 @@ Lancer : python -m unittest discover -s tests
 import pathlib
 import sys
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 import collect  # noqa: E402
@@ -179,6 +180,17 @@ class Categories(unittest.TestCase):
 
     def test_informatique_ecartee(self):
         self.assertIsNone(self.cat("Ingénieur stockage de données cloud"))
+
+
+class Pause(unittest.TestCase):
+    def test_nouvelles_annonces_des_metiers_en_pause_ecartees(self):
+        with mock.patch.object(collect, "PAUSED_CATEGORIES", {"vente", "rayon"}):
+            kept = collect.drop_paused([{"category": "vente"}, {"category": "stock"},
+                                        {"category": "rayon"}, {"category": "tri"}])
+        self.assertEqual([o["category"] for o in kept], ["stock", "tri"])
+
+    def test_metiers_de_ryan_jamais_en_pause(self):
+        self.assertFalse({"stock", "tri", "encadrement"} & collect.PAUSED_CATEGORIES)
 
 
 class Caces(unittest.TestCase):

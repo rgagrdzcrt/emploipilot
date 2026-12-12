@@ -7,6 +7,8 @@
     "vente",
     "restauration"
   ],
+  "categoriesEnPause": ["rayon", "vente", "restauration"],
+  "_notePause": "Zia a un emploi (12/12/2026) : ses métiers ne sont plus collectés. Ses annonces déjà reçues restent jusqu'à la purge habituelle. Pour reprendre, vider cette liste.",
   "feeds": [],
   "profilRecherche": {
     "enabled": true,

@@ -200,7 +200,7 @@ const ZCRT_PROFILES = {
     id: 'zia',
     name: 'Zia',
     // Profil actif. Pour le mettre en pause (masqué, données intactes) : disabled: true.
-    disabled: false,
+    disabled: true,
     brand: 'ZCRT',
     ns: '__zia',
     syncFile: 'zcrt-suivi-zia.json',

@@ -155,6 +155,23 @@ def _target_categories():
 
 TARGET_CATEGORIES = _target_categories()
 
+
+def _paused_categories():
+    """Métiers en pause (« categoriesEnPause » dans sources.json, 12/12/2026) : aucune annonce nouvelle,
+    mais celles déjà reçues restent jusqu'à leur purge habituelle."""
+    try:
+        return set(json.loads(CONFIG.read_text(encoding="utf-8")).get("categoriesEnPause") or [])
+    except (OSError, ValueError, AttributeError):
+        return set()
+
+
+PAUSED_CATEGORIES = _paused_categories()
+
+
+def drop_paused(offers):
+    """Écarte les annonces nouvelles des métiers en pause."""
+    return [o for o in offers if o.get("category") not in PAUSED_CATEGORIES]
+
 # --- Précision de la catégorie « stock » : seulement les vrais postes de logistique ---
 # Métier logistique nommé dans le titre : il l'emporte sur les exclusions ci-dessous.
 STOCK_JOB_RE = re.compile(
@@ -1809,7 +1826,7 @@ def fetch_joblet(cfg):
         if not query.get("enabled", True) or not query.get("keywords"):
             continue
         category = query.get("category")
-        if category not in TARGET_CATEGORIES:
+        if category not in TARGET_CATEGORIES or category in PAUSED_CATEGORIES:
             continue
         arguments = {
             "query": str(query["keywords"]),
@@ -1883,7 +1900,7 @@ def fetch_workopia(cfg):
         if not query.get("enabled", True) or not query.get("keywords"):
             continue
         category = query.get("category")
-        if category not in TARGET_CATEGORIES:
+        if category not in TARGET_CATEGORIES or category in PAUSED_CATEGORIES:
             continue
         arguments = {
             "action": "search",
@@ -2658,7 +2675,7 @@ def main():
     new_count = 0
     updated_count = 0
     new_items = []
-    for item in fresh:
+    for item in drop_paused(fresh):
         item["collectedAt"] = now
         item["lastSeen"] = today.isoformat()
         keys = lookup_keys(item)
