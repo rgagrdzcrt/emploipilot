@@ -34,7 +34,7 @@ const ZCRT_PROFILES = {
       stock: 'CV_Ryan_Gazard_stock.pdf',
     },
     ns: '',                      // clés historiques, sans suffixe
-    syncFile: 'zcrt-suivi.json', // lu aussi par mail.py (tri Gmail)
+    syncFile: 'zcrt-suivi.json', // lu aussi par rappels.py (rappels de session)
     // Profil recentré sur la logistique (13/11/2026) : rayon et vente ne sont plus affichés ici
     // (ils restent collectés pour le profil de Zia, "categories" dans sources.json).
     // Onglets ajoutés le 21/11/2026 : préparation de commandes (détachée du stock), encadrement
@@ -153,7 +153,7 @@ const ZCRT_PROFILES = {
       + 'Technicien logistique (santé), référent logistique et approvisionnement, économe\n'
       + 'Chef de rayon, manager de rayon, chef de caisse\n'
       + 'Agent de tri, trieur, agent de tri de colis',
-    mails: true,
+    mails: false,
     feminine: false,
     // Adéquation offre / CV (pilot.js, cvFit) : d'après cv/cv_stock.html.
     fit: {

@@ -260,7 +260,7 @@ function quaiMore() {
     + '</div><h2 class="q-h">Candidature</h2><div class="q-list">'
     + row('infos', 'user', 'Mes infos', 'Copiées en un geste dans Préparer')
     + row('tpl', 'file', 'Modèles de lettre et CV', 'Un modèle par métier')
-    + row('goal', 'target', 'Objectif', 'Candidatures par jour, plafond conseillé à 40')
+    + row('goal', 'target', 'Objectif', 'Candidatures par jour, plafond conseillé à 50')
     + '</div>';
   main.insertBefore(sec, main.querySelector('.footer'));
   sec.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) quaiGo(b.dataset.go); });

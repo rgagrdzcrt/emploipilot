@@ -537,9 +537,9 @@ function today() { return new Date().toLocaleDateString('sv-SE'); }
 
 /* ---------- Objectif du jour ---------- */
 
-const DEFAULT_DAILY_GOAL = 25;   // objectif de la journée (12/12/2026)
-const GOAL_SESSIONS = 1;         // une seule session par jour
-const DAY_CAP = 40;              // plafond : au-delà, un avertissement (la qualité passe avant le volume)
+const DEFAULT_DAILY_GOAL = 25;   // objectif d'une session (12/12/2026)
+const GOAL_SESSIONS = 2;         // deux sessions par jour : 2 × 25 (12/12/2026)
+const DAY_CAP = 50;              // plafond : au-delà, un avertissement (la qualité passe avant le volume)
 let lastGoalCount = null;
 
 /** Objectif d'une session (le réglage « Objectif » des critères). */
@@ -1257,7 +1257,7 @@ function saveProfileState() {
 // les suivis de Ryan et de Zia ne se mélangent pas.
 const SYNC_TOKEN = nsKey('zcrt_sync_token'), SYNC_GIST = nsKey('zcrt_sync_gist'), SYNC_CACHE = nsKey('zcrt_sync_cache');
 const SYNC_FILE = ACTIVE_PROFILE.syncFile;
-// Écrit par mail.py (tri Gmail) dans le même gist : liste des e-mails triés.
+// Ancien tri Gmail (retiré) : ce fichier n'est plus écrit, lu seulement s'il existe.
 const MAIL_FILE = 'zcrt-mail.json', MAIL_CACHE = nsKey('zcrt_mail_cache');
 const IGNORED_KEEP_DAYS = 90;
 const SYNC_MIN_INTERVAL = 15000;           // au plus une synchro automatique toutes les 15 s
@@ -1398,7 +1398,7 @@ function safeJson(text) {
   try { return JSON.parse(text || '{}') || {}; } catch (e) { return {}; }
 }
 
-// Les champs mail* sont écrits par mail.py (tri Gmail) directement dans le gist.
+// Les champs mail* venaient de l'ancien tri Gmail (retiré).
 const TRACK_FIELDS = ['status', 'appliedDate', 'notes', 'notesEdited', 'trackedAt', 'relanceAuto', 'relanceDate',
   'mailKind', 'mailAt', 'mailDate', 'mailSubject', 'mailFrom'];
 

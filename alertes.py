@@ -4,7 +4,7 @@ ZCRT — offres reçues par e-mail (alertes HelloWork, Meteojob, Indeed et Linke
 
 Ces sites n'ont pas d'API publique, mais envoient chaque jour des alertes
 e-mail avec de nouvelles offres. collect.py les lit dans Gmail (mêmes secrets
-que le robot de tri, lecture seule) et les ajoute aux offres collectées.
+Gmail, en lecture seule) et les ajoute aux offres collectées.
 Indeed et LinkedIn (26/11/2026) : une carte par lien d'offre (parse_job_cards) ;
 un échantillon nettoyé des premières alertes est écrit dans le gist secret
 (SAMPLE_FILE) pour vérifier la lecture de leur format.
@@ -321,7 +321,7 @@ def sample_of(source, subject, received, parts, offers):
 
 
 def save_samples(samples):
-    """Écrit les échantillons dans le gist secret (même jeton que le tri Gmail) ; jamais dans le dépôt."""
+    """Écrit les échantillons dans le gist secret (même jeton que la synchro du site) ; jamais dans le dépôt."""
     import os
     import mail
     if not samples or not os.environ.get("ZCRT_GIST_TOKEN", "").strip():
@@ -354,7 +354,7 @@ def _parts(payload):
 
 def fetch_alert_offers(days=4):
     """Offres des alertes reçues ces derniers jours, au format brut (pour collect.make_offer)."""
-    import mail  # même authentification Gmail que le robot de tri
+    import mail  # authentification Gmail des alertes
 
     token = mail.google_access_token()
     if not token:

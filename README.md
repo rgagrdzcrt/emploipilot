@@ -6,7 +6,7 @@ Site statique hébergé sur GitHub Pages, avec collecte planifiée toutes les 6 
 
 **Profil de Zia actif.** Pour le mettre en pause : `disabled: true` dans `profiles.js` (le site reste alors sur le profil de Ryan, sans bascule ; ses données sont conservées), puis retirer ses métiers de `"categories"` et passer ses requêtes à `"enabled": false` dans `sources.json`.
 
-**Alerte des nouvelles offres en pause** (`"alerteNouvellesOffres": {"enabled": false}` dans `sources.json`) : la collecte continue et le site reste à jour, mais aucune notification ntfy n'est envoyée pour les nouvelles offres. Les alertes de réponses d'entreprise (tri Gmail) ne changent pas. Repasser `enabled` à `true` la réactive.
+**Alerte des nouvelles offres en pause** (`"alerteNouvellesOffres": {"enabled": false}` dans `sources.json`) : la collecte continue et le site reste à jour, mais aucune notification ntfy n'est envoyée pour les nouvelles offres. Repasser `enabled` à `true` la réactive.
 
 Toucher le logo bascule entre deux profils, définis dans `profiles.js`. Le logo indique le profil actif : **RGRD** pour Ryan, **ZCRT** pour Zia.
 
@@ -14,7 +14,6 @@ Toucher le logo bascule entre deux profils, définis dans `profiles.js`. Le logo
 |---|---|---|
 | Métiers | Stock & logistique (tout ce qui touche au stock et à la réserve : agent, coordinateur ou gestionnaire de stock, stockiste, stockman, réserviste, employé de réserve… ; depuis le 27/11/2026, technicien logistique dans la santé, logistique et approvisionnement, économe hors enseignement), Encadrement en magasin (chefs et managers de rayon et de caisse), Tri de colis (préparation de commandes et logistique aéroport retirées le 27/11/2026, plus collectées) — zones : 93 et 75 d'abord (recherches recentrées), en 92, 77 et 94 seulement les stockistes ; priorité aux stockistes (recherches prioritaires, offres gardées 15 jours au lieu de 7, jamais masquées par les types sauf cariste et direction) ; hors inventoriste, réceptionnaire (sauf « Magasinier réceptionnaire »), manutention, agent de quai, CACES, transport et livraison, encadrement de gros sites logistiques (responsable d'entrepôt, de secteur…) et responsables ou adjoints de magasin | Grande distribution, Vente, Restauration & café (service en salle, barista) |
 | Lettres | Composées selon l'offre et l'entreprise (`compose.js`, `letters.js`), conformes au CV joint ; modèles par métier (`pilot.js`) ; téléchargeables en PDF (`letterpdf.js`) ; onglet **Lettre** pour une annonce trouvée ailleurs : on colle son texte (Indeed, HelloWork, LinkedIn, France Travail…), le poste, l'entreprise, la ville et le contrat sont lus (`lettre.js`) et la lettre se compose seule, sans IA | Modèles par métier (`profiles.js`) ; téléchargeables en PDF (`letterpdf.js`) |
-| Tri Gmail, onglet Mails | Oui | Non |
 
 **RGRD : recherche pilotée par le CV (26/11/2026).** Les recherches Jooble de Ryan ne sont plus écrites une à une. `collect.py` les génère depuis `"profilRecherche"` dans `sources.json` :
 
@@ -61,7 +60,7 @@ Recherche généraliste configurée par métier dans `sources.json`. La clé res
 
 ### Alertes e-mail (HelloWork, Meteojob, Indeed, LinkedIn, France Travail, Choisir le service public, Welcome to the Jungle, Leboncoin, Optioncarrière)
 
-Ces sites n'ont pas d'API publique (ou pas d'API utilisable : celle de France Travail ne marche pas). Leurs alertes e-mail sont lues dans Gmail par `alertes.py`, à chaque collecte, en lecture seule et avec les mêmes secrets que le tri Gmail. Seuls le poste, l'entreprise, le lieu, le contrat, le salaire et l'adresse publique de l'annonce sont gardés. Les liens sont réduits à l'adresse de l'annonce (`fr.indeed.com/viewjob?jk=…`, `linkedin.com/jobs/view/…`), sans traceur ni jeton de connexion.
+Ces sites n'ont pas d'API publique (ou pas d'API utilisable : celle de France Travail ne marche pas). Leurs alertes e-mail sont lues dans Gmail par `alertes.py`, à chaque collecte, en lecture seule et avec les mêmes secrets Gmail. Seuls le poste, l'entreprise, le lieu, le contrat, le salaire et l'adresse publique de l'annonce sont gardés. Les liens sont réduits à l'adresse de l'annonce (`fr.indeed.com/viewjob?jk=…`, `linkedin.com/jobs/view/…`), sans traceur ni jeton de connexion.
 
 - **HelloWork, Meteojob** : formats fixes, lus depuis octobre 2026.
 - **Indeed, LinkedIn** (26/11/2026) : une carte par lien d'offre. Le titre est le texte du lien, l'entreprise et le lieu sont les lignes qui suivent. Pour vérifier la lecture de leur format, les deux premières alertes de chaque site sont copiées, nettoyées (sans adresse e-mail ni paramètre de lien), dans le gist secret (`zcrt-alertes-echantillons.json`), jamais dans le dépôt. Le workflow de collecte reçoit pour cela `ZCRT_GIST_TOKEN`.
@@ -141,27 +140,11 @@ Des flux autorisés peuvent être ajoutés à `feeds`. Le collecteur ne visite p
 
 Le site garde également les notes, statuts et dates de candidature dans le navigateur. Pense à exporter une sauvegarde régulièrement.
 
-## Tri des e-mails (Gmail)
+## Alertes e-mail (Gmail)
 
-`mail.py`, lancé toutes les heures par `.github/workflows/mail.yml`, lit les e-mails reçus et les rapproche des candidatures suivies dans le gist de synchronisation. Il fonctionne par règles, sans IA.
+`alertes.py` lit, à chaque collecte, les e-mails d'alerte reçus ces derniers jours (HelloWork, Meteojob, Indeed, LinkedIn) et en tire les nouvelles offres. Le tri des e-mails (libellés, statuts, onglet Mails) a été retiré : rien n'est classé, archivé, modifié ni supprimé dans la boîte.
 
-| Libellé Gmail | Quand | Boîte de réception |
-|---|---|---|
-| `ZCRT/Entretien` | Convocation, demande de disponibilités | Gardé ; statut passé à « Entretien » |
-| `ZCRT/Refus` | Refus | Gardé ; statut passé à « Refus » |
-| *(aucun libellé)* | Autre message de l'entreprise | Gardé ; plus de relance automatique, visible dans l'onglet Mails |
-| `ZCRT/À faire` | Démarche demandée (finaliser, confirmer, répondre aux questions…) | Gardé |
-| `ZCRT/Accusé` | Accusé de réception | Archivé |
-| `ZCRT/À vérifier` | Lié à une candidature, mais entreprise inconnue ou ambiguë | Gardé |
-| `ZCRT/Bruit` | Alertes d'offres, lettres d'information, publicités | Archivé |
-
-Une offre en « À postuler » passe toute seule en « Candidature envoyée » (avec la date de l'e-mail) quand un accusé de réception, un refus ou une convocation de l'entreprise arrive après sa mise de côté ; un « finalisez votre candidature » ne compte pas. L'option « reclasser » du workflow rattrape les accusés déjà triés.
-
-Une candidature faite directement sur un site d'emploi entre aussi dans le suivi de Ryan (statut « Candidature envoyée », date de l'e-mail) grâce à son accusé de réception : HelloWork, Meteojob et **Indeed**. Les confirmations d'Indeed (« Candidature envoyée », « Les éléments suivants ont été envoyés à… », « Merci de votre candidature ») sont libellées `ZCRT/Accusé`, avec le poste et l'entreprise lus dans l'e-mail ; si l'offre était déjà sur le site (ou en « À postuler »), c'est elle qui passe en « Candidature envoyée ». Les alertes, rappels (« N'oubliez pas de postuler ») et suivis (« l'employeur a consulté… ») d'Indeed restent du bruit. L'option « reclasser » relit aussi les e-mails des 60 derniers jours rangés en bruit qui viennent d'Indeed ou demandent de finaliser une candidature (« Finalisez votre candidature sur le site de… », remis en `ZCRT/À faire` dans la boîte de réception), et saute un e-mail que l'API Gmail refuse de lire au lieu de s'arrêter.
-
-Les autres e-mails ne sont pas touchés. **Aucun e-mail n'est supprimé** : le droit demandé (`gmail.modify`) permet seulement de lire, libeller et archiver. Une alerte ntfy signale chaque réponse d'entreprise, et l'onglet Candidatures affiche le dernier e-mail reçu. L'onglet **Mails** liste les 300 derniers e-mails triés (hors bruit) : objet, expéditeur, date, candidature liée et lien vers Gmail. Le texte des e-mails n'est jamais copié.
-
-Le dépôt étant public, rien n'est écrit dans le dépôt : l'état du tri reste dans le gist secret (`zcrt-mail.json`), et les journaux GitHub Actions n'affichent que des compteurs.
+Les rappels de session et les paliers de candidatures passent par ntfy (`rappels.py`, toutes les demi-heures). Le dépôt étant public, rien n'est écrit dans le dépôt, et les journaux GitHub Actions n'affichent que des compteurs.
 
 ### Mise en place
 
@@ -169,10 +152,8 @@ Le dépôt étant public, rien n'est écrit dans le dépôt : l'état du tri res
 2. Configure l'écran de consentement OAuth (type « Externe », ton adresse en utilisateur test), puis **publie l'application en production**. En mode test, le jeton expire au bout de 7 jours.
 3. Crée un identifiant OAuth de type **Application de bureau** et télécharge son JSON (ne le commite pas).
 4. Sur ton PC : `python gmail_token.py client_secret.json`, puis accepte dans le navigateur.
-5. Ajoute les secrets GitHub `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN` et `ZCRT_GIST_TOKEN` (le même jeton GitHub « gist » que pour la synchro du site). `ZCRT_GIST_ID` est facultatif.
-6. Premier passage : **Actions → Tri des e-mails → Run workflow** avec « Mode essai » coché et 30 jours, pour voir les compteurs sans rien modifier.
-
-En local, `python mail.py --essai --jours 30 --detail` affiche chaque décision (expéditeur, objet, candidature rapprochée), avec les mêmes variables d'environnement.
+5. Ajoute les secrets GitHub `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET` et `GMAIL_REFRESH_TOKEN`, ainsi que `ZCRT_GIST_TOKEN` (le même jeton GitHub « gist » que pour la synchro du site, utilisé aussi par les rappels). `ZCRT_GIST_ID` est facultatif.
+6. Premier passage : **Actions → Collecte des offres → Run workflow**.
 
 ## Lancer la collecte
 
@@ -188,7 +169,7 @@ Dans GitHub, ouvre **Actions → Collecte des offres → Run workflow**. Le work
 - La plupart des enseignes de mode et de luxe (Sephora, Zara, Mango, Lacoste…) n'ont pas d'API publique d'annonces : leurs offres n'arrivent que par Jooble, EURES ou les alertes e-mail.
 - Les alertes Indeed et LinkedIn sont lues sans exemple réel de leur format au départ : les échantillons du gist servent à corriger la lecture si une alerte donne « 0 offre » dans le journal de la collecte.
 - La Bonne Alternance est une API réelle, mais elle ne fournit que des offres en alternance. Elle n’est pas ajoutée au collecteur puisque ce site exclut actuellement l’alternance.
-- Les tâches planifiées de GitHub Actions sont retardées ou sautées. Constaté en novembre 2026 : la collecte, prévue toutes les 6 h, tourne environ toutes les 12 h ; le tri Gmail, prévu toutes les heures, environ toutes les 5 à 10 h. Un lancement manuel (**Run workflow**) reste possible à tout moment.
+- Les tâches planifiées de GitHub Actions sont retardées ou sautées. Constaté en novembre 2026 : la collecte, prévue toutes les 6 h, tourne environ toutes les 12 h . Un lancement manuel (**Run workflow**) reste possible à tout moment.
 
 ## Tests
 

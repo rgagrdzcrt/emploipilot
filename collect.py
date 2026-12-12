@@ -3040,7 +3040,7 @@ def alert_visible(offer):
 
 def alert_enabled():
     """Alerte des nouvelles offres en pause si "alerteNouvellesOffres": {"enabled": false}
-    dans sources.json. Les alertes de réponses d'entreprise (mail.py) ne changent pas."""
+    dans sources.json."""
     try:
         config = json.loads(CONFIG.read_text(encoding="utf-8")) if CONFIG.exists() else {}
     except (json.JSONDecodeError, OSError):

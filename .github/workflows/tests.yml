@@ -1,5 +1,5 @@
 name: Tests
-# Vérifie à chaque envoi que les règles de tri et le site se chargent toujours :
+# Vérifie à chaque envoi que les règles de la collecte, des rappels et le site se chargent toujours :
 # aucun réseau, aucun secret, rien n'est écrit dans le dépôt.
 on:
   push:

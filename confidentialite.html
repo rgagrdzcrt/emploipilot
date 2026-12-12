@@ -28,15 +28,11 @@
   <p class="muted">ZCRT est un outil personnel de recherche d'emploi, utilisé par une seule personne : son propriétaire.</p>
 
   <h2>Accès à Gmail</h2>
-  <p>Le tri des e-mails (<code>mail.py</code>) se connecte au compte Gmail de son propriétaire avec le droit <code>gmail.modify</code>, uniquement pour :</p>
-  <ul>
-    <li>lire les e-mails récents afin de repérer les réponses des entreprises aux candidatures ;</li>
-    <li>leur ajouter des libellés « ZCRT/… » et archiver les alertes d'offres et lettres d'information.</li>
-  </ul>
-  <p>Aucun e-mail n'est supprimé, envoyé ni transmis à un tiers.</p>
+  <p>La collecte des offres (<code>alertes.py</code>) se connecte au compte Gmail de son propriétaire pour lire uniquement les e-mails d'alerte reçus ces derniers jours (HelloWork, Meteojob, Indeed, LinkedIn) et en tirer les nouvelles offres.</p>
+  <p>Le droit demandé à Google (<code>gmail.modify</code>) est plus large que ce besoin : aucun e-mail n'est classé, archivé, modifié, supprimé, envoyé ni transmis à un tiers.</p>
 
   <h2>Données conservées</h2>
-  <p>Seuls la nature de la réponse (entretien, refus, réponse, accusé de réception), sa date, son objet et le nom de l'expéditeur sont inscrits dans le suivi des candidatures, stocké dans un gist GitHub secret appartenant au propriétaire. Le contenu des e-mails n'est pas conservé. Aucune donnée n'est vendue, partagée ni utilisée à des fins publicitaires.</p>
+  <p>Le suivi des candidatures est stocké dans un gist GitHub secret appartenant au propriétaire ; aucune information tirée des e-mails n'y est inscrite. Le contenu des e-mails n'est pas conservé. Aucune donnée n'est vendue, partagée ni utilisée à des fins publicitaires.</p>
 
   <h2>Révocation</h2>
   <p>L'accès peut être retiré à tout moment depuis <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>

@@ -406,11 +406,11 @@ test('niveaux RGRD : cœur de cible, bon, repli (choix du 26/11/2026)', () => {
   assert.deepStrictEqual(t.collapseRepeats(triaged).map(x => x.id), ['a']); // la carte ignorée emporte le groupe
 });
 
-test('objectif : 25 par jour en une session, avertissement au plafond de 40', () => {
+test('objectif : 2 sessions de 25 par jour, avertissement au plafond de 50', () => {
   const src = read('pilot.js');
   assert.match(src, /const DEFAULT_DAILY_GOAL = 25;/);
-  assert.match(src, /const GOAL_SESSIONS = 1;/);
-  assert.match(src, /const DAY_CAP = 40;/);
+  assert.match(src, /const GOAL_SESSIONS = 2;/);
+  assert.match(src, /const DAY_CAP = 50;/);
 });
 
 test('archivage : seules les candidatures jusqu’au 12/12 passent en « Archivée », une seule fois', () => {
