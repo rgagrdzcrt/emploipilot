@@ -1,4 +1,13 @@
 {
+ "ablon-sur-seine||94": {
+  "dept": "94",
+  "km": 20.4,
+  "label": "Ablon-sur-Seine",
+  "lat": 48.7247,
+  "lon": 2.42285,
+  "min": 84,
+  "minAt": "2026-12-12"
+ },
  "alfortville||94": {
   "dept": "94",
   "km": 12.7,
@@ -7,15 +16,6 @@
   "lon": 2.42152,
   "min": 70,
   "minAt": "2026-11-13"
- },
- "antony|92160|92": {
-  "dept": "92",
-  "km": 21.8,
-  "label": "Antony",
-  "lat": 48.75102,
-  "lon": 2.29783,
-  "min": 72,
-  "minAt": "2026-12-04"
  },
  "antony||92": {
   "dept": "92",
@@ -267,15 +267,6 @@
   "min": 81,
   "minAt": "2026-11-14"
  },
- "chessy|77700|77": {
-  "dept": "77",
-  "km": 20.7,
-  "label": "Chessy",
-  "lat": 48.87144,
-  "lon": 2.76478,
-  "min": 106,
-  "minAt": "2026-12-11"
- },
  "chessy||77": {
   "dept": "77",
   "km": 20.7,
@@ -468,15 +459,6 @@
   "min": 56,
   "minAt": "2026-11-12"
  },
- "fontenay-trésigny||77": {
-  "dept": "77",
-  "km": 36.3,
-  "label": "Fontenay-Trésigny",
-  "lat": 48.70235,
-  "lon": 2.87571,
-  "min": 150,
-  "minAt": "2026-12-08"
- },
  "fosses||95": {
   "dept": "95",
   "km": 21.8,
@@ -511,6 +493,15 @@
   "lon": 2.18829,
   "min": 79,
   "minAt": "2026-12-11"
+ },
+ "garges-lès-gonesse-est||95": {
+  "dept": "95",
+  "km": 9.6,
+  "label": "Garges-lès-Gonesse",
+  "lat": 48.96975,
+  "lon": 2.40086,
+  "min": 74,
+  "minAt": "2026-12-12"
  },
  "garges-lès-gonesse||95": {
   "dept": "95",
@@ -554,6 +545,15 @@
   "lon": 2.57648,
   "min": 56,
   "minAt": "2026-12-06"
+ },
+ "goussainville||95": {
+  "dept": "95",
+  "km": 13.9,
+  "label": "Goussainville",
+  "lat": 49.02773,
+  "lon": 2.46692,
+  "min": 81,
+  "minAt": "2026-12-12"
  },
  "grands magasins||75": {},
  "hardricourt||IDF": {
@@ -608,15 +608,6 @@
   "lon": 2.47193,
   "min": 65,
   "minAt": "2026-12-05"
- },
- "l'haÿ-les-roses||94": {
-  "dept": "94",
-  "km": 17.6,
-  "label": "L'Haÿ-les-Roses",
-  "lat": 48.77685,
-  "lon": 2.34199,
-  "min": 84,
-  "minAt": "2026-12-11"
  },
  "la courneuve||93": {
   "km": 6.9,
@@ -688,6 +679,15 @@
   "lon": 2.35582,
   "min": 72,
   "minAt": "2026-11-28"
+ },
+ "le mesnil-amelot||77": {
+  "dept": "77",
+  "km": 15.1,
+  "label": "Le Mesnil-Amelot",
+  "lat": 49.0196,
+  "lon": 2.59354,
+  "min": 77,
+  "minAt": "2026-12-12"
  },
  "le plessis-robinson||92": {
   "km": 21.3,
@@ -838,6 +838,15 @@
   "min": 90,
   "minAt": "2026-11-14"
  },
+ "mitry-mory||77": {
+  "dept": "77",
+  "km": 10.9,
+  "label": "Mitry-Mory",
+  "lat": 48.96321,
+  "lon": 2.6044,
+  "min": 68,
+  "minAt": "2026-12-12"
+ },
  "moisselles|95570|95": {
   "dept": "95",
   "km": 19.1,
@@ -847,14 +856,14 @@
   "min": 93,
   "minAt": "2026-12-03"
  },
- "montmagny||95": {
+ "moisselles||95": {
   "dept": "95",
-  "km": 12.4,
-  "label": "Montmagny",
-  "lat": 48.96767,
-  "lon": 2.34704,
-  "min": 79,
-  "minAt": "2026-12-11"
+  "km": 19.1,
+  "label": "Moisselles",
+  "lat": 49.04677,
+  "lon": 2.34056,
+  "min": 97,
+  "minAt": "2026-12-12"
  },
  "montreuil||93": {
   "km": 5.2,
@@ -1437,6 +1446,15 @@
   "min": 70,
   "minAt": "2026-12-08"
  },
+ "sucy-en-brie|94370|94": {
+  "dept": "94",
+  "km": 15.1,
+  "label": "Sucy-en-Brie",
+  "lat": 48.77067,
+  "lon": 2.5284,
+  "min": 92,
+  "minAt": "2026-12-12"
+ },
  "sucy-en-brie||94": {
   "dept": "94",
   "km": 15.1,
@@ -1597,15 +1615,6 @@
   "min": 87,
   "minAt": "2026-12-06"
  },
- "villeparisis||77": {
-  "dept": "77",
-  "km": 10.4,
-  "label": "Villeparisis",
-  "lat": 48.94354,
-  "lon": 2.61475,
-  "min": 51,
-  "minAt": "2026-11-25"
- },
  "villepinte||93": {
   "dept": "93",
   "km": 6.8,
@@ -1659,15 +1668,6 @@
   "min": 132,
   "minAt": "2026-11-17"
  },
- "vémars|95470|95": {
-  "dept": "95",
-  "km": 19.4,
-  "label": "Vémars",
-  "lat": 49.06907,
-  "lon": 2.57029,
-  "min": 88,
-  "minAt": "2026-12-09"
- },
  "égly||IDF": {
   "dept": "91",
   "km": 40.9,
@@ -1676,14 +1676,5 @@
   "lon": 2.21978,
   "min": 121,
   "minAt": "2026-11-17"
- },
- "épinay-sur-seine||93": {
-  "dept": "93",
-  "km": 13.6,
-  "label": "Épinay-sur-Seine",
-  "lat": 48.95527,
-  "lon": 2.31691,
-  "min": 67,
-  "minAt": "2026-12-11"
  }
 }
