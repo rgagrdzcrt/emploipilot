@@ -440,3 +440,22 @@ test('archivée : hors des repérées, dans le filtre, et jamais purgée', () =>
   assert.doesNotMatch(src, /SENT_PURGE_STATUSES = \[[^\]]*Archivée/);
   assert.match(read('ui.js'), /UI_ALL_STATUSES = \[[^\]]*'Archivée'\]/);
 });
+
+test('gabarits HTML : aucune fonction appelée qui n’existe plus (régression ec25110 : quaiDelay, uiMail)', () => {
+  // Une fonction retirée mais encore appelée dans un gabarit fait planter render() dès qu'une
+  // candidature est suivie : offres, suivi et synchro disparaissent (13/12/2026).
+  const front = fs.readdirSync(root).filter(f => f.endsWith('.js') && f !== 'sw.js');
+  const defined = new Set();
+  front.forEach(f => {
+    for (const m of read(f).matchAll(/(?:function\s+|(?:const|let|var)\s+)([A-Za-z_$][\w$]*)/g)) defined.add(m[1]);
+  });
+  ['app.js', 'ui.js', 'quai.js'].forEach(f => {
+    const missing = new Set();
+    for (const seg of read(f).matchAll(/\$\{([^{}`]*)\}/g)) {
+      for (const m of seg[1].matchAll(/(^|[^.\w$])([A-Za-z_$][\w$]*)\s*\(/g)) {
+        if (!defined.has(m[2]) && typeof globalThis[m[2]] !== 'function') missing.add(m[2]);
+      }
+    }
+    assert.deepStrictEqual([...missing], [], `${f} appelle des fonctions introuvables`);
+  });
+});
