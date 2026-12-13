@@ -770,15 +770,6 @@
   "min": 48,
   "minAt": "2026-11-17"
  },
- "paris 11e arrondissement|75011|75": {
-  "dept": "75",
-  "km": 9.0,
-  "label": "Paris 11e Arrondissement",
-  "lat": 48.86016,
-  "lon": 2.38184,
-  "min": 57,
-  "minAt": "2026-12-03"
- },
  "paris 12e arrondissement|75012|75": {
   "dept": "75",
   "km": 9.3,
