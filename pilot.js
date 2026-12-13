@@ -587,6 +587,20 @@ function updateGoal() {
   lastGoalCount = sent;
 }
 
+/** Historique des jours (13/12/2026) : candidatures envoyées chacun des n jours avant aujourd'hui,
+ * du plus ancien à hier. Même compte que l'objectif du jour : la date d'envoi (appliedDate). */
+function dayHistory(n = 7, list = offers, now = new Date()) {
+  const counts = new Map();
+  list.forEach(o => { if (o.appliedDate) counts.set(o.appliedDate, (counts.get(o.appliedDate) || 0) + 1); });
+  const days = [];
+  for (let k = n; k >= 1; k--) {
+    const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - k, 12);
+    const date = d.toLocaleDateString('sv-SE');
+    days.push({ date, ago: k, count: counts.get(date) || 0 });
+  }
+  return days;
+}
+
 function setTrack(o, status) {
   o.status = status;
   o.trackedAt = Date.now();

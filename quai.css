@@ -688,3 +688,118 @@ td { padding: 12px 16px; font-size: 14px; }
 .apps-search { flex: 1 1 240px; min-width: 0; max-width: 420px; height: 40px; padding: 0 14px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); color: var(--ink); font: inherit; }
 .apps-search::placeholder { color: var(--faint); }
 .apps-search:focus { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+/* ---------- Habillage chaleureux (13/12/2026) : moins « robot », plus agréable ----------
+   Fond crème, cartes arrondies et ombres douces, titres en Bricolage Grotesque, libellés en phrase
+   (plus de « 01 · À TRIER »), pastilles de couleur, barre d'objectif pleine, historique des jours.
+   Tout tient dans cette section : la retirer rend l'aspect du 12/12. */
+:root {
+  --bg: #fbf7f2; --surface: #ffffff; --surface-2: #fdf9f4; --surface-3: #f4ede4;
+  --ink: #2a221d; --ink-2: #4b4038; --muted: #7c7067; --faint: #a99d93;
+  --line: #efe6db; --line-strong: #e2d6c8;
+  --brand: #5b4bd6; --focus: #6d5ef0;
+  --signal: #ff7c47; --signal-soft: #fff0e7; --signal-text: #c2410c;
+  --ok: #17a34a; --talk: #4f46e5;
+  --violet: #6d5ef0; --violet-soft: #efedff; --coral-soft: #fff0e7; --green-soft: #e8f8ee; --blue-soft: #e8f1ff; --amber-soft: #fff6dc;
+  --radius-sm: 10px; --radius: 16px; --radius-lg: 22px;
+  --shadow-sm: 0 1px 2px rgba(92, 60, 30, .05), 0 4px 14px rgba(92, 60, 30, .06);
+  --shadow: 0 1px 2px rgba(92, 60, 30, .06), 0 10px 28px rgba(92, 60, 30, .09);
+  --display: "Bricolage Grotesque", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --label: 600 14px/18px var(--sans);
+}
+:root[data-theme="dark"] {
+  --bg: #15120f; --surface: #1f1b17; --surface-2: #25201b; --surface-3: #2f2922;
+  --ink: #f7f0e8; --ink-2: #ddd2c6; --muted: #a89c8f; --faint: #7b7064;
+  --line: #322b24; --line-strong: #453c33;
+  --brand: #a99bff; --signal: #ff8b5e; --signal-soft: #3a2218;
+  --violet: #a99bff; --violet-soft: #29243f; --coral-soft: #3a2218; --green-soft: #1a3324; --blue-soft: #1c2840; --amber-soft: #3a2f14;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .35), 0 4px 14px rgba(0, 0, 0, .25);
+  --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 28px rgba(0, 0, 0, .35);
+}
+body {
+  background:
+    radial-gradient(900px 420px at 0% -10%, color-mix(in srgb, var(--signal) 13%, transparent), transparent 65%),
+    radial-gradient(800px 420px at 100% -5%, color-mix(in srgb, var(--violet) 11%, transparent), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+}
+.top h1 { font: 800 32px/1.12 var(--display); font-stretch: normal; letter-spacing: -.02em; }
+
+/* Libellés : en phrase, plus de majuscules espacées */
+.eyebrow, .tile-tag, .goal-label, .q-watch-h, .q-rail-h, .q-h, .q-days-h, .filters .field label, .goal-session, .q-sec, .ct-note, .q-count {
+  letter-spacing: 0; text-transform: none;
+}
+.tile-tag, .goal-label, .q-watch-h, .q-days-h { display: inline-flex; align-items: center; gap: 8px; color: var(--ink-2); font: 650 15px/1.2 var(--sans); }
+.filters .field label { font: 600 13px/16px var(--sans); }
+.q-chip { display: inline-grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 10px; }
+.q-chip .ic { width: 17px; height: 17px; stroke-width: 2; }
+.q-chip.violet { background: var(--violet-soft); color: var(--violet); }
+.q-chip.coral { background: var(--coral-soft); color: var(--signal-text); }
+.q-chip.green { background: var(--green-soft); color: var(--ok); }
+.q-chip.blue { background: var(--blue-soft); color: var(--talk); }
+.q-chip.amber { background: var(--amber-soft); color: var(--wait); }
+:root[data-theme="dark"] .q-chip.coral { color: var(--signal); }
+
+/* Cartes : arrondies, ombre douce, légère teinte par rôle */
+.action-btn.tile, #triageBtn, #queueBtn, :root[data-theme="dark"] #triageBtn, .goal, .q-days, .q-list, .panel, .table-wrap, .tpl, .kcol, .q-profile, .search-box, .empty {
+  border-color: var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);
+}
+.action-btn.tile, #triageBtn, #queueBtn, .goal, .q-days { padding: 18px; transition: transform .18s var(--ease), box-shadow .18s var(--ease); }
+#triageBtn, :root[data-theme="dark"] #triageBtn { background: linear-gradient(165deg, var(--violet-soft), var(--surface) 58%); }
+#queueBtn { background: linear-gradient(165deg, var(--coral-soft), var(--surface) 58%); }
+.goal { background: linear-gradient(165deg, var(--green-soft), var(--surface) 58%); }
+.action-btn.tile:hover, #triageBtn:hover, #queueBtn:hover, :root[data-theme="dark"] #triageBtn:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow); }
+#triageBtn:hover, :root[data-theme="dark"] #triageBtn:hover { background: linear-gradient(165deg, var(--violet-soft), var(--surface) 58%); }
+#queueBtn:hover { background: linear-gradient(165deg, var(--coral-soft), var(--surface) 58%); }
+.tile .count, #triageBtn .count, #queueBtn .count, .goal-main b { font-family: var(--display); font-stretch: normal; letter-spacing: -.03em; }
+.tile-go { min-height: 50px; border-radius: 999px; background: linear-gradient(135deg, var(--violet), color-mix(in srgb, var(--violet) 70%, #000)); color: #fff; box-shadow: 0 6px 16px color-mix(in srgb, var(--violet) 30%, transparent); }
+#queueBtn .tile-go { background: linear-gradient(135deg, #ff9a5c, var(--signal)); color: #2a1407; box-shadow: 0 6px 16px color-mix(in srgb, var(--signal) 32%, transparent); }
+:root[data-theme="dark"] .tile-go { color: #15120f; }
+.q-mix { height: 8px; border-radius: 99px; }
+.q-mix-bon { background: var(--violet); }
+
+/* Objectif du jour : barres pleines et arrondies */
+.goal-session { height: 26px; padding: 0 10px; border-radius: 99px; background: var(--surface); color: var(--ok); font: 650 13px/1 var(--sans); box-shadow: inset 0 0 0 1px var(--line); }
+.goal-bar { height: 12px; border-radius: 99px; background: color-mix(in srgb, var(--ok) 12%, var(--surface-3)); }
+.goal-bar::after { display: none; }
+.goal-bar i, .goal.done .goal-bar i { border-radius: 99px; background: linear-gradient(90deg, #ffb15c, var(--signal)); }
+.goal-bar.full i, .goal.done .goal-bar i { background: linear-gradient(90deg, #4ade80, var(--ok)); }
+.goal-streak { border-radius: 99px; font-family: var(--sans); }
+
+/* Historique des jours */
+.q-days { display: flex; flex-direction: column; gap: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); }
+.q-days-top { display: flex; align-items: center; gap: 8px; }
+.q-days-grid { --goal: 100%; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.q-day { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; }
+.q-day b { color: var(--ink); font: 750 15px/1 var(--display); font-variant-numeric: tabular-nums; }
+.q-day.none b { color: var(--faint); font-weight: 600; }
+.q-day-bar { position: relative; display: flex; align-items: flex-end; width: 100%; max-width: 34px; height: 76px; border-radius: 10px; background: var(--surface-3); overflow: hidden; }
+.q-day-bar::after { content: ""; position: absolute; left: 0; right: 0; bottom: var(--goal); border-top: 2px dotted color-mix(in srgb, var(--ok) 70%, transparent); pointer-events: none; }
+.q-day-bar i { display: block; width: 100%; border-radius: 10px; background: color-mix(in srgb, var(--violet) 55%, var(--surface-3)); transition: height .5s var(--ease); }
+.q-day.good .q-day-bar i { background: linear-gradient(180deg, #ffb15c, var(--signal)); }
+.q-day.full .q-day-bar i { background: linear-gradient(180deg, #4ade80, var(--ok)); }
+.q-day.none .q-day-bar i { background: transparent; }
+.q-day small { color: var(--muted); font-size: 12px; line-height: 1.25; text-align: center; }
+.q-day.yday small { color: var(--ink); font-weight: 700; }
+.q-days-sum { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.q-days-sum b { color: var(--ink); }
+
+/* Listes, offres, boutons */
+.q-li { min-height: 62px; }
+.q-li:hover { background: var(--surface-2); }
+.job.q-card { border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); transition: transform .18s var(--ease), box-shadow .18s var(--ease); }
+.job.q-card:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
+button { border-radius: 12px; }
+.small-btn { border-radius: 10px; }
+.field input, .field select, .field textarea, select, .search-box, .search-row > button { border-radius: 12px; }
+button.ok, :root[data-theme="dark"] button.ok, button.q-go { background: linear-gradient(135deg, #ff9a5c, var(--signal)); color: #2a1407; box-shadow: 0 4px 12px color-mix(in srgb, var(--signal) 28%, transparent); }
+input[type="checkbox"] { accent-color: var(--violet); }
+.nav-count { border-radius: 99px; }
+.toast { border-radius: 16px; }
+@media (min-width: 1280px) {
+  .q-days-grid { gap: 4px; }
+  /* Colonne « Aujourd'hui » plus haute que l'écran : elle défile seule (marge pour les ombres). */
+  #dashboard > .pilot-bar { max-height: calc(100vh - 32px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding: 6px 8px 16px 6px; margin: -6px -8px 0 -6px; }
+  #dashboard > .pilot-bar > * { flex-shrink: 0; }
+}
+.pilot-bar .q-days { grid-column: 1 / -1; }

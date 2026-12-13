@@ -459,3 +459,20 @@ test('gabarits HTML : aucune fonction appelée qui n’existe plus (régression 
     assert.deepStrictEqual([...missing], [], `${f} appelle des fonctions introuvables`);
   });
 });
+
+test('historique des jours : candidatures par date d’envoi, du plus ancien à hier', () => {
+  const src = read('pilot.js');
+  const a = src.indexOf('function dayHistory('), b = src.indexOf('function setTrack(', a);
+  assert.ok(a >= 0 && b > a);
+  const dayHistory = new Function(src.slice(a, b) + String.fromCharCode(10) + 'return dayHistory;')();
+  const list = [
+    { appliedDate: '2026-12-12' }, { appliedDate: '2026-12-12' }, { appliedDate: '2026-12-11' },
+    { appliedDate: '2026-12-13' }, // aujourd'hui : compté dans l'objectif du jour, pas dans l'historique
+    { appliedDate: '2026-12-05' }, // hors des 7 jours
+    { status: 'À postuler' },
+  ];
+  const days = dayHistory(7, list, new Date(2026, 11, 13, 9));
+  assert.deepStrictEqual(days.map(d => d.date), ['2026-12-06', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12']);
+  assert.deepStrictEqual(days.map(d => d.count), [0, 0, 0, 0, 0, 1, 2]);
+  assert.deepStrictEqual(days.map(d => d.ago), [7, 6, 5, 4, 3, 2, 1]);
+});

@@ -209,14 +209,21 @@ function quaiHome() {
   if (!bar) return;
   bar.insertAdjacentHTML('afterbegin', '<span class="q-rail-h">Aujourd’hui</span>');
   const tags = bar.querySelectorAll('.tile-tag');
-  if (tags[0]) tags[0].textContent = '01 · À trier';
-  if (tags[1]) tags[1].textContent = '02 · À postuler';
+  // Libellés en phrase, avec une pastille de couleur (13/12/2026 : moins « robot » que « 01 · À TRIER »).
+  const chip = (icon, tone) => `<span class="q-chip ${tone}">${ic(icon)}</span>`;
+  if (tags[0]) tags[0].innerHTML = chip('inbox', 'violet') + 'À trier';
+  if (tags[1]) tags[1].innerHTML = chip('send', 'coral') + 'À postuler';
   bar.querySelector('#triageBtn .count')?.insertAdjacentHTML('afterend', '<span class="q-mix" id="qMix" aria-hidden="true" hidden></span>');
   const label = bar.querySelector('.goal-label');
-  if (label) label.textContent = 'Objectif du jour';
+  if (label) label.innerHTML = chip('target', 'green') + 'Objectif du jour';
+  const days = document.createElement('div');
+  days.className = 'q-days';
+  days.innerHTML = `<div class="q-days-top"><span class="q-days-h">${chip('calendar', 'blue')}Tes derniers jours</span></div>`
+    + '<div class="q-days-cols" id="qDays"></div><p class="q-days-sum" id="qDaysSum"></p>';
+  bar.querySelector('#goalBox')?.after(days);
   const watch = document.createElement('div');
   watch.className = 'q-watch';
-  watch.innerHTML = '<span class="q-watch-h">À surveiller</span><div class="q-list" id="qWatch"></div>';
+  watch.innerHTML = `<span class="q-watch-h">${chip('bell', 'amber')}À surveiller</span><div class="q-list" id="qWatch"></div>`;
   const sync = bar.querySelector('.sync-state');
   if (sync) bar.insertBefore(watch, sync); else bar.append(watch);
   watch.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) quaiGo(b.dataset.go); });
@@ -294,7 +301,31 @@ function quaiWatchHtml() {
     : `<p class="q-calm">${ic('check')}Rien en attente : place au tri.</p>`;
 }
 
-/** Après chaque rendu : répartition des niveaux, « À surveiller », compteurs et surtitre. */
+/** Historique des jours : une colonne par jour (7 derniers jours, jusqu'à hier), hauteur selon le nombre de
+ * candidatures, trait pointillé à l'objectif de la journée ; résumé hier, avant-hier et moyenne. */
+function quaiDaysHtml() {
+  const list = dayHistory(7);
+  const goal = dayGoalOf();
+  const top = Math.max(goal, ...list.map(d => d.count)) * 1.15; // marge : le trait d'objectif reste visible
+  const s = n => (n > 1 ? 's' : '');
+  const cols = list.map(d => {
+    const day = new Date(d.date + 'T12:00:00');
+    const wd = d.ago === 1 ? 'hier' : day.toLocaleDateString('fr-FR', { weekday: 'short' }).replace('.', '');
+    const when = d.ago === 1 ? 'hier' : d.ago === 2 ? 'avant-hier' : 'le ' + day.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+    const level = d.count >= goal ? 'full' : d.count >= goal / 2 ? 'good' : d.count ? 'some' : 'none';
+    const h = d.count ? Math.max(10, Math.round(d.count / top * 100)) : 4;
+    return `<div class="q-day ${level}${d.ago === 1 ? ' yday' : ''}" title="${d.count} candidature${s(d.count)} ${when}">`
+      + `<b>${d.count}</b><span class="q-day-bar"><i style="height:${h}%"></i></span><small>${wd}<br>${day.getDate()}</small></div>`;
+  }).join('');
+  const total = list.reduce((n, d) => n + d.count, 0);
+  const at = ago => list.find(d => d.ago === ago).count;
+  return {
+    cols: `<div class="q-days-grid" style="--goal:${Math.round(goal / top * 100)}%">${cols}</div>`,
+    sum: `Hier <b>${at(1)}</b> · avant-hier <b>${at(2)}</b> · <b>${total}</b> en 7 jours, soit <b>${Math.round(total / 7)}</b> par jour`,
+  };
+}
+
+/** Après chaque rendu : répartition des niveaux, « À surveiller », historique des jours, compteurs et surtitre. */
 function quaiRefresh() {
   if (typeof offers === 'undefined' || typeof render !== 'function') return;
   const mix = document.getElementById('qMix');
@@ -308,6 +339,12 @@ function quaiRefresh() {
   }
   const watch = document.getElementById('qWatch');
   if (watch) watch.innerHTML = quaiWatchHtml();
+  const days = document.getElementById('qDays');
+  if (days) {
+    const h = quaiDaysHtml();
+    days.innerHTML = h.cols;
+    document.getElementById('qDaysSum').innerHTML = h.sum;
+  }
   const hidden = document.getElementById('qHidden');
   if (hidden) {
     const n = (document.getElementById('statExcluded')?.textContent || '0').trim();
@@ -345,11 +382,12 @@ function quaiSync(text, error) {
 /* ---------- Branchements (Quai seulement) ---------- */
 
 if (QUAI) {
-  // Accueil sans emoji, série de jours avec une icône (fun.js appelle ces fonctions par leur nom).
+  // Accueil : un emoji selon l'heure (13/12/2026), série de jours avec une icône (fun.js appelle ces fonctions par leur nom).
   window.greeting = function () {
     const h = new Date().getHours();
     const name = (typeof profile !== 'undefined' && profile.infos && profile.infos.prenom) || ACTIVE_PROFILE.name;
-    return (h < 5 ? 'Bonne nuit' : h < 12 ? 'Bonjour' : h < 18 ? 'Bon après-midi' : 'Bonsoir') + ', ' + name;
+    return (h < 5 ? 'Bonne nuit' : h < 12 ? 'Bonjour' : h < 18 ? 'Bon après-midi' : 'Bonsoir') + ', ' + name
+      + (h < 5 ? ' 🌙' : h < 12 ? ' ☀️' : h < 18 ? ' 👋' : ' ✨');
   };
   window.applyGreeting = function () {
     const title = document.getElementById('pageTitle');
