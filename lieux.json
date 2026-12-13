@@ -150,15 +150,6 @@
   "min": 118,
   "minAt": "2026-12-13"
  },
- "bry-sur-marne||94": {
-  "dept": "94",
-  "km": 7.7,
-  "label": "Bry-sur-Marne",
-  "lat": 48.83925,
-  "lon": 2.52319,
-  "min": 64,
-  "minAt": "2026-12-13"
- },
  "bussy-saint-georges||77": {
   "dept": "77",
   "km": 18.3,
@@ -175,15 +166,6 @@
   "lat": 48.81721,
   "lon": 2.52127,
   "min": 72,
-  "minAt": "2026-12-13"
- },
- "chanteloup-en-brie|77600|77": {
-  "dept": "77",
-  "km": 19.3,
-  "label": "Chanteloup-en-Brie",
-  "lat": 48.85986,
-  "lon": 2.74125,
-  "min": 95,
   "minAt": "2026-12-13"
  },
  "charenton-le-pont||94": {
@@ -405,6 +387,15 @@
   "min": 84,
   "minAt": "2026-11-26"
  },
+ "gagny||93": {
+  "dept": "93",
+  "km": 5.0,
+  "label": "Gagny",
+  "lat": 48.88191,
+  "lon": 2.54565,
+  "min": 45,
+  "minAt": "2026-12-13"
+ },
  "garges-lès-gonesse-est||95": {
   "dept": "95",
   "km": 9.6,
@@ -616,15 +607,6 @@
   "lon": 2.63607,
   "min": 75,
   "minAt": "2026-11-16"
- },
- "maisons-alfort||94": {
-  "dept": "94",
-  "km": 11.8,
-  "label": "Maisons-Alfort",
-  "lat": 48.80168,
-  "lon": 2.44032,
-  "min": 78,
-  "minAt": "2026-12-08"
  },
  "malakoff||92": {
   "km": 17.0,
@@ -949,6 +931,15 @@
   "lon": 2.35684,
   "min": 58,
   "minAt": "2026-11-15"
+ },
+ "paris 5e arrondissement|75005|75": {
+  "dept": "75",
+  "km": 11.8,
+  "label": "Paris 5e Arrondissement",
+  "lat": 48.84528,
+  "lon": 2.35055,
+  "min": 60,
+  "minAt": "2026-12-13"
  },
  "paris 6e arrondissement|75006|75": {
   "dept": "75",
