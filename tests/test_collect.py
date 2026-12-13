@@ -557,6 +557,31 @@ class JoobleQuota(unittest.TestCase):
         self.assertEqual(calls, ["a", "p2"])  # la plus productive des recherches en pause, dans le budget
 
 
+class AlertesHelloWork(unittest.TestCase):
+    """Alertes « alerte@ » (13/12/2026) : liens « offre_title » et « liste2title », mise en page des recommandations."""
+
+    @staticmethod
+    def link(job_id, content):
+        import base64
+        target = (f"test@example.com\U0001faa2https://www.hellowork.com/fr-fr/emplois/{job_id}.html?"
+                  f"utm_source=jobalert&utm_term={job_id}&utm_content={content}")
+        return "https://emails.hellowork.com/clic/x/1/y/" + base64.urlsafe_b64encode(target.encode()).decode().rstrip("=")
+
+    def test_alerte_creee_par_ryan(self):
+        import alertes
+        cards = ""
+        for job_id, title, company, place, content in (
+                ("85425220", "Gestionnaire de Stock H/F", "Savencia", "Paris - 75", "offre_title"),
+                ("86154264", "Stockiste Temps Partiel H/F", "Kave Home", "Paris 6e - 75", "liste2title")):
+            cards += (f'<a href="{self.link(job_id, content)}">{title}</a><p>{company}</p><p>{place}</p><p>CDI</p>'
+                      f'<a href="{self.link(job_id, content.replace("title", "CTA"))}">Voir l’offre</a>')
+        markup = f"<p>Hello Ryan !</p><p>2 nouvelles offres</p><p>Stock</p>{cards}"
+        offers = alertes.parse_hellowork(markup)
+        self.assertEqual([o["title"] for o in offers], ["Gestionnaire de Stock H/F", "Stockiste Temps Partiel H/F"])
+        self.assertEqual(offers[0]["url"], "https://www.hellowork.com/fr-fr/emplois/85425220.html")
+        self.assertEqual(offers[1]["location"], "Paris 6e (75)")
+
+
 if __name__ == "__main__":
     unittest.main()
 

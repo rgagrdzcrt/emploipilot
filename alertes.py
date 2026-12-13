@@ -70,7 +70,8 @@ def _hellowork_target(link):
         raw = base64.urlsafe_b64decode(segment + "=" * (-len(segment) % 4)).decode("utf-8", "replace")
     except Exception:
         return None
-    match = re.search(r"hellowork\.com/fr-fr/emplois/(\d+)\.html.*utm_content=([a-z0-9]+)", raw)
+    # « offre_title » (alertes créées par Ryan) comme « liste2title » : le tiret bas fait partie du nom.
+    match = re.search(r"hellowork\.com/fr-fr/emplois/(\d+)\.html.*utm_content=([a-z0-9_]+)", raw, re.I)
     if not match or "title" not in match.group(2):
         return None
     return match.group(1)
