@@ -59,6 +59,18 @@ class Logique(unittest.TestCase):
         self.assertEqual(rappels.plan(3, at(9, 37), day(done=["invite"], last_nudge=premier)), [])
         self.assertEqual(keys(rappels.plan(3, at(10, 10), day(done=["invite"], last_nudge=premier))), ["nudge"])
 
+    def test_rappel_chaque_heure_meme_si_le_workflow_demarre_plus_tot(self):
+        # Rappel envoyé à 9 h 07 min 40 s, passage suivant à 10 h 07 min 10 s : moins de 60 min, mais nouvelle heure.
+        premier = at(9, 7).timestamp() + 40
+        suivant = at(10, 7) + timedelta(seconds=10)
+        self.assertEqual(keys(rappels.plan(3, suivant, day(done=["invite"], last_nudge=premier))), ["nudge"])
+
+    def test_pas_deux_rappels_a_30_minutes(self):
+        # Le passage de 9 h 07 a sauté : rappel à 9 h 37, rien à 10 h 07, le suivant à 10 h 37.
+        rappel = at(9, 37).timestamp()
+        self.assertEqual(rappels.plan(3, at(10, 7), day(done=["invite"], last_nudge=rappel)), [])
+        self.assertEqual(keys(rappels.plan(3, at(10, 37), day(done=["invite"], last_nudge=rappel))), ["nudge"])
+
     def test_fin_de_session_1_annoncee_une_fois(self):
         items = rappels.plan(25, at(14), day())
         self.assertEqual(keys(items), ["session1"])

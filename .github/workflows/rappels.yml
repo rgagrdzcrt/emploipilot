@@ -2,6 +2,8 @@ name: Rappels de session
 on:
   schedule:
     # Toutes les demi-heures : le script ne rappelle qu'une fois par heure, entre 9 h et 21 h (heure de Paris).
+    # GitHub saute une grande partie de ces passages : un réveil externe (pg_cron, sur Supabase) lance aussi
+    # ce workflow à 7 et 37 de chaque heure. Un passage en double n'envoie rien de plus.
     - cron: '7,37 * * * *'
   workflow_dispatch:
 permissions:
@@ -31,7 +33,7 @@ jobs:
       # Garde-fou : la collecte des offres est planifiée toutes les 6 h, mais GitHub en saute parfois.
       # Si elle n'a pas tourné depuis plus de 5 h, on la relance.
       - name: Relancer la collecte si elle a pris du retard
-        if: always() && github.event_name == 'schedule'
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -1,6 +1,7 @@
 """ZCRT — rappels de session et paliers, par ntfy.
 
-Lancé toutes les demi-heures par .github/workflows/rappels.yml. Lit les candidatures du gist de synchronisation
+Lancé toutes les demi-heures (à 7 et 37) par .github/workflows/rappels.yml : planification GitHub, et réveil
+externe qui lance le workflow (GitHub saute beaucoup de passages planifiés). Lit les candidatures du gist de synchronisation
 (zcrt-suivi.json, mis à jour par le site peu après chaque modification). Envoie :
 - une invitation chaque jour, au premier passage après 9 h : « Aujourd'hui : 2 sessions de 25 » ;
 - deux sessions de 25 candidatures par jour, à l'heure de Paris : un rappel par heure entre 9 h et 21 h tant que
@@ -28,7 +29,7 @@ SESSION_GOAL = 25     # candidatures par session
 SESSIONS = 2          # sessions par jour
 DAY_GOAL = SESSION_GOAL * SESSIONS
 HOURS = range(9, 22)  # rappels entre 9 h et 21 h 59, heure de Paris
-NUDGE_EVERY = 3600    # secondes entre deux rappels
+NUDGE_GAP = 45 * 60   # secondes minimum entre deux rappels
 # Candidatures comptées dans les paliers : envoyée, relancée, en entretien ou refusée.
 APPLIED_STATUSES = {"Candidature envoyée", "À relancer", "Entretien", "Refus"}
 # Paliers de candidatures envoyées au total : une notification à chacun, une seule fois.
@@ -78,6 +79,19 @@ def new_day(state, today):
     return {"date": today, "done": [], "last_nudge": None, "milestone": milestone}
 
 
+def nudge_due(now, last):
+    """Un rappel par heure : au premier passage de chaque heure, si le précédent date d'au moins 45 min.
+
+    Un écart strict de 60 min ne marchait pas : le passage de 10 h 07 min 10 s suivait de 59 min 30 s un rappel
+    envoyé à 9 h 07 min 40 s (démarrage du workflow plus ou moins long) et ne rappelait pas, d'où un rappel
+    toutes les 1 h 30. Le minimum de 45 min évite deux rappels à 30 min d'écart quand un passage a sauté."""
+    if last is None:
+        return True
+    before = datetime.fromtimestamp(last, now.tzinfo)
+    other_hour = (before.date(), before.hour) != (now.date(), now.hour)
+    return other_hour and now.timestamp() - last >= NUDGE_GAP
+
+
 def nudge_text(sent):
     if sent == 0:
         return "Session 1 : c'est l'heure", f"Objectif : {SESSION_GOAL} candidatures. Lance ta session."
@@ -111,7 +125,7 @@ def plan(sent, now, state):
                  f"{sent} candidatures aujourd'hui. Session 2 : encore {DAY_GOAL - sent} pour boucler la journée.")]
     if "invite" not in done and sent < SESSION_GOAL and now.hour in HOURS:
         return [("invite", *invite_text(sent))]
-    if now.hour in HOURS and (last is None or now.timestamp() - last >= NUDGE_EVERY):
+    if now.hour in HOURS and nudge_due(now, last):
         return [("nudge", *nudge_text(sent))]
     return []
 
