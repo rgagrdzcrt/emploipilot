@@ -1,4 +1,4 @@
-"""Tests des rappels de session et des paliers (rappels.py) : logique pure et passage complet, sans réseau.
+"""Tests des rappels de session (rappels.py) : logique pure et passage complet, sans réseau.
 
 Lancer : python -m unittest discover -s tests -p "test_rappels.py"
 """
@@ -18,8 +18,8 @@ import rappels  # noqa: E402
 HEURE_DE_PARIS = timezone(timedelta(hours=1))  # décembre
 
 
-def at(hour, minute=0):
-    return datetime(2026, 12, 12, hour, minute, tzinfo=HEURE_DE_PARIS)
+def at(hour, minute=0, second=0):
+    return datetime(2026, 12, 12, hour, minute, second, tzinfo=HEURE_DE_PARIS)
 
 
 def day(done=(), last_nudge=None):
@@ -27,7 +27,11 @@ def day(done=(), last_nudge=None):
 
 
 def keys(items):
-    return [item[0] for item in items]
+    return [item.key for item in items]
+
+
+def titles(templates, sent=0):
+    return {rappels.fill(t[1], sent) for t in templates}
 
 
 class Logique(unittest.TestCase):
@@ -36,75 +40,98 @@ class Logique(unittest.TestCase):
         self.assertEqual(rappels.sent_today(entries, "2026-12-12"), 1)
         self.assertEqual(rappels.sent_today(None, "2026-12-12"), 0)
 
+    def test_serie_de_jours_comme_sur_le_site(self):
+        entries = {"a": {"appliedDate": "2026-12-09"}, "b": {"appliedDate": "2026-12-10"},
+                   "c": {"appliedDate": "2026-12-11"}, "d": {"appliedDate": "2026-12-07"}}
+        self.assertEqual(rappels.day_streak(entries, "2026-12-12"), 3)  # tient encore aujourd'hui
+        entries["e"] = {"appliedDate": "2026-12-12"}
+        self.assertEqual(rappels.day_streak(entries, "2026-12-12"), 4)
+        self.assertEqual(rappels.day_streak(entries, "2026-12-14"), 0)  # un jour sans : série cassée
+        self.assertEqual(rappels.day_streak({}, "2026-12-12"), 0)
+
     def test_rien_avant_9h(self):
         self.assertEqual(rappels.plan(0, at(8, 30), day()), [])
 
-    def test_invitation_du_matin_puis_rappel_a_l_heure_suivante(self):
+    def test_invitation_du_matin_puis_rappel_30_min_apres(self):
         items = rappels.plan(0, at(9, 7), day())
         self.assertEqual(keys(items), ["invite"])
-        self.assertEqual(items[0][1], "Aujourd'hui : 2 sessions de 25")
-        self.assertIn("Lance la première", items[0][2])
+        self.assertIn(items[0].title, titles(rappels.INVITES))
         apres = day(done=["invite"], last_nudge=at(9, 7).timestamp())
-        self.assertEqual(rappels.plan(0, at(9, 37), apres), [])
-        self.assertIn("c'est l'heure", rappels.plan(0, at(10, 10), apres)[0][1])
+        self.assertEqual(rappels.plan(0, at(9, 20), apres), [])
+        self.assertEqual(keys(rappels.plan(0, at(9, 37), apres)), ["nudge"])
 
     def test_invitation_donne_la_progression(self):
         items = rappels.plan(10, at(9, 7), day())
         self.assertEqual(keys(items), ["invite"])
-        self.assertIn("Tu es déjà à 10", items[0][2])
-        self.assertIn("Encore 15", items[0][2])
+        self.assertEqual(items[0].title, "Déjà 10 au compteur")
+        self.assertIn("Encore 15", items[0].message)
 
-    def test_un_rappel_par_heure(self):
-        premier = at(9, 7).timestamp()
-        self.assertEqual(rappels.plan(3, at(9, 37), day(done=["invite"], last_nudge=premier)), [])
-        self.assertEqual(keys(rappels.plan(3, at(10, 10), day(done=["invite"], last_nudge=premier))), ["nudge"])
+    def test_rappel_toutes_les_30_minutes_meme_avec_un_demarrage_decale(self):
+        premier = at(9, 7, 40).timestamp()
+        self.assertEqual(keys(rappels.plan(3, at(9, 37, 10), day(done=["invite"], last_nudge=premier))), ["nudge"])
+        # Deux lancements rapprochés (planification GitHub et réveil externe) : un seul rappel.
+        self.assertEqual(rappels.plan(3, at(9, 50), day(done=["invite"], last_nudge=at(9, 37).timestamp())), [])
 
-    def test_rappel_chaque_heure_meme_si_le_workflow_demarre_plus_tot(self):
-        # Rappel envoyé à 9 h 07 min 40 s, passage suivant à 10 h 07 min 10 s : moins de 60 min, mais nouvelle heure.
-        premier = at(9, 7).timestamp() + 40
-        suivant = at(10, 7) + timedelta(seconds=10)
-        self.assertEqual(keys(rappels.plan(3, suivant, day(done=["invite"], last_nudge=premier))), ["nudge"])
+    def test_le_message_suit_l_avancement(self):
+        rien = rappels.plan(0, at(10, 7), day(done=["invite"]))[0]
+        self.assertIn(rien.title, titles(rappels.NUDGES[("zero", "matin")]))
+        s1 = rappels.plan(12, at(14, 7), day(done=["invite"]))[0]
+        self.assertIn(s1.title, titles(rappels.NUDGES[("s1", "jour")], 12))
+        self.assertIn("13", s1.title + s1.message)  # 25 - 12
+        s2 = rappels.plan(30, at(15, 7), day(done=["invite", "session1"]))[0]
+        self.assertIn(s2.title, titles(rappels.NUDGES[("s2", "jour")], 30))
+        self.assertIn("20", s2.message)  # 50 - 30
+        self.assertFalse(s2.urgent)
 
-    def test_pas_deux_rappels_a_30_minutes(self):
-        # Le passage de 9 h 07 a sauté : rappel à 9 h 37, rien à 10 h 07, le suivant à 10 h 37.
-        rappel = at(9, 37).timestamp()
-        self.assertEqual(rappels.plan(3, at(10, 7), day(done=["invite"], last_nudge=rappel)), [])
-        self.assertEqual(keys(rappels.plan(3, at(10, 37), day(done=["invite"], last_nudge=rappel))), ["nudge"])
+    def test_le_soir_les_rappels_insistent(self):
+        items = rappels.plan(0, at(19, 7), day(done=["invite"]))
+        self.assertIn(items[0].title, titles(rappels.NUDGES[("zero", "soir")]))
+        self.assertTrue(items[0].urgent)
+        self.assertTrue(rappels.plan(30, at(20, 37), day(done=["invite", "session1"]))[0].urgent)
+
+    def test_la_serie_est_en_jeu_tant_que_rien_n_est_envoye(self):
+        rien = rappels.plan(0, at(15, 7), day(done=["invite"]), streak=4)[0]
+        self.assertIn("Série de 4 jours en jeu", rien.message)
+        matin = rappels.plan(0, at(10, 7), day(done=["invite"]), streak=4)[0]
+        self.assertNotIn("en jeu", matin.message)
+        lance = rappels.plan(5, at(15, 7), day(done=["invite"]), streak=4)[0]
+        self.assertNotIn("en jeu", lance.message)
+
+    def test_messages_varies_au_fil_de_la_journee(self):
+        vus = {rappels.plan(0, at(h, m), day(done=["invite"]))[0].title for h in range(12, 18) for m in (7, 37)}
+        self.assertGreaterEqual(len(vus), 4)
+
+    def test_tous_les_messages_se_remplissent_et_restent_courts(self):
+        modeles = [*rappels.INVITES, rappels.INVITE_STARTED]
+        for liste in rappels.NUDGES.values():
+            modeles.extend(liste)
+        for sent in (0, 1, 12, 24, 25, 37, 49):
+            for tag, title, message in modeles:
+                self.assertTrue(tag.isidentifier())
+                self.assertLessEqual(len(rappels.fill(title, sent)), 45)
+                self.assertLessEqual(len(rappels.fill(message, sent)), 110)
 
     def test_fin_de_session_1_annoncee_une_fois(self):
         items = rappels.plan(25, at(14), day())
         self.assertEqual(keys(items), ["session1"])
-        self.assertIn("encore 25", items[0][2])
+        self.assertIn("encore 25", items[0].message)
         self.assertEqual(keys(rappels.plan(26, at(14, 30), day(done=["session1"]))), ["nudge"])
 
     def test_journee_bouclee_annoncee_une_fois(self):
-        self.assertEqual(keys(rappels.plan(50, at(18), day(done=["session1"]))), ["done"])
+        items = rappels.plan(50, at(18), day(done=["session1"]), streak=5)
+        self.assertEqual(keys(items), ["done"])
+        self.assertIn("Série : 5 jours", items[0].message)
         self.assertEqual(rappels.plan(55, at(19), day(done=["session1", "done"])), [])
 
     def test_pas_de_rappel_la_nuit_mais_fin_de_session_oui(self):
         self.assertEqual(rappels.plan(10, at(22), day()), [])
         self.assertEqual(keys(rappels.plan(30, at(23), day())), ["session1"])
 
-    def test_nouveau_jour_repart_de_zero(self):
+    def test_nouveau_jour_repart_de_zero_et_oublie_les_anciens_paliers(self):
         veille = {"date": "2026-12-11", "done": ["session1", "done"], "last_nudge": 1.0, "milestone": 25}
-        self.assertEqual(rappels.new_day(veille, "2026-12-12"),
-                         {"date": "2026-12-12", "done": [], "last_nudge": None, "milestone": 25})
-        meme_jour = {"date": "2026-12-12", "done": ["session1"], "last_nudge": 5, "milestone": 25}
+        self.assertEqual(rappels.new_day(veille, "2026-12-12"), {"date": "2026-12-12", "done": [], "last_nudge": None})
+        meme_jour = {"date": "2026-12-12", "done": ["session1"], "last_nudge": 5}
         self.assertEqual(rappels.new_day(meme_jour, "2026-12-12"), meme_jour)
-
-    def test_paliers_comptent_le_total_et_s_annoncent_une_fois(self):
-        entries = {"a": {"status": "Candidature envoyée"}, "b": {"status": "Entretien"},
-                   "c": {"status": "Archivée", "archivedFrom": "Refus"}, "d": {"status": "À postuler"},
-                   "e": {"status": "Archivée", "archivedFrom": "À postuler"}}
-        self.assertEqual(rappels.sent_count(entries), 3)
-        self.assertEqual(rappels.milestone_step(40, None), (None, 25))
-        self.assertEqual(rappels.milestone_step(3, None), (None, 0))
-        self.assertEqual(rappels.milestone_step(10, 0), (10, 10))
-        self.assertEqual(rappels.milestone_step(12, 10), (None, 10))
-        self.assertEqual(rappels.milestone_step(27, 10), (25, 25))
-        self.assertEqual(rappels.milestone_step(27, 25), (None, 25))
-        self.assertEqual(rappels.milestone_step(60, 0), (50, 50))
-        self.assertEqual(rappels.milestone_step(20, 25), (None, 25))
 
     def test_ntfy_sans_topic_ne_plante_pas(self):
         with mock.patch.dict(os.environ, {"NTFY_TOPIC": ""}):
@@ -142,32 +169,33 @@ class Passage(unittest.TestCase):
     def test_fin_de_session_puis_rappel_puis_silence(self):
         entries = {str(i): {"appliedDate": "2026-12-12"} for i in range(25)}
         envoyes, ecritures = self.passage(entries, None, at(14))
-        self.assertEqual(envoyes, ["Session 1 terminée"])
+        self.assertEqual(envoyes, ["Session 1 bouclée !"])
         etat = json.loads(ecritures[0])
         self.assertEqual(etat["done"], ["session1"])
 
-        envoyes, ecritures = self.passage(entries, etat, at(14, 40))
-        self.assertEqual(envoyes, ["Session 2 : 25/50"])
+        envoyes, ecritures = self.passage(entries, etat, at(14, 7))
+        self.assertEqual(len(envoyes), 1)
+        self.assertIn(envoyes[0], titles(rappels.NUDGES[("s2", "jour")], 25))
         etat = json.loads(ecritures[0])
 
-        self.assertEqual(self.passage(entries, etat, at(14, 50)), ([], []))
+        self.assertEqual(self.passage(entries, etat, at(14, 20)), ([], []))
 
-    def test_palier_annonce_une_fois(self):
-        entries = {str(i): {"status": "Candidature envoyée", "appliedDate": "2026-12-11"} for i in range(10)}
-        envoyes, ecritures = self.passage(entries, {"milestone": 0}, at(8))
-        self.assertEqual(envoyes, ["ZCRT : palier de 10 candidatures"])
-        etat = json.loads(ecritures[0])
-        self.assertEqual(etat["milestone"], 10)
-        self.assertEqual(self.passage(entries, etat, at(8, 30)), ([], []))
-
-    def test_invitation_du_matin_une_seule_fois(self):
+    def test_invitation_du_matin_une_seule_fois_puis_rappels(self):
         envoyes, ecritures = self.passage({}, None, at(9, 7))
-        self.assertEqual(envoyes, ["Aujourd'hui : 2 sessions de 25"])
+        self.assertEqual(len(envoyes), 1)
+        self.assertIn(envoyes[0], titles(rappels.INVITES))
         etat = json.loads(ecritures[0])
         self.assertEqual(etat["done"], ["invite"])
-        self.assertEqual(self.passage({}, etat, at(9, 37)), ([], []))
-        envoyes, _ = self.passage({}, etat, at(10, 10))
-        self.assertEqual(envoyes, ["Session 1 : c'est l'heure"])
+        self.assertEqual(self.passage({}, etat, at(9, 20)), ([], []))
+        envoyes, _ = self.passage({}, etat, at(9, 37))
+        self.assertIn(envoyes[0], titles(rappels.NUDGES[("zero", "matin")]))
+
+    def test_plus_aucune_notification_de_palier(self):
+        entries = {str(i): {"status": "Candidature envoyée", "appliedDate": "2026-12-11"} for i in range(10)}
+        envoyes, ecritures = self.passage(entries, {"date": "2026-12-12", "done": [], "last_nudge": None,
+                                                    "milestone": 0}, at(8))
+        self.assertEqual(envoyes, [])
+        self.assertNotIn("milestone", json.loads(ecritures[0]))
 
 
 if __name__ == "__main__":

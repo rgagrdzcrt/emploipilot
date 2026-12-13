@@ -1,7 +1,8 @@
 name: Rappels de session
 on:
   schedule:
-    # Toutes les demi-heures : le script ne rappelle qu'une fois par heure, entre 9 h et 21 h (heure de Paris).
+    # Toutes les demi-heures : un rappel à chaque passage entre 9 h et 21 h 59 (heure de Paris), tant que les
+    # 2 sessions du jour ne sont pas faites.
     # GitHub saute une grande partie de ces passages : un réveil externe (pg_cron, sur Supabase) lance aussi
     # ce workflow à 7 et 37 de chaque heure. Un passage en double n'envoie rien de plus.
     - cron: '7,37 * * * *'
@@ -24,7 +25,7 @@ jobs:
         with:
           python-version: '3.12'
       # Le dépôt est public : le script n'affiche que des compteurs, jamais le contenu des candidatures.
-      - name: Envoyer les rappels et les paliers
+      - name: Envoyer les rappels
         env:
           ZCRT_GIST_TOKEN: ${{ secrets.ZCRT_GIST_TOKEN }}
           ZCRT_GIST_ID: ${{ secrets.ZCRT_GIST_ID }}

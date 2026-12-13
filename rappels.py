@@ -1,13 +1,13 @@
-"""ZCRT — rappels de session et paliers, par ntfy.
+"""ZCRT — rappels de session, par ntfy.
 
 Lancé toutes les demi-heures (à 7 et 37) par .github/workflows/rappels.yml : planification GitHub, et réveil
-externe qui lance le workflow (GitHub saute beaucoup de passages planifiés). Lit les candidatures du gist de synchronisation
-(zcrt-suivi.json, mis à jour par le site peu après chaque modification). Envoie :
-- une invitation chaque jour, au premier passage après 9 h : « Aujourd'hui : 2 sessions de 25 » ;
-- deux sessions de 25 candidatures par jour, à l'heure de Paris : un rappel par heure entre 9 h et 21 h tant que
-  la journée n'est pas bouclée, un message à la fin de la session 1 (25) et à la fin de la journée (50) ;
-- un message à chaque palier de candidatures envoyées au total (MILESTONES), une seule fois. Au premier passage,
-  le palier déjà atteint est noté sans rien envoyer.
+externe qui lance le workflow (GitHub saute beaucoup de passages planifiés). Lit les candidatures du gist de
+synchronisation (zcrt-suivi.json, mis à jour par le site peu après chaque modification). Objectif : deux sessions
+de 25 candidatures par jour, à l'heure de Paris. Envoie :
+- une invitation chaque jour, au premier passage après 9 h ;
+- un rappel toutes les 30 min entre 9 h et 21 h 59 tant que la journée n'est pas bouclée, sur un ton de coach
+  qui insiste (et plus fort le soir) : messages variés selon l'heure, l'avancement et la série de jours ;
+- un message à la fin de la session 1 (25) et à la fin de la journée (50).
 Ce qui a déjà été envoyé est gardé dans zcrt-rappels.json, dans le même gist.
 
 SESSION_GOAL et SESSIONS reprennent le réglage du site (pilot.js : objectif d'une session, GOAL_SESSIONS).
@@ -17,7 +17,8 @@ Lancer : python rappels.py   |   tests : python -m unittest discover -s tests -p
 """
 import json
 import os
-from datetime import datetime
+from datetime import date, datetime, timedelta
+from typing import NamedTuple
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -29,11 +30,73 @@ SESSION_GOAL = 25     # candidatures par session
 SESSIONS = 2          # sessions par jour
 DAY_GOAL = SESSION_GOAL * SESSIONS
 HOURS = range(9, 22)  # rappels entre 9 h et 21 h 59, heure de Paris
-NUDGE_GAP = 45 * 60   # secondes minimum entre deux rappels
-# Candidatures comptées dans les paliers : envoyée, relancée, en entretien ou refusée.
-APPLIED_STATUSES = {"Candidature envoyée", "À relancer", "Entretien", "Refus"}
-# Paliers de candidatures envoyées au total : une notification à chacun, une seule fois.
-MILESTONES = (10, 25, 50, 75, 100, 150, 200, 250, 300, 400, 500, 750, 1000)
+EVENING = 18          # à partir de 18 h, les rappels passent en priorité haute
+# Les passages ont lieu toutes les 30 min : ce minimum évite seulement deux rappels coup sur coup quand deux
+# lancements tombent ensemble (planification GitHub et réveil externe).
+NUDGE_GAP = 20 * 60
+
+
+class Rappel(NamedTuple):
+    key: str        # « invite », « nudge », « session1 » ou « done »
+    tag: str        # émoji ntfy affiché devant le titre
+    title: str
+    message: str
+    urgent: bool = False
+
+
+# Messages des rappels, par avancement (zero : rien envoyé, s1 : session 1 en cours, s2 : session 2) et moment.
+# Chaque passage en prend un différent ; {sent} : envoyées aujourd'hui, {left} : restantes pour la session en cours.
+INVITES = (
+    ("sunrise", "Nouvelle journée, nouvelles candidatures", "Au programme : 2 sessions de 25. On attaque la première ?"),
+    ("dart", "Objectif du jour : 50", "2 sessions de 25 candidatures. La première commence quand tu veux… genre maintenant."),
+    ("coffee", "Café, puis session 1", "25 candidatures pour lancer la journée, 25 de plus après. C'est parti ?"),
+)
+INVITE_STARTED = ("muscle", "Déjà {sent} au compteur",
+                  "Encore {left} pour finir la session 1, puis 25 pour la session 2. Tu gères.")
+NUDGES = {
+    ("zero", "matin"): (
+        ("alarm_clock", "C'est l'heure de ta session", "Session 1 : 0/25. Ouvre tes offres, on y va."),
+        ("point_right", "Psst… ta session 1", "25 candidatures et ta matinée est réussie. Allez, la première !"),
+        ("coffee", "Le café est bu ?", "Alors c'est l'heure : session 1, 0/25."),
+        ("dart", "Mission du matin", "25 candidatures. Tu les fais, je me tais. Marché conclu ?"),
+    ),
+    ("zero", "aprem"): (
+        ("eyes", "Toujours 0/25…", "Ce n'est pas que je te surveille, mais tes offres t'attendent depuis ce matin."),
+        ("sweat_smile", "Je vais continuer, tu sais", "Une session de 25 et je te laisse tranquille. Promis."),
+        ("hourglass_flowing_sand", "La journée avance", "Toujours aucune candidature. Commence par une seule, la suite viendra."),
+        ("pleading_face", "Tes offres se sentent seules", "Elles attendent ta candidature depuis ce matin. Juste une session ?"),
+        ("point_right", "Allez, 10 minutes", "Pas besoin d'y passer l'après-midi : lance la session 1, on verra après."),
+    ),
+    ("zero", "soir"): (
+        ("rotating_light", "Alerte journée vide", "0/25 aujourd'hui. Une session ce soir et la journée est sauvée."),
+        ("triumph", "On ne lâche rien", "Il reste quelques heures. Lance ta session 1, même courte."),
+        ("loudspeaker", "Appel du soir", "Tes 25 candidatures ne vont pas s'envoyer toutes seules. Maintenant ?"),
+        ("crescent_moon", "Avant de dormir…", "Une session de 25 et tu te couches avec une journée réussie."),
+        ("sweat_smile", "Je ne vais pas te lâcher", "Toujours 0/25. Une session et je te laisse tranquille ce soir."),
+    ),
+    ("s1", "jour"): (
+        ("muscle", "Session 1 : {sent}/25", "Plus que {left}. C'est lancé, ne t'arrête pas maintenant !"),
+        ("fire", "Ça chauffe !", "{sent}/25 : encore {left} et la session 1 est bouclée."),
+        ("point_right", "Ne laisse pas ta session en plan", "{sent} faites, {left} à faire. On finit ?"),
+        ("zap", "Continue sur ta lancée", "{sent}/25. Encore {left} et la moitié de la journée est faite."),
+    ),
+    ("s1", "soir"): (
+        ("hourglass_flowing_sand", "Finis ta session 1", "{sent}/25. Encore {left} avant la fin de la journée !"),
+        ("triumph", "Allez, on termine", "Session 1 à {sent}/25. Plus que {left}, c'est faisable ce soir."),
+        ("fire", "Ne casse pas ton élan", "{sent} candidatures aujourd'hui. Encore {left} pour finir la session 1."),
+    ),
+    ("s2", "jour"): (
+        ("rocket", "Session 2 : {sent}/50", "Session 1 faite ✅ Encore {left} pour boucler la journée."),
+        ("dart", "Plus qu'une session", "Le plus dur est fait. Encore {left} candidatures et c'est gagné."),
+        ("zap", "La session 2 t'attend", "{sent} aujourd'hui, bravo. Mais l'objectif, c'est 50 : encore {left} !"),
+        ("muscle", "À mi-parcours", "{sent} candidatures, c'est déjà bien. Encore {left} pour finir en beauté."),
+    ),
+    ("s2", "soir"): (
+        ("crescent_moon", "Termine en beauté", "{sent}/50. Encore {left} et la journée est bouclée."),
+        ("triumph", "Si près du but", "Plus que {left} pour tes 2 sessions. Tu ne vas pas t'arrêter là ?"),
+        ("hourglass_flowing_sand", "Dernière ligne droite", "{sent}/50 : encore {left} avant ce soir !"),
+    ),
+}
 
 
 def paris_now():
@@ -45,88 +108,84 @@ def sent_today(entries, today):
     return sum(1 for entry in (entries or {}).values() if entry.get("appliedDate") == today)
 
 
-def sent_count(entries):
-    """Candidatures réellement envoyées, toutes dates confondues. Une candidature archivée compte selon son
-    statut d'origine (archivedFrom), et non comme « Archivée »."""
-    total = 0
-    for entry in entries.values():
-        status = entry.get("archivedFrom") if entry.get("status") == "Archivée" else entry.get("status")
-        if status in APPLIED_STATUSES:
-            total += 1
-    return total
-
-
-def milestone_step(total, recorded):
-    """Renvoie (palier à annoncer ou None, palier à garder en mémoire).
-
-    Premier passage (recorded None) : on se cale sur le palier déjà atteint sans rien annoncer, pour qu'un
-    historique ancien ne déclenche pas une cascade de notifications. Si plusieurs paliers sont franchis d'un
-    coup, seul le plus haut est annoncé. Une baisse du compte (candidature supprimée) n'annonce rien."""
-    reached = max((p for p in MILESTONES if p <= total), default=0)
-    if recorded is None:
-        return None, reached
-    if reached > recorded:
-        return reached, reached
-    return None, recorded
+def day_streak(entries, today):
+    """Jours d'affilée avec au moins une candidature, comme la série du site (fun.js, dayStreak) : aujourd'hui
+    compte s'il y a déjà une candidature, sinon la série court jusqu'à hier (elle tient jusqu'à la fin du jour)."""
+    days = {entry.get("appliedDate") for entry in (entries or {}).values() if entry.get("appliedDate")}
+    day = date.fromisoformat(today)
+    if today not in days:
+        day -= timedelta(days=1)
+    n = 0
+    while day.isoformat() in days:
+        n += 1
+        day -= timedelta(days=1)
+    return n
 
 
 def new_day(state, today):
-    """État du jour : repart de zéro quand la date a changé. Le palier gardé en mémoire ne change pas."""
-    milestone = state.get("milestone")
+    """État du jour : repart de zéro quand la date a changé."""
     if state.get("date") == today:
-        return {"date": today, "done": list(state.get("done") or []), "last_nudge": state.get("last_nudge"),
-                "milestone": milestone}
-    return {"date": today, "done": [], "last_nudge": None, "milestone": milestone}
+        return {"date": today, "done": list(state.get("done") or []), "last_nudge": state.get("last_nudge")}
+    return {"date": today, "done": [], "last_nudge": None}
 
 
 def nudge_due(now, last):
-    """Un rappel par heure : au premier passage de chaque heure, si le précédent date d'au moins 45 min.
-
-    Un écart strict de 60 min ne marchait pas : le passage de 10 h 07 min 10 s suivait de 59 min 30 s un rappel
-    envoyé à 9 h 07 min 40 s (démarrage du workflow plus ou moins long) et ne rappelait pas, d'où un rappel
-    toutes les 1 h 30. Le minimum de 45 min évite deux rappels à 30 min d'écart quand un passage a sauté."""
-    if last is None:
-        return True
-    before = datetime.fromtimestamp(last, now.tzinfo)
-    other_hour = (before.date(), before.hour) != (now.date(), now.hour)
-    return other_hour and now.timestamp() - last >= NUDGE_GAP
+    """Un rappel par passage (toutes les 30 min), sauf si le précédent date de moins de 20 min."""
+    return last is None or now.timestamp() - last >= NUDGE_GAP
 
 
-def nudge_text(sent):
+def pick(options, now):
+    """Un message différent à chaque demi-heure, et d'un jour à l'autre."""
+    return options[(now.date().toordinal() + now.hour * 2 + now.minute // 30) % len(options)]
+
+
+def fill(text, sent):
+    left = SESSION_GOAL - sent if sent < SESSION_GOAL else DAY_GOAL - sent
+    return text.format(sent=sent, left=left)
+
+
+def invite(sent, now, streak):
+    if sent:
+        tag, title, message = INVITE_STARTED
+    else:
+        tag, title, message = pick(INVITES, now)
+        if streak >= 2:
+            message += f" Ta série de {streak} jours compte sur toi 🔥"
+    return Rappel("invite", tag, fill(title, sent), fill(message, sent))
+
+
+def nudge(sent, now, streak):
+    soir = now.hour >= EVENING
     if sent == 0:
-        return "Session 1 : c'est l'heure", f"Objectif : {SESSION_GOAL} candidatures. Lance ta session."
-    if sent < SESSION_GOAL:
-        return f"Session 1 : {sent}/{SESSION_GOAL}", f"Encore {SESSION_GOAL - sent} pour finir la session 1."
-    return f"Session 2 : {sent}/{DAY_GOAL}", f"Encore {DAY_GOAL - sent} pour boucler la journée."
+        key = ("zero", "soir" if soir else "aprem" if now.hour >= 12 else "matin")
+    else:
+        key = ("s1" if sent < SESSION_GOAL else "s2", "soir" if soir else "jour")
+    tag, title, message = pick(NUDGES[key], now)
+    if sent == 0 and streak >= 2 and now.hour >= 12:  # l'après-midi, la série de jours commence à être en danger
+        message += f" 🔥 Série de {streak} jours en jeu."
+    return Rappel("nudge", tag, fill(title, sent), fill(message, sent), urgent=soir)
 
 
-def invite_text(sent):
-    """Invitation du matin : les deux sessions de la journée, avec la progression si on a déjà commencé."""
-    titre = "Aujourd'hui : 2 sessions de 25"
-    if sent == 0:
-        return titre, f"Session 1 : {SESSION_GOAL} candidatures, puis session 2 : {SESSION_GOAL} de plus. Lance la première."
-    return titre, (f"Tu es déjà à {sent}. Encore {SESSION_GOAL - sent} pour la session 1, "
-                   f"puis {SESSION_GOAL} pour la session 2.")
+def plan(sent, now, state, streak=0):
+    """Rappels à envoyer maintenant : au plus un par passage.
 
-
-def plan(sent, now, state):
-    """Rappels à envoyer maintenant, sous la forme (clé, titre, message) : au plus un par passage.
-
-    sent : candidatures envoyées aujourd'hui ; now : heure de Paris ; state : voir new_day.
+    sent : candidatures envoyées aujourd'hui ; now : heure de Paris ; state : voir new_day ;
+    streak : jours d'affilée avec au moins une candidature (voir day_streak).
     """
     done, last = state["done"], state["last_nudge"]
     if sent >= DAY_GOAL:
         if "done" in done:
             return []
-        return [("done", "Journée bouclée",
-                 f"{sent} candidatures aujourd'hui : les {SESSIONS} sessions sont faites. Bravo.")]
+        serie = f"Série : {streak} jours 🔥" if streak >= 2 else "Ta série commence 🔥"
+        return [Rappel("done", "trophy", "Journée bouclée !",
+                       f"{sent} candidatures, tes {SESSIONS} sessions sont faites. {serie} À demain !")]
     if sent >= SESSION_GOAL and "session1" not in done:
-        return [("session1", "Session 1 terminée",
-                 f"{sent} candidatures aujourd'hui. Session 2 : encore {DAY_GOAL - sent} pour boucler la journée.")]
+        return [Rappel("session1", "white_check_mark", "Session 1 bouclée !",
+                       f"{sent} candidatures ! Petite pause, puis session 2 : encore {DAY_GOAL - sent}.")]
     if "invite" not in done and sent < SESSION_GOAL and now.hour in HOURS:
-        return [("invite", *invite_text(sent))]
+        return [invite(sent, now, streak)]
     if now.hour in HOURS and nudge_due(now, last):
-        return [("nudge", *nudge_text(sent))]
+        return [nudge(sent, now, streak)]
     return []
 
 
@@ -155,24 +214,16 @@ def main():
     entries = gist_json(gist, mail.SYNC_FILE).get("entries") or {}
     sent = sent_today(entries, today)
     envoyes = 0
-    for key, title, message in plan(sent, now, state):
-        if not mail.send_ntfy(title, message, tags=("bell",) if key in ("nudge", "invite") else ("tada",)):
+    for rappel in plan(sent, now, state, day_streak(entries, today)):
+        if not mail.send_ntfy(rappel.title, rappel.message, urgent=rappel.urgent, tags=(rappel.tag,)):
             continue  # non envoyé : repris au passage suivant
         envoyes += 1
-        if key in ("nudge", "invite"):
-            state["last_nudge"] = now.timestamp()  # l'invitation compte comme rappel de l'heure
-        if key != "nudge":
-            for name in (["session1", "done"] if key == "done" else [key]):
+        if rappel.key in ("nudge", "invite"):
+            state["last_nudge"] = now.timestamp()  # l'invitation compte comme rappel de la demi-heure
+        if rappel.key != "nudge":
+            for name in (["session1", "done"] if rappel.key == "done" else [rappel.key]):
                 if name not in state["done"]:
                     state["done"].append(name)
-    total = sent_count(entries)
-    palier, milestone = milestone_step(total, state.get("milestone"))
-    if palier and mail.send_ntfy(f"ZCRT : palier de {palier} candidatures",
-                                 f"Tu as envoyé {total} candidatures au total.", tags=("tada",)):
-        envoyes += 1
-    elif palier:
-        milestone = state.get("milestone")  # non envoyé : repris au passage suivant
-    state["milestone"] = milestone
     print(f"{sent} candidatures aujourd'hui (Paris), {envoyes} notification(s) envoyée(s).")
     if state != before:
         mail.gist_call("/gists/" + gist_id,
