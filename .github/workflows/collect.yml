@@ -1,7 +1,9 @@
 name: Collecte des offres
 on:
   schedule:
-    - cron: '7 */6 * * *'
+    # Toutes les 3 h (13/12/2026) : les offres sont repérées plus tôt, avant de quitter les premières
+    # pages des résultats. GitHub saute des passages : le workflow des rappels relance la collecte.
+    - cron: '7 */3 * * *'
   workflow_dispatch:
 permissions:
   contents: write

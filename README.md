@@ -1,6 +1,6 @@
 # ZCRT — recherche d’emploi
 
-Site statique hébergé sur GitHub Pages, avec collecte planifiée toutes les 6 heures et offres stockées dans `offres.json`. Les candidatures restent **100 % manuelles** : aucun connecteur n’envoie de candidature.
+Site statique hébergé sur GitHub Pages, avec collecte planifiée toutes les 3 heures et offres stockées dans `offres.json`. Les candidatures restent **100 % manuelles** : aucun connecteur n’envoie de candidature.
 
 ## Profils (Ryan / Zia)
 
@@ -157,7 +157,7 @@ Les rappels de session passent par ntfy (`rappels.py`) : une invitation le matin
 
 ## Lancer la collecte
 
-Dans GitHub, ouvre **Actions → Collecte des offres → Run workflow**. Le workflow est aussi planifié toutes les 6 heures (en pratique plus espacé, voir « Limites »). Sans secrets, les connecteurs qui en ont besoin sont ignorés et les connecteurs d’entreprise sans identifiant ne font aucun appel.
+Dans GitHub, ouvre **Actions → Collecte des offres → Run workflow**. Le workflow est aussi planifié toutes les 3 heures ; le workflow des rappels le relance s'il n'a pas tourné depuis plus de 3 h (Adzuna ne passe qu'une collecte sur deux, pour son quota). Sans secrets, les connecteurs qui en ont besoin sont ignorés et les connecteurs d’entreprise sans identifiant ne font aucun appel.
 
 ## Limites
 

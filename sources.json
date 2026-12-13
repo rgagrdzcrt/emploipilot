@@ -150,8 +150,37 @@
       },
       {
         "keywords": "agent logistique",
-        "lieux": [
+        "maxPages": 2,
+        "lieuxEnPlus": [
           "Saint-Denis"
+        ]
+      },
+      {
+        "keywords": "employé logistique",
+        "_note": "Ajouté le 13/12/2026 (plus d'offres stock et logistique) : comme les suivants, les offres de préparation de commandes, de cariste ou avec CACES exigé restent écartées par collect.py."
+      },
+      {
+        "keywords": "technicien logistique"
+      },
+      {
+        "keywords": "gestionnaire logistique"
+      },
+      {
+        "keywords": "agent de réserve",
+        "lieux": [
+          "Paris"
+        ]
+      },
+      {
+        "keywords": "réassortisseur",
+        "lieux": [
+          "Paris"
+        ]
+      },
+      {
+        "keywords": "back of house",
+        "lieux": [
+          "Paris"
         ]
       },
       {
@@ -603,18 +632,18 @@
         "name": "stock et réserve",
         "enabled": true,
         "keywords": "magasinier magasiniere stockiste stockman stock reserve reserviste logisticien reassortisseur econome",
-        "maxPages": 6,
+        "maxPages": 12,
         "publieesDepuisJours": 15
       },
       {
         "name": "logistique et entrepôt",
         "enabled": true,
         "keywords": "logistique logisticienne entrepot",
-        "maxPages": 8,
+        "maxPages": 10,
         "departements": [
           "75",
           "93",
-          "95"
+          "94"
         ]
       },
       {
@@ -639,6 +668,7 @@
       {
         "name": "tri",
         "enabled": true,
+        "category": "tri",
         "keywords": "tri trieur trieuse",
         "maxPages": 6,
         "departements": [
@@ -650,24 +680,28 @@
       {
         "name": "rayon",
         "enabled": true,
+        "category": "rayon",
         "keywords": "rayon",
         "maxPages": 5
       },
       {
         "name": "magasin et boutique",
         "enabled": true,
+        "category": "vente",
         "keywords": "magasin boutique store",
         "maxPages": 8
       },
       {
         "name": "vente (profil de Zia)",
         "enabled": true,
+        "category": "vente",
         "keywords": "vendeur vendeuse conseiller conseillere caissier caissiere",
         "maxPages": 6
       },
       {
         "name": "restauration (profil de Zia)",
         "enabled": true,
+        "category": "restauration",
         "keywords": "serveur serveuse barista barman runner",
         "maxPages": 6
       }
@@ -906,19 +940,19 @@
         "distance": 8
       },
       {
-        "name": "agent entrepot · Bondy",
+        "name": "entrepôt · Bondy",
         "enabled": true,
         "category": "stock",
-        "keywords": "agent entrepot",
+        "keywords": "entrepôt",
         "titleOnly": true,
         "location": "Bondy",
         "distance": 15
       },
       {
-        "name": "agent entrepot · Paris",
+        "name": "entrepôt · Paris",
         "enabled": true,
         "category": "stock",
-        "keywords": "agent entrepot",
+        "keywords": "entrepôt",
         "titleOnly": true,
         "location": "Paris",
         "distance": 8
@@ -1166,8 +1200,50 @@
         "titleOnly": true,
         "location": "Montreuil",
         "distance": 8
+      },
+      {
+        "name": "employé logistique · Bondy",
+        "enabled": true,
+        "category": "stock",
+        "keywords": "employé logistique",
+        "titleOnly": true,
+        "location": "Bondy"
+      },
+      {
+        "name": "technicien logistique · Bondy",
+        "enabled": true,
+        "category": "stock",
+        "keywords": "technicien logistique",
+        "titleOnly": true,
+        "location": "Bondy"
+      },
+      {
+        "name": "assistant logistique · Bondy",
+        "enabled": true,
+        "category": "stock",
+        "keywords": "assistant logistique",
+        "titleOnly": true,
+        "location": "Bondy"
+      },
+      {
+        "name": "réassort · Bondy",
+        "enabled": true,
+        "category": "stock",
+        "keywords": "réassort",
+        "titleOnly": true,
+        "location": "Bondy"
+      },
+      {
+        "name": "employé de réserve · Paris",
+        "enabled": true,
+        "category": "stock",
+        "keywords": "employé de réserve",
+        "titleOnly": true,
+        "location": "Paris",
+        "distance": 8
       }
     ],
+    "intervalleHeures": 6,
     "maxDaysOld": 7
   },
   "joblet": {

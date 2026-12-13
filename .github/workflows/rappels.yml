@@ -31,8 +31,8 @@ jobs:
           ZCRT_GIST_ID: ${{ secrets.ZCRT_GIST_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python rappels.py
-      # Garde-fou : la collecte des offres est planifiée toutes les 6 h, mais GitHub en saute parfois.
-      # Si elle n'a pas tourné depuis plus de 5 h, on la relance.
+      # Garde-fou : la collecte des offres est planifiée toutes les 3 h, mais GitHub en saute souvent.
+      # Si elle n'a pas tourné depuis plus de 3 h, on la relance (environ 7 collectes par jour).
       - name: Relancer la collecte si elle a pris du retard
         if: always()
         env:
@@ -41,6 +41,6 @@ jobs:
           last=$(gh run list -R "$GITHUB_REPOSITORY" -w collect.yml -L 1 --json createdAt -q '.[0].createdAt')
           age=$(( $(date +%s) - $(date -d "${last:-1970-01-01T00:00:00Z}" +%s) ))
           echo "Dernière collecte lancée il y a $((age / 3600)) h."
-          if [ "$age" -gt 18000 ]; then
+          if [ "$age" -gt 10800 ]; then
             gh workflow run collect.yml -R "$GITHUB_REPOSITORY" --ref main && echo "Collecte relancée."
           fi

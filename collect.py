@@ -172,6 +172,13 @@ def drop_paused(offers):
     """Écarte les annonces nouvelles des métiers en pause."""
     return [o for o in offers if o.get("category") not in PAUSED_CATEGORIES]
 
+
+def query_collected(query):
+    """Recherche d'un métier collecté (13/12/2026) : celles des métiers en pause ou hors « categories »
+    ne sont plus lancées, leurs pages et requêtes vont aux recherches de Ryan."""
+    category = query.get("category")
+    return not category or (category in TARGET_CATEGORIES and category not in PAUSED_CATEGORIES)
+
 # --- Précision de la catégorie « stock » : seulement les vrais postes de logistique ---
 # Métier logistique nommé dans le titre : il l'emporte sur les exclusions ci-dessous.
 STOCK_JOB_RE = re.compile(
@@ -1037,6 +1044,8 @@ def _jooble_page(api_key, query, page, per_page):
 JOOBLE_BUDGET = 110
 JOOBLE_PAUSE = 2  # secondes entre deux recherches
 JOOBLE_STATE = {"quota": False, "pages": 0, "suite": "", "rendement": {}, "ran": {}}
+# Adzuna (« adzuna » dans stats.json) : heure du dernier passage et recherche où reprendre la rotation.
+ADZUNA_STATE = {"vu": "", "depart": 0}
 # Rendement (« joobleRendement » dans stats.json, 26/11/2026) : offres nouvelles gardées et pages lues
 # par recherche, en moyenne glissante. Une recherche qui n'apporte aucune offre nouvelle à
 # JOOBLE_PAUSE_APRES passages de suite est mise en pause (ses pages vont aux autres), puis réessayée
@@ -1107,7 +1116,7 @@ def jooble_queries(config):
     sans doublon de nom."""
     seen, queries = set(), []
     for query in profile_queries(config) + list(config.get("joobleQueries") or DEFAULT_JOOBLE_QUERIES):
-        if query.get("name") not in seen:
+        if query.get("name") not in seen and query_collected(query):
             seen.add(query.get("name"))
             queries.append(query)
     return queries
@@ -1169,19 +1178,10 @@ def fetch_jooble_all(api_key, config, errors):
         JOOBLE_STATE["suite"] = rest[0].get("name", "")
     today = datetime.now(timezone.utc).date()
     offers, paused = [], []
-    for i, query in enumerate(first + rest):
-        if JOOBLE_STATE["quota"] or JOOBLE_STATE["pages"] >= budget:
-            why = "refus 429" if JOOBLE_STATE["quota"] else f"{budget} pages lues"
-            print(f"Jooble : {why}, recherches suivantes reportées à la prochaine collecte "
-                  f"(reprise à « {JOOBLE_STATE['suite']} »).")
-            break
+
+    def run(query, pages):
+        """Lance une recherche ; vrai si elle a abouti (ou échoué pour une autre raison que le quota)."""
         name = query.get("name", "?")
-        if jooble_paused(query, JOOBLE_STATE.get("rendement") or {}, today):
-            paused.append(name)
-            if i >= len(first):
-                JOOBLE_STATE["suite"] = rest[(i - len(first) + 1) % len(rest)].get("name", "")
-            continue
-        pages = min(max(1, int(query.get("maxPages", default_pages))), budget - JOOBLE_STATE["pages"])
         try:
             found = fetch_jooble(api_key, query, max_pages=pages)
             for offer in found:
@@ -1192,12 +1192,38 @@ def fetch_jooble_all(api_key, config, errors):
         except Exception as exc:
             errors.append({"source": f"Jooble/{name}", "error": type(exc).__name__})
             done = not JOOBLE_STATE["quota"]  # refusée faute de quota : elle repassera en premier
-        if i >= len(first) and done:
-            JOOBLE_STATE["suite"] = rest[(i - len(first) + 1) % len(rest)].get("name", "")
         time.sleep(JOOBLE_PAUSE)
+        return done
+
+    for i, query in enumerate(first + rest):
+        if JOOBLE_STATE["quota"] or JOOBLE_STATE["pages"] >= budget:
+            why = "refus 429" if JOOBLE_STATE["quota"] else f"{budget} pages lues"
+            print(f"Jooble : {why}, recherches suivantes reportées à la prochaine collecte "
+                  f"(reprise à « {JOOBLE_STATE['suite']} »).")
+            break
+        if jooble_paused(query, JOOBLE_STATE.get("rendement") or {}, today):
+            paused.append(query)
+            if i >= len(first):
+                JOOBLE_STATE["suite"] = rest[(i - len(first) + 1) % len(rest)].get("name", "")
+            continue
+        pages = min(max(1, int(query.get("maxPages", default_pages))), budget - JOOBLE_STATE["pages"])
+        if run(query, pages) and i >= len(first):
+            JOOBLE_STATE["suite"] = rest[(i - len(first) + 1) % len(rest)].get("name", "")
     if paused:
         print(f"Jooble : {len(paused)} recherche(s) en pause (aucune offre nouvelle à {JOOBLE_PAUSE_APRES} "
-              f"passages de suite) : {', '.join(paused)}.")
+              f"passages de suite) : {', '.join(q.get('name', '?') for q in paused)}.")
+    # Pages restantes (13/12/2026) : les recherches en pause repassent quand même, une page chacune,
+    # les plus productives d'abord. Le budget n'est plus laissé inutilisé (42 pages lues sur 110).
+    rendement = JOOBLE_STATE.get("rendement") or {}
+    paused.sort(key=lambda q: -float((rendement.get(q.get("name")) or {}).get("nouvelles") or 0))
+    extra = 0
+    for query in paused:
+        if JOOBLE_STATE["quota"] or JOOBLE_STATE["pages"] >= budget:
+            break
+        run(query, 1)
+        extra += 1
+    if extra:
+        print(f"Jooble : {extra} recherche(s) en pause relancée(s) avec les pages restantes.")
     return offers
 
 
@@ -1292,7 +1318,8 @@ def fetch_francetravail(ft_cfg):
         raise
 
     departements = ft_cfg.get("departements") or ["75", "93"]
-    queries = [q for q in (ft_cfg.get("queries") or DEFAULT_FT_QUERIES) if q.get("enabled", True)]
+    queries = [q for q in (ft_cfg.get("queries") or DEFAULT_FT_QUERIES)
+               if q.get("enabled", True) and query_collected(q)]
     # Seulement les offres récentes : les plus anciennes seraient écartées de toute façon.
     days = int(ft_cfg.get("publieesDepuisJours") or MAX_PUBLICATION_DAYS)
     now = datetime.now(timezone.utc).replace(microsecond=0)
@@ -1478,7 +1505,7 @@ def fetch_eures(cfg):
         print("EURES ignoré : l'API France Travail est active (mêmes offres, avec la ville).")
         return []
     queries = [q for q in (cfg.get("queries") or DEFAULT_EURES_QUERIES)
-               if q.get("enabled", True) and q.get("keywords")]
+               if q.get("enabled", True) and q.get("keywords") and query_collected(q)]
     depts = {str(d) for d in (cfg.get("departements") or ["75", "77", "92", "93", "94", "95"])}
     days = int(cfg.get("publieesDepuisJours") or MAX_PUBLICATION_DAYS)
     cutoff_ms = (time.time() - days * 86400) * 1000
@@ -1936,6 +1963,19 @@ def fetch_adzuna(cfg):
         print("Adzuna ignoré : secrets ADZUNA_APP_ID / ADZUNA_APP_KEY absents.")
         return []
 
+    # Collecte toutes les 3 h depuis le 13/12/2026 : Adzuna ne passe qu'une collecte sur deux
+    # (« intervalleHeures », 6 h par défaut) pour rester dans son quota mensuel.
+    interval = float(cfg.get("intervalleHeures", 6))
+    now = datetime.now(timezone.utc)
+    try:
+        last = datetime.fromisoformat(str(ADZUNA_STATE.get("vu")))
+    except ValueError:
+        last = None
+    if last is not None and (now - last).total_seconds() < interval * 3600 - 1800:
+        print(f"Adzuna : dernier passage il y a moins de {interval:g} h, reporté à la prochaine collecte.")
+        return []
+    ADZUNA_STATE["vu"] = now.isoformat()
+
     queries = cfg.get("queries") or DEFAULT_ADZUNA_QUERIES
     country = quote(str(cfg.get("country") or "fr").strip().lower(), safe="")
     location = cfg.get("location") or "Paris"
@@ -1951,16 +1991,17 @@ def fetch_adzuna(cfg):
     title_supported = True
     offers = []
 
-    # Recherches « priorite » (stockiste) à chaque collecte ; pour les autres, plus nombreuses que
-    # les requêtes permises, le point de départ tourne d'une collecte à l'autre (toutes les 6 h),
-    # pour que chaque recherche passe à son tour.
-    queries = [q for q in queries if q.get("enabled", True) and q.get("keywords")]
+    # Recherches « priorite » (stockiste) à chaque passage ; pour les autres, plus nombreuses que
+    # les requêtes permises, le point de départ (« depart » dans stats.json) avance d'un passage
+    # à l'autre, pour que chaque recherche passe à son tour.
+    queries = [q for q in queries if q.get("enabled", True) and q.get("keywords") and query_collected(q)]
     first = [q for q in queries if q.get("priorite")]
     rest = [q for q in queries if not q.get("priorite")]
     room = max(1, budget - len(first) * max_pages)
     if len(rest) > room:
-        start = (int(time.time() // (6 * 3600)) * room) % len(rest)
+        start = int(ADZUNA_STATE.get("depart") or 0) % len(rest)
         rest = rest[start:] + rest[:start]
+        ADZUNA_STATE["depart"] = (start + room) % len(rest)
     queries = first + rest
 
     for query in queries:
@@ -2588,6 +2629,10 @@ def main():
     api_key = os.environ.get("JOOBLE_API_KEY", "").strip()
     JOOBLE_STATE["suite"] = previous_jooble_suite()
     JOOBLE_STATE["rendement"] = previous_jooble_yield()
+    try:
+        ADZUNA_STATE.update(json.loads(STATS_FILE.read_text(encoding="utf-8")).get("adzuna") or {})
+    except (OSError, ValueError, AttributeError, TypeError):
+        pass
     if not api_key:
         print("Jooble ignoré : secret JOOBLE_API_KEY absent.")
     else:
@@ -2802,6 +2847,7 @@ def write_stats(offers, new_count, removed_by_rule, now):
         "recherches": SOURCE_STATS,
         "joobleSuite": JOOBLE_STATE["suite"],  # reprise des recherches Jooble à la collecte suivante
         "joobleRendement": JOOBLE_STATE["rendement"],
+        "adzuna": ADZUNA_STATE,  # dernier passage et reprise de la rotation
     }, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

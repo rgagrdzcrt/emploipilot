@@ -192,6 +192,22 @@ class Pause(unittest.TestCase):
     def test_metiers_de_ryan_jamais_en_pause(self):
         self.assertFalse({"stock"} & collect.PAUSED_CATEGORIES)
 
+    def test_recherches_des_metiers_en_pause_non_lancees(self):
+        with mock.patch.object(collect, "PAUSED_CATEGORIES", {"vente"}), \
+                mock.patch.object(collect, "TARGET_CATEGORIES", {"stock", "vente"}):
+            self.assertTrue(collect.query_collected({"category": "stock"}))
+            self.assertTrue(collect.query_collected({}))  # sans métier : triée ensuite par titre
+            self.assertFalse(collect.query_collected({"category": "vente"}))
+            self.assertFalse(collect.query_collected({"category": "aeroport"}))
+
+    def test_adzuna_une_collecte_sur_deux(self):
+        from datetime import datetime, timedelta, timezone
+        recent = (datetime.now(timezone.utc) - timedelta(hours=3)).isoformat()
+        with mock.patch.object(collect, "ADZUNA_STATE", {"vu": recent, "depart": 0}), \
+                mock.patch.dict(collect.os.environ, {"ADZUNA_APP_ID": "a", "ADZUNA_APP_KEY": "b"}), \
+                mock.patch.object(collect, "api_json", side_effect=AssertionError("appel inattendu")):
+            self.assertEqual(collect.fetch_adzuna({"queries": [{"name": "x", "keywords": "stock"}]}), [])
+
 
 class Caces(unittest.TestCase):
     def test_titre(self):
@@ -488,6 +504,24 @@ class JoobleQuota(unittest.TestCase):
         calls, suite, _ = self.run_all(queries, "c", budget=4)
         self.assertEqual(calls, ["c", "d"])
         self.assertEqual(suite, "a")
+
+    def test_pages_restantes_pour_les_recherches_en_pause(self):
+        from datetime import date
+        today = date.today().isoformat()
+        rendement = {"p1": {"vides": 5, "vu": today, "nouvelles": 0.1},
+                     "p2": {"vides": 5, "vu": today, "nouvelles": 2.0}}
+        calls, state = [], {"quota": False, "pages": 0, "suite": "", "rendement": rendement, "ran": {}}
+
+        def fake(api_key, query, max_pages=1):
+            calls.append(query["name"])
+            state["pages"] += max_pages
+            return []
+
+        queries = [{"name": n, "keywords": n} for n in ("a", "p1", "p2")]
+        with mock.patch.object(collect, "fetch_jooble", fake), mock.patch.object(collect, "JOOBLE_STATE", state), \
+                mock.patch.object(collect, "JOOBLE_PAUSE", 0):
+            collect.fetch_jooble_all("cle", {"joobleQueries": queries, "joobleMaxRequestsPerRun": 2}, [])
+        self.assertEqual(calls, ["a", "p2"])  # la plus productive des recherches en pause, dans le budget
 
 
 if __name__ == "__main__":
