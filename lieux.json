@@ -1,13 +1,4 @@
 {
- "ablon-sur-seine||94": {
-  "dept": "94",
-  "km": 20.4,
-  "label": "Ablon-sur-Seine",
-  "lat": 48.7247,
-  "lon": 2.42285,
-  "min": 84,
-  "minAt": "2026-12-12"
- },
  "alfortville||94": {
   "dept": "94",
   "km": 12.7,
@@ -16,15 +7,6 @@
   "lon": 2.42152,
   "min": 70,
   "minAt": "2026-11-13"
- },
- "antony||92": {
-  "dept": "92",
-  "km": 21.8,
-  "label": "Antony",
-  "lat": 48.75102,
-  "lon": 2.29783,
-  "min": 72,
-  "minAt": "2026-12-05"
  },
  "arcueil||94": {
   "dept": "94",
@@ -159,6 +141,15 @@
   "min": 71,
   "minAt": "2026-12-13"
  },
+ "brie-comte-robert||77": {
+  "dept": "77",
+  "km": 25.7,
+  "label": "Brie-Comte-Robert",
+  "lat": 48.68978,
+  "lon": 2.61659,
+  "min": 118,
+  "minAt": "2026-12-13"
+ },
  "bry-sur-marne||94": {
   "dept": "94",
   "km": 7.7,
@@ -186,15 +177,6 @@
   "min": 72,
   "minAt": "2026-12-13"
  },
- "champs-sur-marne||77": {
-  "dept": "77",
-  "km": 9.8,
-  "label": "Champs-sur-Marne",
-  "lat": 48.85139,
-  "lon": 2.59397,
-  "min": 67,
-  "minAt": "2026-12-07"
- },
  "chanteloup-en-brie|77600|77": {
   "dept": "77",
   "km": 19.3,
@@ -221,15 +203,6 @@
   "lon": 2.51116,
   "min": 56,
   "minAt": "2026-11-15"
- },
- "chaville||92": {
-  "dept": "92",
-  "km": 24.1,
-  "label": "Chaville",
-  "lat": 48.80904,
-  "lon": 2.18881,
-  "min": 77,
-  "minAt": "2026-11-19"
  },
  "chelles||77": {
   "dept": "77",
@@ -511,21 +484,21 @@
   "min": 77,
   "minAt": "2026-11-16"
  },
- "joinville-le-pont||94": {
-  "dept": "94",
-  "km": 9.3,
-  "label": "Joinville-le-Pont",
-  "lat": 48.82033,
-  "lon": 2.47193,
-  "min": 65,
-  "minAt": "2026-12-05"
- },
  "la courneuve||93": {
   "km": 6.9,
   "label": "La Courneuve",
   "lat": 48.92976,
   "lon": 2.39911,
   "min": 56,
+  "minAt": "2026-12-13"
+ },
+ "la défense||92": {
+  "dept": "92",
+  "km": 18.3,
+  "label": "Puteaux",
+  "lat": 48.88416,
+  "lon": 2.2372,
+  "min": 57,
   "minAt": "2026-12-13"
  },
  "la garenne-colombes||92": {
@@ -581,15 +554,6 @@
   "lon": 2.35582,
   "min": 72,
   "minAt": "2026-11-28"
- },
- "le mesnil-amelot||77": {
-  "dept": "77",
-  "km": 15.1,
-  "label": "Le Mesnil-Amelot",
-  "lat": 49.0196,
-  "lon": 2.59354,
-  "min": 77,
-  "minAt": "2026-12-12"
  },
  "le plessis-robinson||92": {
   "km": 21.3,
@@ -723,15 +687,6 @@
   "min": 97,
   "minAt": "2026-12-12"
  },
- "montigny-lès-cormeilles||95": {
-  "dept": "95",
-  "km": 23.5,
-  "label": "Montigny-lès-Cormeilles",
-  "lat": 48.99333,
-  "lon": 2.19375,
-  "min": 93,
-  "minAt": "2026-12-12"
- },
  "montreuil||93": {
   "km": 5.2,
   "label": "Montreuil",
@@ -826,15 +781,6 @@
   "lon": 2.26587,
   "min": 60,
   "minAt": "2026-12-13"
- },
- "noisiel||77": {
-  "dept": "77",
-  "km": 11.9,
-  "label": "Noisiel",
-  "lat": 48.84729,
-  "lon": 2.6234,
-  "min": 65,
-  "minAt": "2026-12-05"
  },
  "noisy-le-grand||93": {
   "km": 8.6,
@@ -1074,6 +1020,7 @@
   "min": 57,
   "minAt": "2026-12-13"
  },
+ "roissy-charles-de-gaulle||": {},
  "roissy-en-brie||77": {
   "km": 17.5,
   "label": "Roissy-en-Brie",
