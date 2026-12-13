@@ -238,6 +238,14 @@ class Pause(unittest.TestCase):
         self.assertEqual(offers[0]["dept"], "94")
         self.assertEqual(offers[0]["url"], "https://choisirleservicepublic.gouv.fr/offre-emploi/X/")
 
+    def test_message_d_erreur_d_api_sans_cle(self):
+        import io
+        from urllib.error import HTTPError
+        body = b'{"error": "Invalid API key abcdef123456. Your API key should be here"}'
+        exc = HTTPError("https://ex.fr", 401, "Unauthorized", None, io.BytesIO(body))
+        with mock.patch.dict(collect.os.environ, {"SERPAPI_KEY": "abcdef123456"}):
+            self.assertEqual(collect.http_error_message(exc), "Invalid API key ***. Your API key should be here")
+
     def test_adzuna_une_collecte_sur_deux(self):
         from datetime import datetime, timedelta, timezone
         recent = (datetime.now(timezone.utc) - timedelta(hours=3)).isoformat()

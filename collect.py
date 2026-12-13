@@ -1563,6 +1563,28 @@ def fetch_eures(cfg):
     return offers
 
 
+SECRET_ENV = ("JOOBLE_API_KEY", "ADZUNA_APP_ID", "ADZUNA_APP_KEY", "SERPAPI_KEY", "CAREERJET_API_KEY",
+              "FT_CLIENT_ID", "FT_CLIENT_SECRET", "PRIM_API_KEY")
+
+
+def http_error_message(exc):
+    """Message d'erreur renvoyé par l'API (« Invalid API key »…), clés masquées, 200 caractères au plus."""
+    try:
+        body = exc.read(4000).decode("utf-8", "replace")
+    except Exception:
+        return ""
+    try:
+        data = json.loads(body)
+        body = str(data.get("error") or data.get("message") or data.get("display") or body) if isinstance(data, dict) else body
+    except ValueError:
+        pass
+    for name in SECRET_ENV:
+        secret = os.environ.get(name, "").strip()
+        if len(secret) >= 6:
+            body = body.replace(secret, "***")
+    return re.sub(r"\s+", " ", body).strip()[:200]
+
+
 def api_json(url, label, timeout=30):
     """GET JSON sans jamais afficher l'URL (elle peut contenir une clé)."""
     req = Request(
@@ -1572,7 +1594,8 @@ def api_json(url, label, timeout=30):
     try:
         return http_json(req, timeout=timeout)
     except HTTPError as exc:
-        print(f"{label} : erreur HTTP {exc.code}.")
+        detail = http_error_message(exc)
+        print(f"{label} : erreur HTTP {exc.code}{f' ({detail})' if detail else ''}.")
         raise
     except (URLError, TimeoutError, ValueError) as exc:
         print(f"{label} : erreur de connexion ou réponse invalide ({type(exc).__name__}).")
@@ -2408,7 +2431,6 @@ def fetch_google_jobs(cfg):
     if not queries or not _source_due(GOOGLE_STATE, float(cfg.get("intervalleHeures", 3.5))):
         print("Google Jobs : passage reporté (quota mensuel).")
         return []
-    GOOGLE_STATE["vu"] = datetime.now(timezone.utc).isoformat()
     offers = []
     for _ in range(max(1, int(cfg.get("recherchesParPassage", 1)))):
         index = int(GOOGLE_STATE.get("suite") or 0) % len(queries)
@@ -2416,6 +2438,7 @@ def fetch_google_jobs(cfg):
         GOOGLE_STATE["suite"] = (index + 1) % len(queries)
         params = {"engine": "google_jobs", "q": query["q"], "hl": "fr", "gl": "fr", "api_key": key}
         data = api_json(f"{SERPAPI_URL}?{urlencode(params)}", f"Google Jobs [{query['q']}]")
+        GOOGLE_STATE["vu"] = datetime.now(timezone.utc).isoformat()  # seulement après une recherche réussie
         jobs = data.get("jobs_results") or []
         kept = 0
         for job in jobs:
@@ -2467,7 +2490,13 @@ def fetch_careerjet(cfg):
                       headers={"User-Agent": UA, "Accept": "application/json", "Authorization": f"Basic {auth}"})
         try:
             data = http_json(req, timeout=30)
-        except (HTTPError, URLError, TimeoutError, ValueError) as exc:
+        except HTTPError as exc:
+            detail = http_error_message(exc)
+            print(f"Careerjet [{label}] : erreur HTTP {exc.code}{f' ({detail})' if detail else ''}.")
+            if exc.code in (401, 403):
+                break  # clé refusée : inutile d'essayer les recherches suivantes
+            continue
+        except (URLError, TimeoutError, ValueError) as exc:
             print(f"Careerjet [{label}] : erreur ({type(exc).__name__}), recherche suivante.")
             continue
         jobs = data.get("jobs") or []
