@@ -70,6 +70,15 @@
   "min": 50,
   "minAt": "2026-12-13"
  },
+ "bagnolet||93": {
+  "dept": "93",
+  "km": 6.0,
+  "label": "Bagnolet",
+  "lat": 48.8676,
+  "lon": 2.42502,
+  "min": 50,
+  "minAt": "2026-12-13"
+ },
  "bailly-romainvilliers|77700|77": {
   "dept": "77",
   "km": 24.9,
@@ -133,6 +142,7 @@
   "min": null,
   "minAt": "2026-11-14"
  },
+ "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -149,14 +159,14 @@
   "min": 71,
   "minAt": "2026-12-13"
  },
- "brie-comte-robert||77": {
-  "dept": "77",
-  "km": 25.7,
-  "label": "Brie-Comte-Robert",
-  "lat": 48.68978,
-  "lon": 2.61659,
-  "min": 118,
-  "minAt": "2026-12-11"
+ "bry-sur-marne||94": {
+  "dept": "94",
+  "km": 7.7,
+  "label": "Bry-sur-Marne",
+  "lat": 48.83925,
+  "lon": 2.52319,
+  "min": 64,
+  "minAt": "2026-12-13"
  },
  "bussy-saint-georges||77": {
   "dept": "77",
@@ -230,14 +240,14 @@
   "min": 58,
   "minAt": "2026-12-13"
  },
- "chennevières-sur-marne||94": {
-  "dept": "94",
-  "km": 12.8,
-  "label": "Chennevières-sur-Marne",
-  "lat": 48.7949,
-  "lon": 2.5415,
-  "min": 81,
-  "minAt": "2026-11-14"
+ "chessy|77700|77": {
+  "dept": "77",
+  "km": 20.7,
+  "label": "Chessy",
+  "lat": 48.87144,
+  "lon": 2.76478,
+  "min": 106,
+  "minAt": "2026-12-13"
  },
  "chessy||77": {
   "dept": "77",
@@ -422,15 +432,6 @@
   "min": 84,
   "minAt": "2026-11-26"
  },
- "garches||92": {
-  "dept": "92",
-  "km": 22.6,
-  "label": "Garches",
-  "lat": 48.84709,
-  "lon": 2.18829,
-  "min": 79,
-  "minAt": "2026-12-11"
- },
  "garges-lès-gonesse-est||95": {
   "dept": "95",
   "km": 9.6,
@@ -484,15 +485,6 @@
   "minAt": "2026-12-12"
  },
  "grands magasins||75": {},
- "herblay-sur-seine||95": {
-  "dept": "95",
-  "km": 26.7,
-  "label": "Herblay-sur-Seine",
-  "lat": 49.00406,
-  "lon": 2.15245,
-  "min": 107,
-  "minAt": "2026-11-15"
- },
  "herblay||95": {
   "dept": "95",
   "km": 26.7,
@@ -686,15 +678,6 @@
   "min": 106,
   "minAt": "2026-12-13"
  },
- "marolles-en-brie|94440|94": {
-  "dept": "94",
-  "km": 19.3,
-  "label": "Marolles-en-Brie",
-  "lat": 48.7356,
-  "lon": 2.55326,
-  "min": 106,
-  "minAt": "2026-12-05"
- },
  "mauchamps||IDF": {
   "dept": "91",
   "km": 46.7,
@@ -775,6 +758,15 @@
   "min": 90,
   "minAt": "2026-12-09"
  },
+ "montsoult||IDF": {
+  "dept": "95",
+  "km": 22.3,
+  "label": "Montsoult",
+  "lat": 49.06858,
+  "lon": 2.31183,
+  "min": 90,
+  "minAt": "2026-12-13"
+ },
  "montévrain||77": {
   "km": 19.8,
   "label": "Montévrain",
@@ -834,15 +826,6 @@
   "lon": 2.26587,
   "min": 60,
   "minAt": "2026-12-13"
- },
- "nogent-sur-marne||94": {
-  "dept": "94",
-  "km": 7.4,
-  "label": "Nogent-sur-Marne",
-  "lat": 48.83747,
-  "lon": 2.48091,
-  "min": 58,
-  "minAt": "2026-11-26"
  },
  "noisiel||77": {
   "dept": "77",
@@ -937,15 +920,6 @@
   "label": "Paris 13e Arrondissement",
   "lat": 48.83019,
   "lon": 2.365,
-  "min": 66,
-  "minAt": "2026-12-09"
- },
- "paris 14e arrondissement|75014|75": {
-  "dept": "75",
-  "km": 14.4,
-  "label": "Paris 14e Arrondissement",
-  "lat": 48.83011,
-  "lon": 2.32303,
   "min": 66,
   "minAt": "2026-12-09"
  },
@@ -1407,15 +1381,6 @@
   "lon": 2.53243,
   "min": 61,
   "minAt": "2026-12-08"
- },
- "villiers-sur-marne||94": {
-  "dept": "94",
-  "km": 9.6,
-  "label": "Villiers-sur-Marne",
-  "lat": 48.82784,
-  "lon": 2.5492,
-  "min": 55,
-  "minAt": "2026-11-26"
  },
  "vincennes||94": {
   "km": 7.2,
