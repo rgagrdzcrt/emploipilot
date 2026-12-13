@@ -40,21 +40,6 @@ Avec « Dédupliquer les offres » coché, le même poste d'une agence d'intéri
 
 Chaque profil garde ses propres données sur l'appareil (offres suivies, critères, modèles, « Mes infos ») et se synchronise dans son propre fichier de gist (`zcrt-suivi.json` / `zcrt-suivi-zia.json`), même avec un seul compte GitHub. La collecte est commune : chaque profil n'affiche que ses métiers. Les métiers réellement collectés sont listés dans `"categories"` de `sources.json` (aujourd'hui `["stock", "preparation", "aeroport", "tri", "encadrement", "rayon", "vente", "restauration"]`) : les offres des autres métiers sont écartées et retirées d'`offres.json` à la collecte suivante. Adzuna (`maxRequestsPerRun` requêtes par collecte) et Jooble (`joobleMaxRequestsPerRun` pages par collecte, environ 450 acceptées par jour) ont un quota : les recherches marquées `"priorite": true` (stockiste, réserve, stock) passent à chaque collecte, les autres à tour de rôle. Les coordonnées et les CV ne sont pas dans le dépôt (public) : chacun les renseigne dans « Mes infos » et « CV à joindre ».
 
-## Window Shop (Zia, Vinted)
-
-Page à part, `window-shop.html`, pour les bonnes affaires de Zia sur Vinted (12/12/2026). Elle s'installe sur l'écran d'accueil comme une app (« Window Shop », `window-shop.webmanifest`). Elle ne dépend pas du profil de Zia, en pause.
-
-- **104 recherches préparées** dans `window-shop.json`, d'après ses critères :
-  - **Bottes à talon** (56), jusqu'à 40 € : premium accessible (Jonak, Minelli, Sézane, Maje…), créateurs (Free Lance, Clergerie, Isabel Marant, Stuart Weitzman…), grands noms vintage (Charles Jourdan, Stéphane Kélian, Maud Frizon…), styles (santiags, cuissardes, slouch…) ;
-  - **Corsets** (48), jusqu'à 20 € : premium accessible (Rouje, Musier, Réalisation Par…), créateurs (Vivienne Westwood, Jean Paul Gaultier, Mugler…), lingerie à porter en top (Chantal Thomass, Maison Close…), vintage et matières ;
-  - dans les deux rayons, des **fautes de frappe** courantes (« Isabelle Marant », « corsé », « Jean Paul Gautier »…) : ces annonces échappent aux autres acheteuses.
-- Chaque carte ouvre vinted.fr avec les filtres déjà réglés : mots, catégorie (Bottes `1049`, Femmes › Vêtements `4`), prix maximum et tri « plus récents d'abord ».
-- **Taille et pointure** : Vinted ne publie pas les numéros de ses filtres de taille. On les règle une fois dans la page : ouvrir le lien proposé, cocher sa taille dans le filtre de Vinted, puis coller l'adresse de la page. Le numéro est lu dans l'adresse et ajouté à toutes les recherches du rayon. Le bouton « Copier le lien de mes réglages » reporte les réglages sur un autre appareil.
-- **Tournée du jour** : 8 recherches par jour, d'abord les favoris, puis celles qui n'ont pas été ouvertes depuis le plus longtemps. Il y a aussi les favoris, des recherches personnelles, des messages prêts à copier (mesures, photos, lot) et des astuces.
-- Réglages, favoris et historique restent sur l'appareil (`localStorage`, clé `windowshop_v1`). La page ne lit rien sur Vinted, ni annonces, ni photos, ni vendeurs : elle ne fait que préparer des liens, comme le reste du site qui ne fait pas de scraping.
-
-Pour ajouter une recherche, ajouter une ligne `{ "q": "mots tapés dans Vinted", "label": "nom affiché" }` dans le groupe voulu de `window-shop.json`. Tests : `node --test tests/window-shop.test.js`.
-
 ## Fichiers principaux
 
 | Fichier | Rôle |
@@ -64,7 +49,6 @@ Pour ajouter une recherche, ajouter une ligne `{ "q": "mots tapés dans Vinted",
 | `sources.json` | Requêtes et identifiants des sources publiques. |
 | `.github/workflows/collect.yml` | Collecte automatique et lancement manuel. |
 | `offres.json` | Offres collectées et historique conservés par le collecteur. |
-| `window-shop.html`, `window-shop.js`, `window-shop.json` | Recherches Vinted préparées pour Zia (voir « Window Shop »). |
 
 ## Sources intégrées
 
