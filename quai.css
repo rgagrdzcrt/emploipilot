@@ -908,3 +908,112 @@ input[type="checkbox"] { accent-color: var(--violet); }
 .q-hl-exp { background: color-mix(in srgb, var(--violet) 16%, transparent); }
 .q-hl-req { background: color-mix(in srgb, var(--wait) 18%, transparent); }
 .q-hl-perk { background: var(--surface-3); }
+
+/* ---------- Accueil vivant (13/12/2026, 3e passe) ----------
+   Logo en dégradé violet-corail (remplace l'étiquette jaune « RG / RD »), en-tête de l'accueil en bandeau
+   avec grand logo, filtres en pastilles (zone et secteur retirés), écran « Tout est trié » et colonne de
+   droite qui défile avec la page. */
+.brand-mark.q-logo { display: inline-grid; place-items: center; flex: none; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 12px; background: linear-gradient(135deg, #7b6cf6 0%, #a35cf0 48%, #ff7c47 100%); box-shadow: 0 6px 16px -6px rgba(123, 108, 246, .7), inset 0 1px 0 rgba(255, 255, 255, .35); color: #fff; }
+.q-logo svg { width: 72%; height: 72%; overflow: visible; }
+.q-logo-r { fill: none; stroke: #fff; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+.q-logo-dot { fill: #ffd36e; }
+.brand-name { letter-spacing: .01em; }
+
+/* Bandeau d'accueil : seulement sur l'accueil (ordinateur : onglet Offres ; téléphone : Accueil). */
+.q-hero-kick, .q-hero-line, .q-hero-chips, .q-hero-art { display: none; }
+@keyframes q-float { 0%, 100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-6px) rotate(-3deg); } }
+@keyframes q-twinkle { 0%, 100% { opacity: .9; transform: scale(1); } 50% { opacity: .45; transform: scale(.7); } }
+.q-hero-art { position: relative; flex: none; place-items: center; width: 230px; height: 150px; margin-left: auto; }
+.q-ring { position: absolute; top: 50%; left: 50%; border-radius: 50%; translate: -50% -50%; pointer-events: none; }
+.q-ring-1 { width: 150px; height: 150px; border: 1.5px dashed color-mix(in srgb, var(--violet) 40%, transparent); }
+.q-ring-2 { width: 232px; height: 232px; border: 1px solid color-mix(in srgb, var(--signal) 26%, transparent); }
+.q-spark { position: absolute; border-radius: 50%; animation: q-twinkle 3.2s ease-in-out infinite; }
+.q-spark-1 { top: 14px; left: 34px; width: 12px; height: 12px; background: var(--signal); }
+.q-spark-2 { right: 30px; bottom: 18px; width: 9px; height: 9px; background: #ffd36e; animation-delay: -1.1s; }
+.q-spark-3 { top: 26px; right: 44px; width: 7px; height: 7px; background: var(--violet); animation-delay: -2.2s; }
+.q-logo.q-logo-xl { position: relative; width: 96px; height: 96px; border-radius: 28px; box-shadow: 0 18px 40px -12px rgba(123, 108, 246, .75), 0 6px 18px -8px rgba(255, 124, 71, .6), inset 0 1px 0 rgba(255, 255, 255, .4); animation: q-float 6s ease-in-out infinite; }
+.q-hero-line { margin: 8px 0 0; color: var(--ink-2); font-size: 16px; line-height: 1.45; }
+.q-hero-line b { color: var(--ink); font-weight: 750; }
+.q-hero-kick { margin: 0; color: var(--violet); font: 650 14px/18px var(--sans); }
+.q-hero-chips { flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.q-hchip { display: inline-flex; align-items: center; gap: 7px; min-height: 32px; padding: 0 13px; border: 1px solid var(--line); border-radius: 99px; background: color-mix(in srgb, var(--surface) 72%, transparent); color: var(--ink-2); font-size: 14px; font-weight: 550; backdrop-filter: blur(6px); }
+.q-hchip .ic { width: 16px; height: 16px; color: var(--violet); }
+.q-hchip b { color: var(--ink); }
+.q-hchip.fire { border-color: color-mix(in srgb, var(--signal) 35%, transparent); background: var(--coral-soft); color: var(--signal-text); }
+.q-hchip.fire .ic { color: var(--signal); }
+@media (min-width: 901px) {
+  :root[data-view="offers"] .top { display: flex; align-items: center; gap: 24px; min-height: 186px; margin: 0 0 26px; padding: 26px 30px; overflow: hidden; isolation: isolate; border: 1px solid var(--line); border-radius: var(--radius-lg);
+    background: radial-gradient(420px 260px at 86% 35%, color-mix(in srgb, var(--violet) 24%, transparent), transparent 70%),
+      radial-gradient(380px 240px at 66% 125%, color-mix(in srgb, var(--signal) 22%, transparent), transparent 70%),
+      linear-gradient(115deg, var(--surface) 35%, var(--violet-soft) 100%);
+    box-shadow: var(--shadow-sm); }
+  :root[data-view="offers"] .top-text { flex: 1; min-width: 0; padding-right: 0; }
+  :root[data-view="offers"] .top h1 { margin: 6px 0 0; font-size: 36px; }
+  :root[data-view="offers"] .q-hero-kick, :root[data-view="offers"] .q-hero-line { display: block; }
+  :root[data-view="offers"] .q-hero-chips { display: flex; }
+  :root[data-view="offers"] .q-hero-art { display: grid; }
+  :root[data-view="offers"] .top .top-actions { top: 14px; right: 14px; z-index: 2; }
+}
+@media (min-width: 901px) and (max-width: 1279px) {
+  :root[data-view="offers"] .q-hero-art { width: 190px; margin-right: 24px; }
+}
+@media (max-width: 900px) {
+  html[data-view="home"] .top { display: block; padding: 16px 16px 18px; overflow: hidden; isolation: isolate; border: 1px solid var(--line); border-radius: 20px;
+    background: radial-gradient(260px 180px at 92% 20%, color-mix(in srgb, var(--violet) 24%, transparent), transparent 70%),
+      radial-gradient(220px 160px at 75% 120%, color-mix(in srgb, var(--signal) 20%, transparent), transparent 70%),
+      linear-gradient(115deg, var(--surface) 35%, var(--violet-soft) 100%);
+    box-shadow: var(--shadow-sm); }
+  html[data-view="home"] .top-brand { justify-content: flex-start; margin: 0 0 10px; }
+  html[data-view="home"] .top-text { min-width: 0; padding-right: 0; }
+  html[data-view="home"] .top h1 { margin-top: 4px; font-size: 25px; }
+  html[data-view="home"] .q-hero-kick, html[data-view="home"] .q-hero-line { display: block; }
+  html[data-view="home"] .q-hero-line { font-size: 15px; }
+  html[data-view="home"] .q-hero-chips { display: flex; flex-wrap: nowrap; gap: 6px; margin: 12px -16px 0 0; padding-right: 16px; overflow-x: auto; scrollbar-width: none; }
+  html[data-view="home"] .q-hchip { flex: none; min-height: 28px; padding: 0 10px; font-size: 13px; white-space: nowrap; }
+  html[data-view="home"] .top .top-actions { top: 14px; right: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .q-logo.q-logo-xl, .q-spark { animation: none; }
+}
+
+/* Filtres : pastilles « Publication » et « Contrat », menu « Statut » ; zone et secteur retirés. */
+.filters .field:has(#zone), .filters .field:has(#sector), .filters .q-fhide { display: none !important; }
+.filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 20px; margin-top: 14px; }
+.q-fgroup { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.q-flabel { color: var(--muted); font: 600 13px/16px var(--sans); }
+.q-fchips { display: flex; flex-wrap: wrap; gap: 6px; }
+.q-fchip { min-height: 36px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 99px; background: var(--surface); color: var(--ink-2); font: 600 14px/1 var(--sans); box-shadow: none; transition: background .15s, border-color .15s, color .15s; }
+.q-fchip:hover { border-color: var(--violet); background: var(--surface); color: var(--ink); opacity: 1; }
+.q-fchip.on, .q-fchip.on:hover { border-color: transparent; background: linear-gradient(135deg, #7b6cf6, #a35cf0); color: #fff; box-shadow: 0 4px 12px -4px rgba(123, 108, 246, .7); }
+.filters .field:has(#status) { gap: 6px; min-width: 180px; margin: 0; }
+.filters .field:has(#status) select { min-height: 36px; border-radius: 99px; padding-left: 14px; }
+.filters #resetFilters { order: 2; min-height: 36px; border-radius: 99px; }
+.filters .checks { order: 1; flex: 1 1 280px; padding-top: 0; }
+@media (max-width: 900px) {
+  .search-panel:not(.filters-open) .filters { display: none; }
+  .search-panel.filters-open .filters { display: flex; gap: 12px 16px; }
+  .filters .field:has(#status) { flex: 1 1 200px; }
+}
+
+/* Plus rien à trier : message, bouton « Postuler » et premières offres à postuler. */
+.q-allset { display: flex; align-items: center; gap: 22px; padding: 26px 28px; border: 1px solid var(--line); border-radius: var(--radius-lg);
+  background: radial-gradient(320px 200px at 0% 0%, color-mix(in srgb, var(--ok) 14%, transparent), transparent 70%), var(--surface); box-shadow: var(--shadow-sm); }
+.q-allset-art { position: relative; flex: none; }
+.q-allset-art .q-logo { width: 64px; height: 64px; border-radius: 20px; }
+.q-allset-art i { position: absolute; right: -6px; bottom: -6px; display: grid; place-items: center; width: 28px; height: 28px; border: 3px solid var(--surface); border-radius: 50%; background: var(--ok); color: #fff; }
+.q-allset-art i .ic { width: 15px; height: 15px; stroke-width: 3; }
+.q-allset-t { display: flex; flex-direction: column; gap: 4px; min-width: 0; color: var(--ink-2); font-size: 15px; line-height: 1.45; }
+.q-allset-t strong { color: var(--ink); font: 800 22px/1.2 var(--display); letter-spacing: -.01em; }
+.q-allset-act { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.q-allset-act button { min-height: 42px; padding: 0 18px; border-radius: 99px; font-weight: 700; }
+.q-allset-act .ic, .q-allset-more .ic { width: 16px; height: 16px; margin-left: 6px; }
+.q-allset-more { justify-self: center; min-height: 42px; margin: 4px auto 0; padding: 0 20px; border-radius: 99px; font-weight: 650; }
+.jobs > .q-allset, .jobs > .q-allset-more { grid-column: 1 / -1; }
+@media (max-width: 640px) {
+  .q-allset { flex-direction: column; align-items: flex-start; gap: 16px; padding: 20px; }
+}
+
+/* Colonne « Aujourd'hui » : défile avec la page (quaiRailTop règle l'arrêt en bas de l'écran). */
+@media (min-width: 1280px) {
+  #dashboard > .pilot-bar { max-height: none; overflow: visible; padding: 0; margin: 0; }
+}

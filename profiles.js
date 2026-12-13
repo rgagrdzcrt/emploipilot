@@ -333,12 +333,19 @@ function switchProfile() {
   location.reload();
 }
 
+/** Logo Quai (13/12/2026, remplace l'étiquette jaune « RG / RD ») : un R blanc et une étincelle, sur un
+ * carré arrondi en dégradé violet-corail dessiné en CSS (.q-logo), sans identifiant SVG en double. */
+function quaiLogoSvg() {
+  return '<svg viewBox="0 0 32 32" aria-hidden="true"><path class="q-logo-r" d="M11 24V8h6a4.75 4.75 0 0 1 0 9.5h-6M16.5 17.5 22 24"/>'
+    + '<circle class="q-logo-dot" cx="24.5" cy="7.5" r="2.6"/></svg>';
+}
+
 /** Logo du profil actif ; le toucher bascule vers l'autre profil (barre latérale et en-tête mobile). */
 function brandHtml() {
   const other = otherProfile(), b = ACTIVE_PROFILE.brand;
   // Quai : étiquette d'emplacement « RG / RD », nom et métier dessous, flèche si un autre profil existe.
   if (QUAI) {
-    const mark = `<span class="brand-mark" aria-hidden="true"><b>${b.slice(0, 2)}</b><b>${b.slice(2)}</b></span>`
+    const mark = `<span class="brand-mark q-logo" aria-hidden="true">${quaiLogoSvg()}</span>`
       + `<span class="brand-txt" aria-hidden="true"><span class="brand-name">${b}</span><span class="brand-sub">${ACTIVE_PROFILE.name} · ${ACTIVE_PROFILE.tag || ''}</span></span>`;
     return other
       ? `<button class="brand-btn" type="button" onclick="switchProfile()" title="Passer au profil de ${other.name}" aria-label="${b} — passer au profil de ${other.name}">${mark}<svg class="ic brand-chev" aria-hidden="true"><use href="#i-sort"/></svg></button>`

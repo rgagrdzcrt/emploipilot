@@ -295,11 +295,95 @@ function quaiNav() {
   });
 }
 
-/** En-tête : bouton de synchro (téléphone) à côté du bouton de thème. */
+/** En-tête : bouton de synchro (téléphone) à côté du bouton de thème. Sur l'accueil, l'en-tête devient un
+ * bandeau (13/12/2026) : date, salutation, phrase du moment, pastilles et grand logo à droite. */
 function quaiTop() {
   document.querySelector('.top-actions')?.insertAdjacentHTML('afterbegin',
     '<button class="ghost icon-btn q-syncbtn" id="qSyncBtn" type="button" data-state="off" aria-label="Synchro"><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg></button>');
   document.getElementById('qSyncBtn')?.addEventListener('click', () => quaiGo('export'));
+  const top = document.querySelector('.top'), text = top?.querySelector('.top-text');
+  if (!text) return;
+  text.insertAdjacentHTML('afterbegin', '<p class="q-hero-kick" id="qHeroKick"></p>');
+  text.insertAdjacentHTML('beforeend', '<p class="q-hero-line" id="qHeroLine"></p><div class="q-hero-chips" id="qHeroChips"></div>');
+  top.insertAdjacentHTML('beforeend', '<div class="q-hero-art" aria-hidden="true"><span class="q-ring q-ring-1"></span><span class="q-ring q-ring-2"></span>'
+    + `<span class="q-spark q-spark-1"></span><span class="q-spark q-spark-2"></span><span class="q-spark q-spark-3"></span><span class="brand-mark q-logo q-logo-xl">${quaiLogoSvg()}</span></div>`);
+}
+
+/** Prochaine collecte (collect.yml : à 7 min de chaque heure multiple de 3, en UTC), à l'heure de Paris. */
+function quaiNextCollect(now = new Date()) {
+  const d = new Date(now);
+  d.setUTCMinutes(7, 0, 0);
+  while (d <= now || d.getUTCHours() % 3) d.setUTCHours(d.getUTCHours() + 1);
+  return d.getHours() + ' h';
+}
+
+/** Bandeau d'accueil : phrase selon le moment (objectif atteint, offres à trier, candidatures à envoyer). */
+function quaiHeroHtml() {
+  const s = n => (n > 1 ? 's' : '');
+  const triage = pilotList('triage'), queue = pilotList('queue').length;
+  const coeur = TIERS ? triage.filter(o => tierOf(o) === 'coeur').length : 0;
+  const today = new Date().toLocaleDateString('sv-SE');
+  const done = offers.filter(o => o.appliedDate === today).length, goal = dayGoalOf();
+  const left = Math.max(0, goal - done);
+  const line = done >= goal ? 'Objectif du jour atteint, bravo ! Tout le reste, c’est du bonus.'
+    : triage.length ? `<b>${triage.length}</b> nouvelle${s(triage.length)} offre${s(triage.length)} à trier${coeur ? `, dont <b>${coeur}</b> cœur de cible` : ''}.`
+    : queue ? `Tout est trié. <b>${queue}</b> candidature${s(queue)} t’attend${queue > 1 ? 'ent' : ''} : encore <b>${left}</b> pour l’objectif du jour.`
+    : `Tout est à jour. Les prochaines offres arrivent vers ${quaiNextCollect()}.`;
+  const streak = typeof dayStreak === 'function' ? dayStreak() : 0;
+  const week = dayHistory(7).reduce((n, d) => n + d.count, 0) + done;
+  const chips = [
+    streak >= 2 && `<span class="q-hchip fire">${ic('flame')}${streak} jours d’affilée</span>`,
+    `<span class="q-hchip">${ic('send')}<b>${week}</b> envoyée${s(week)} en 7 jours</span>`,
+    `<span class="q-hchip">${ic('clock')}Collecte vers ${quaiNextCollect()}</span>`,
+  ].filter(Boolean).join('');
+  return { line, chips };
+}
+
+/** Plus rien à trier : un écran utile au lieu de « aucune offre ne correspond » (13/12/2026). */
+function quaiAllSortedHtml() {
+  const queue = pilotList('queue'), first = queue.slice(0, 6);
+  const s = n => (n > 1 ? 's' : '');
+  return `<div class="q-allset"><span class="q-allset-art" aria-hidden="true"><span class="brand-mark q-logo">${quaiLogoSvg()}</span><i>${ic('check')}</i></span>`
+    + `<div class="q-allset-t"><strong>Tout est trié 🎉</strong><span>Tu as passé en revue toutes les nouvelles offres. Les suivantes arrivent avec la collecte de ${quaiNextCollect()}.</span>`
+    + (queue.length ? `<div class="q-allset-act"><button type="button" class="ok" data-qgo="pilot">Postuler aux ${queue.length} offre${s(queue.length)}${ic('arrow')}</button></div>` : '')
+    + '</div></div>'
+    + (first.length ? `<div class="q-grp q-grp-queue" role="heading" aria-level="3">À postuler en attendant<b>${queue.length}</b></div>${first.map(quaiCard).join('')}`
+      + (queue.length > first.length ? `<button type="button" class="secondary q-allset-more" data-qgo="queue">Voir les ${queue.length} offres à postuler${ic('arrow')}</button>` : '') : '');
+}
+
+/** Filtres « Publication » et « Contrat » en pastilles ; les menus d'origine restent la source (app.js). */
+function quaiFilters() {
+  const box = document.getElementById('filtersBox');
+  if (!box) return;
+  const group = (id, label, names) => {
+    const field = document.getElementById(id)?.closest('.field');
+    if (!field) return;
+    const chips = [...field.querySelector('select').options].map(o => `<button type="button" class="q-fchip" data-for="${id}" data-v="${esc(o.value)}" aria-pressed="false">${esc(names[o.value] || o.textContent)}</button>`);
+    field.insertAdjacentHTML('beforebegin', `<div class="q-fgroup" role="group" aria-label="${label}"><span class="q-flabel">${label}</span><div class="q-fchips">${chips.join('')}</div></div>`);
+    field.classList.add('q-fhide');
+  };
+  group('freshness', 'Publication', { all: 'Toutes', 1: '24 h', 7: '7 jours', 30: '30 jours' });
+  group('contract', 'Contrat', { all: 'Tous' });
+  box.addEventListener('click', e => {
+    const b = e.target.closest('.q-fchip');
+    const select = b && document.getElementById(b.dataset.for);
+    if (!select) return;
+    select.value = b.dataset.v;
+    select.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+}
+function quaiMarkFilters() {
+  document.querySelectorAll('.q-fchip').forEach(b => {
+    const on = document.getElementById(b.dataset.for)?.value === b.dataset.v;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on);
+  });
+}
+
+/** Colonne « Aujourd'hui » plus haute que l'écran : elle défile avec la page puis s'arrête en bas de l'écran. */
+function quaiRailTop() {
+  const rail = document.querySelector('#dashboard > .pilot-bar');
+  if (rail) rail.style.top = Math.min(24, innerHeight - rail.offsetHeight - 16) + 'px';
 }
 
 /** Barre latérale (ordinateur) : état de la synchro et thème en bas. */
@@ -344,6 +428,10 @@ function quaiResults() {
   document.getElementById('qHidden')?.addEventListener('click', () => document.getElementById('statExcludedCard')?.click());
   const q = document.getElementById('q');
   if (q) q.placeholder = 'Poste, entreprise, ville…';
+  document.getElementById('jobs')?.addEventListener('click', e => {
+    const b = e.target.closest('[data-qgo]');
+    if (b) b.dataset.qgo === 'pilot' ? document.getElementById('queueBtn')?.click() : quaiGo(b.dataset.qgo);
+  });
   // Mention de bas de page au nom du profil (le texte d'origine dit « ZCRT »).
   const foot = document.querySelector('.footer');
   if (foot) foot.textContent = foot.textContent.replace('ZCRT', ACTIVE_PROFILE.brand);
@@ -359,7 +447,7 @@ function quaiMore() {
   const sec = document.createElement('section');
   sec.id = 'more';
   sec.className = 'section q-more';
-  sec.innerHTML = (other ? `<div class="q-profile"><span class="brand-mark" aria-hidden="true"><b>${ACTIVE_PROFILE.brand.slice(0, 2)}</b><b>${ACTIVE_PROFILE.brand.slice(2)}</b></span>`
+  sec.innerHTML = (other ? `<div class="q-profile"><span class="brand-mark q-logo" aria-hidden="true">${quaiLogoSvg()}</span>`
       + `<span class="q-li-t"><b>${ACTIVE_PROFILE.name}</b><small>${ACTIVE_PROFILE.tag || ''}</small></span>`
       + `<button type="button" class="secondary" onclick="switchProfile()">Passer à ${other.name}</button></div>` : '')
     + '<h2 class="q-h">Cet appareil</h2><div class="q-list">'
@@ -462,11 +550,27 @@ function quaiRefresh() {
   const mails = document.querySelector('.nav [data-nav-count="mails"]');
   document.querySelectorAll('[data-nav-count="more"]').forEach(el => { el.textContent = mails?.textContent || ''; el.hidden = !mails || mails.hidden; });
   const eyebrow = document.querySelector('.top .eyebrow');
-  if (eyebrow) {
-    const day = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
-    const session = (document.getElementById('goalSession')?.textContent || '').toLowerCase();
-    eyebrow.textContent = day.charAt(0).toUpperCase() + day.slice(1) + (session ? ' · ' + session : '');
+  const day = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+  const session = (document.getElementById('goalSession')?.textContent || '').toLowerCase();
+  const kick = day.charAt(0).toUpperCase() + day.slice(1) + (session ? ' · ' + session : '');
+  if (eyebrow) eyebrow.textContent = kick;
+  const heroLine = document.getElementById('qHeroLine');
+  if (heroLine) {
+    const h = quaiHeroHtml();
+    document.getElementById('qHeroKick').textContent = kick;
+    heroLine.innerHTML = h.line;
+    document.getElementById('qHeroChips').innerHTML = h.chips;
   }
+  // Rien à trier et aucun filtre : écran « Tout est trié » avec les premières offres à postuler.
+  const jobs = document.getElementById('jobs');
+  const plain = ['q', 'zone', 'freshness', 'sector', 'contract', 'status'].every(id => { const v = document.getElementById(id)?.value; return !v || v === 'all'; });
+  if (jobs && offers.length && !hiddenView && plain && jobs.querySelector(':scope > .empty')) {
+    jobs.innerHTML = quaiAllSortedHtml();
+    const count = document.getElementById('resultCount');
+    if (count) count.textContent = '';
+  }
+  quaiMarkFilters();
+  quaiRailTop();
 }
 
 /** Synchro : état reporté sur le bouton de l'en-tête, la barre latérale et l'onglet Plus. */
@@ -529,7 +633,9 @@ if (QUAI) {
     quaiSide();
     quaiHome();
     quaiResults();
+    quaiFilters();
     quaiMore();
+    addEventListener('resize', quaiRailTop);
     quaiThemeMark();
     document.addEventListener('click', e => { const b = e.target.closest('[data-theme-pref]'); if (b) quaiSetTheme(b.dataset.themePref); });
     document.getElementById('themeToggle')?.addEventListener('click', quaiThemeMark);
