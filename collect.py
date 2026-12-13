@@ -2358,6 +2358,128 @@ def fetch_ashby(cfg):
     return offers
 
 
+# --- Google Jobs (via SerpApi) et Careerjet / Optioncarrière (13/12/2026) ---
+# Google n'a pas d'API d'offres : SerpApi en est l'accès autorisé (clé SERPAPI_KEY, 250 recherches
+# gratuites par mois). Une recherche par passage, au plus toutes les « intervalleHeures », en
+# tournant sur la liste. Careerjet : clé de compte éditeur (CAREERJET_API_KEY), API v4.
+GOOGLE_STATE = {"vu": "", "suite": 0}
+SERPAPI_URL = "https://serpapi.com/search.json"
+CAREERJET_URL = "https://search.api.careerjet.net/v4/query"
+RELATIVE_DATE_RE = re.compile(
+    r"(\d+)\s*(minute|heure|hour|jour|day|semaine|week|mois|month)", re.I)
+RELATIVE_UNITS = {"minute": 1 / 1440, "heure": 1 / 24, "hour": 1 / 24, "jour": 1, "day": 1,
+                  "semaine": 7, "week": 7, "mois": 30, "month": 30}
+
+
+def relative_date(text, now=None):
+    """« il y a 3 jours » / « 3 days ago » → date ISO (vide si illisible)."""
+    match = RELATIVE_DATE_RE.search(text or "")
+    if not match:
+        return ""
+    days = int(match.group(1)) * RELATIVE_UNITS[match.group(2).lower()]
+    return ((now or datetime.now(timezone.utc)) - timedelta(days=days)).isoformat()
+
+
+def _source_due(state, interval_hours):
+    """Vrai si le dernier passage de la source date d'au moins `interval_hours` (30 min de marge)."""
+    try:
+        last = datetime.fromisoformat(str(state.get("vu")))
+    except ValueError:
+        return True
+    return (datetime.now(timezone.utc) - last).total_seconds() >= interval_hours * 3600 - 1800
+
+
+def fetch_google_jobs(cfg):
+    """Offres de Google Jobs (Indeed, HelloWork, sites d'entreprises…) lues par l'API SerpApi."""
+    key = os.environ.get("SERPAPI_KEY", "").strip()
+    if not cfg.get("enabled", True):
+        return []
+    if not key:
+        print("Google Jobs ignoré : secret SERPAPI_KEY absent.")
+        return []
+    queries = [q for q in cfg.get("queries") or [] if q.get("enabled", True) and q.get("q") and query_collected(q)]
+    if not queries or not _source_due(GOOGLE_STATE, float(cfg.get("intervalleHeures", 3.5))):
+        print("Google Jobs : passage reporté (quota mensuel).")
+        return []
+    GOOGLE_STATE["vu"] = datetime.now(timezone.utc).isoformat()
+    offers = []
+    for _ in range(max(1, int(cfg.get("recherchesParPassage", 1)))):
+        index = int(GOOGLE_STATE.get("suite") or 0) % len(queries)
+        query = queries[index]
+        GOOGLE_STATE["suite"] = (index + 1) % len(queries)
+        params = {"engine": "google_jobs", "q": query["q"], "hl": "fr", "gl": "fr", "api_key": key}
+        data = api_json(f"{SERPAPI_URL}?{urlencode(params)}", f"Google Jobs [{query['q']}]")
+        jobs = data.get("jobs_results") or []
+        kept = 0
+        for job in jobs:
+            links = [o.get("link") for o in job.get("apply_options") or [] if o.get("link")]
+            url = links[0] if links else job.get("share_link") or ""
+            ext = job.get("detected_extensions") or {}
+            via = str(job.get("via") or "").replace("via ", "").strip()
+            offer = make_offer(
+                title=job.get("title") or "", company=job.get("company_name") or "",
+                location=job.get("location") or "",
+                text=f"{job.get('description') or ''}\nAnnonce trouvée sur Google Jobs{f' (via {via})' if via else ''}.",
+                url=url, date=relative_date(ext.get("posted_at") or ""), source="Google Jobs",
+            )
+            if offer:
+                offers.append(offer)
+                kept += 1
+        print(f"Google Jobs [{query['q']}] : {len(jobs)} offre(s) reçue(s), {kept} retenue(s).")
+        record_stats("Google Jobs", query["q"], len(jobs), len(jobs), kept, 1)
+    return offers
+
+
+def fetch_careerjet(cfg):
+    """Offres Careerjet / Optioncarrière (agrégateur) par l'API v4, triées par date."""
+    key = os.environ.get("CAREERJET_API_KEY", "").strip()
+    if not cfg.get("enabled", True):
+        return []
+    if not key:
+        print("Careerjet ignoré : secret CAREERJET_API_KEY absent.")
+        return []
+    # L'API demande l'adresse IP et le navigateur de l'utilisateur : ici, ceux de la collecte.
+    try:
+        with urlopen(Request("https://api.ipify.org", headers={"User-Agent": UA}), timeout=10) as response:
+            user_ip = response.read(64).decode().strip()
+    except (HTTPError, URLError, TimeoutError):
+        user_ip = "127.0.0.1"
+    auth = base64.b64encode(f"{key}:".encode()).decode()
+    offers = []
+    for query in cfg.get("queries") or []:
+        if not query.get("enabled", True) or not query.get("keywords") or not query_collected(query):
+            continue
+        label = f"{query['keywords']} · {query.get('location', 'Paris')}"
+        params = {
+            "locale_code": "fr_FR", "keywords": query["keywords"], "location": query.get("location", "Paris"),
+            "radius": int(query.get("radius", cfg.get("radius", 20))), "sort": "date",
+            "page_size": int(cfg.get("pageSize", 100)), "fragment_size": 400,
+            "user_ip": user_ip, "user_agent": UA,
+        }
+        req = Request(f"{CAREERJET_URL}?{urlencode(params)}",
+                      headers={"User-Agent": UA, "Accept": "application/json", "Authorization": f"Basic {auth}"})
+        try:
+            data = http_json(req, timeout=30)
+        except (HTTPError, URLError, TimeoutError, ValueError) as exc:
+            print(f"Careerjet [{label}] : erreur ({type(exc).__name__}), recherche suivante.")
+            continue
+        jobs = data.get("jobs") or []
+        kept = 0
+        for job in jobs:
+            offer = make_offer(
+                title=job.get("title") or "", company=job.get("company") or "",
+                location=job.get("locations") or "", text=job.get("description") or "",
+                url=job.get("url") or "", date=job.get("date") or "", source="Careerjet",
+            )
+            if offer:
+                offers.append(offer)
+                kept += 1
+        print(f"Careerjet [{label}] : {len(jobs)} offre(s) reçue(s) sur {data.get('hits', '?')}, {kept} retenue(s).")
+        record_stats("Careerjet", label, int(data.get("hits") or 0), len(jobs), kept, 1)
+        time.sleep(1)
+    return offers
+
+
 def child_text(node, names):
     for element in node.iter():
         tag = element.tag.rsplit("}", 1)[-1].lower()
@@ -2397,14 +2519,24 @@ def fetch_feed(feed):
 
     for node in nodes:
         title = child_text(node, {"title"})
+        # Choisir le service public : « APHP_2026-24745 - Agent logistique… » (référence de
+        # l'employeur en tête du titre) ; le département vient du flux (« location »).
+        ref = re.match(r"^([A-Z][A-Z0-9]*)_[A-Za-z0-9]+-\d+\s*-\s*", title)
+        if ref:
+            title = title[ref.end():]
         url = entry_link(node)
+        if feed.get("sansParametres"):
+            url = url.split("?")[0]
         summary = strip_html(
             child_text(node, {"description", "summary", "content", "encoded"})
         )
+        company = child_text(node, {"author", "creator", "company", "employer"})
+        if not company and ref:
+            company = (feed.get("employeurs") or {}).get(ref.group(1), ref.group(1))
         offer = make_offer(
             title=title,
-            company=child_text(node, {"author", "creator", "company", "employer"}),
-            location="",
+            company=company or feed.get("company", ""),
+            location=feed.get("location", ""),
             text=summary,
             url=url,
             date=child_text(node, {"pubdate", "published", "updated", "date", "issued"}),
@@ -2630,7 +2762,9 @@ def main():
     JOOBLE_STATE["suite"] = previous_jooble_suite()
     JOOBLE_STATE["rendement"] = previous_jooble_yield()
     try:
-        ADZUNA_STATE.update(json.loads(STATS_FILE.read_text(encoding="utf-8")).get("adzuna") or {})
+        previous_stats = json.loads(STATS_FILE.read_text(encoding="utf-8"))
+        ADZUNA_STATE.update(previous_stats.get("adzuna") or {})
+        GOOGLE_STATE.update(previous_stats.get("googleJobs") or {})
     except (OSError, ValueError, AttributeError, TypeError):
         pass
     if not api_key:
@@ -2714,6 +2848,16 @@ def main():
             errors.append(
                 {"source": feed.get("name", "Flux RSS"), "error": type(exc).__name__}
             )
+
+    # Google Jobs (SerpApi) et Careerjet : actifs dès que leur clé est dans les secrets GitHub.
+    for config_key, source_name, fetcher in (
+        ("googleJobs", "Google Jobs", fetch_google_jobs),
+        ("careerjet", "Careerjet", fetch_careerjet),
+    ):
+        try:
+            fresh.extend(fetcher(config.get(config_key) or {}))
+        except Exception as exc:
+            errors.append({"source": source_name, "error": type(exc).__name__})
 
     # Fusion : déduplication par URL nettoyée puis par contenu ; les statuts
     # et dates de candidature existants sont toujours conservés.
@@ -2848,6 +2992,7 @@ def write_stats(offers, new_count, removed_by_rule, now):
         "joobleSuite": JOOBLE_STATE["suite"],  # reprise des recherches Jooble à la collecte suivante
         "joobleRendement": JOOBLE_STATE["rendement"],
         "adzuna": ADZUNA_STATE,  # dernier passage et reprise de la rotation
+        "googleJobs": GOOGLE_STATE,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

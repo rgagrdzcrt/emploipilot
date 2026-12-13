@@ -36,6 +36,9 @@ jobs:
           WORKOPIA_CLIENT_ID: ${{ secrets.WORKOPIA_CLIENT_ID }}
           WORKOPIA_REFRESH_TOKEN: ${{ secrets.WORKOPIA_REFRESH_TOKEN }}
           PRIM_API_KEY: ${{ secrets.PRIM_API_KEY }}
+          # Google Jobs (SerpApi) et Careerjet : facultatifs, ignorés sans secret.
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          CAREERJET_API_KEY: ${{ secrets.CAREERJET_API_KEY }}
           # Alertes e-mail HelloWork / Meteojob / Indeed / LinkedIn : mêmes secrets Gmail (lecture seule).
           GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
           GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}

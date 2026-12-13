@@ -9,7 +9,181 @@
   ],
   "categoriesEnPause": ["rayon", "vente", "restauration", "tri", "encadrement"],
   "_notePause": "Zia a un emploi (12/12/2026) : rayon, vente et restauration ne sont plus collectés. Ryan ne cherche que du stock et de la logistique (12/12/2026) : tri et encadrement aussi en pause. Les annonces déjà reçues restent jusqu'à la purge habituelle. Pour reprendre un métier, le retirer de cette liste.",
-  "feeds": [],
+  "feeds": [
+    {
+      "name": "Service public",
+      "enabled": true,
+      "url": "https://place-ep-recrute.talent-soft.com/handlers/offerRss.ashx?LCID=1036&Rss_JobFamily=3520&Rss_JobDepartment=284",
+      "location": "Paris (75)",
+      "sansParametres": true,
+      "employeurs": {
+        "APHP": "AP-HP",
+        "MEF": "Ministères économiques et financiers",
+        "MINARM": "Ministère des Armées",
+        "MI": "Ministère de l'Intérieur",
+          "MINT": "Ministère de l'Intérieur",
+        "MENJ": "Éducation nationale",
+        "MJ": "Ministère de la Justice"
+      },
+      "_note": "Choisir le service public (13/12/2026) : flux RSS officiels de la filière « Interventions techniques et logistiques » (AP-HP, ministères, collectivités), un par département visible sur RGRD. 20 offres les plus récentes par flux, triées ensuite par métier comme les autres sources."
+    },
+    {
+      "name": "Service public",
+      "enabled": true,
+      "url": "https://place-ep-recrute.talent-soft.com/handlers/offerRss.ashx?LCID=1036&Rss_JobFamily=3520&Rss_JobDepartment=286",
+      "location": "Seine-Saint-Denis (93)",
+      "sansParametres": true,
+      "employeurs": {
+        "APHP": "AP-HP",
+        "MEF": "Ministères économiques et financiers",
+        "MINARM": "Ministère des Armées",
+        "MI": "Ministère de l'Intérieur",
+          "MINT": "Ministère de l'Intérieur",
+        "MENJ": "Éducation nationale",
+        "MJ": "Ministère de la Justice"
+      }
+    },
+    {
+      "name": "Service public",
+      "enabled": true,
+      "url": "https://place-ep-recrute.talent-soft.com/handlers/offerRss.ashx?LCID=1036&Rss_JobFamily=3520&Rss_JobDepartment=287",
+      "location": "Val-de-Marne (94)",
+      "sansParametres": true,
+      "employeurs": {
+        "APHP": "AP-HP",
+        "MEF": "Ministères économiques et financiers",
+        "MINARM": "Ministère des Armées",
+        "MI": "Ministère de l'Intérieur",
+          "MINT": "Ministère de l'Intérieur",
+        "MENJ": "Éducation nationale",
+        "MJ": "Ministère de la Justice"
+      }
+    }
+  ],
+  "googleJobs": {
+    "enabled": true,
+    "_note": "Google Jobs par SerpApi (13/12/2026) : inactif tant que le secret SERPAPI_KEY n'est pas ajouté dans GitHub (compte gratuit sur serpapi.com, 250 recherches par mois). Une recherche par passage, au plus toutes les 3 h 30, à tour de rôle.",
+    "intervalleHeures": 3.5,
+    "recherchesParPassage": 1,
+    "queries": [
+      {
+        "q": "stockiste Paris",
+        "category": "stock"
+      },
+      {
+        "q": "magasinier Seine-Saint-Denis",
+        "category": "stock"
+      },
+      {
+        "q": "gestionnaire de stock Paris",
+        "category": "stock"
+      },
+      {
+        "q": "employé de réserve Paris",
+        "category": "stock"
+      },
+      {
+        "q": "agent logistique Seine-Saint-Denis",
+        "category": "stock"
+      },
+      {
+        "q": "stockiste Seine-Saint-Denis",
+        "category": "stock"
+      },
+      {
+        "q": "logisticien Paris",
+        "category": "stock"
+      },
+      {
+        "q": "magasinier Paris",
+        "category": "stock"
+      },
+      {
+        "q": "agent de stock Paris",
+        "category": "stock"
+      },
+      {
+        "q": "responsable logistique Paris",
+        "category": "stock"
+      },
+      {
+        "q": "coordinateur logistique Paris",
+        "category": "stock"
+      },
+      {
+        "q": "magasinier Val-de-Marne",
+        "category": "stock"
+      }
+    ]
+  },
+  "careerjet": {
+    "enabled": true,
+    "_note": "Careerjet / Optioncarrière, API v4 (13/12/2026) : inactif tant que le secret CAREERJET_API_KEY n'est pas ajouté dans GitHub (compte éditeur gratuit sur careerjet.fr/partners). Offres des 100 plus récentes par recherche, rayon de 20 km.",
+    "radius": 20,
+    "pageSize": 100,
+    "queries": [
+      {
+        "keywords": "stockiste",
+        "location": "Paris",
+        "category": "stock"
+      },
+      {
+        "keywords": "stockiste",
+        "location": "Seine-Saint-Denis",
+        "category": "stock"
+      },
+      {
+        "keywords": "magasinier",
+        "location": "Seine-Saint-Denis",
+        "category": "stock"
+      },
+      {
+        "keywords": "magasinier",
+        "location": "Paris",
+        "category": "stock"
+      },
+      {
+        "keywords": "gestionnaire de stock",
+        "location": "Paris",
+        "category": "stock"
+      },
+      {
+        "keywords": "agent de stock",
+        "location": "Paris",
+        "category": "stock"
+      },
+      {
+        "keywords": "employé de réserve",
+        "location": "Paris",
+        "category": "stock"
+      },
+      {
+        "keywords": "agent logistique",
+        "location": "Seine-Saint-Denis",
+        "category": "stock"
+      },
+      {
+        "keywords": "logisticien",
+        "location": "Paris",
+        "category": "stock"
+      },
+      {
+        "keywords": "responsable logistique",
+        "location": "Paris",
+        "category": "stock"
+      },
+      {
+        "keywords": "coordinateur logistique",
+        "location": "Paris",
+        "category": "stock"
+      },
+      {
+        "keywords": "magasinier",
+        "location": "Val-de-Marne",
+        "category": "stock"
+      }
+    ]
+  },
   "profilRecherche": {
     "enabled": true,
     "_note": "Recherche RGRD pilotée par le CV (26/11/2026) : collect.py en génère les recherches Jooble, « poste · lieu » pour chaque poste et chaque lieu, puis celles des secteurs. Cœur de cible choisi par Ryan : stockiste, agent de stock, coordinateur stock, responsable logistique dans la santé, logisticiens ; grande distribution masquée sur le site. Préparation de commandes et logistique aéroport retirées le 27/11/2026 (offres sans intérêt pour Ryan) : plus collectées (« categories »). Ajoutés le même jour d'après le CV : économe, technicien logistique dans la santé, matériel médical (PSAD), logistique et approvisionnement (règle de collect.py). Les recherches sans offre nouvelle sont mises en pause d'elles-mêmes (joobleRendement).",

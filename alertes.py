@@ -28,7 +28,8 @@ from datetime import datetime, timezone
 from urllib.parse import unquote
 
 SOURCES = {
-    "HelloWork": "from:notification@emails.hellowork.com",
+    # « alerte@ » : alertes créées par Ryan (« Stock »…), lues depuis le 13/12/2026 ; même mise en page.
+    "HelloWork": "from:(notification@emails.hellowork.com OR alerte@emails.hellowork.com OR emploi@emails.hellowork.com)",
     "Meteojob": "from:ne-pas-repondre@meteojob.com subject:(recrute OR offres)",
     # Alertes Indeed et LinkedIn (26/11/2026), lues par parse_job_cards. Les confirmations de
     # candidature et les suivis (« consultée », « viewed ») ne sont pas des alertes.
@@ -48,7 +49,7 @@ SOURCES = {
 # écrits dans le gist secret de synchronisation pour vérifier la lecture de leur format.
 SAMPLE_FILE = "zcrt-alertes-echantillons.json"
 SAMPLES_PER_SOURCE = 2
-MAX_MAILS = 40  # par source et par collecte
+MAX_MAILS = 60  # par source et par collecte
 
 DEPT_RE = re.compile(r"^(?P<ville>.+?)\s*[-–(]\s*(?P<dept>\d{2}|2[AB])\)?(?:\s*-\s*.+)?$")
 CONTRACTS = ("CDI", "CDD", "Intérim", "Interim", "Alternance", "Stage", "Freelance", "Indépendant", "Saisonnier")

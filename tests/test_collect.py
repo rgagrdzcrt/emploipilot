@@ -200,6 +200,39 @@ class Pause(unittest.TestCase):
             self.assertFalse(collect.query_collected({"category": "vente"}))
             self.assertFalse(collect.query_collected({"category": "aeroport"}))
 
+    def test_date_relative_google(self):
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 13, 12, tzinfo=timezone.utc)
+        self.assertTrue(collect.relative_date("il y a 3 jours", now).startswith("2026-12-10"))
+        self.assertTrue(collect.relative_date("5 hours ago", now).startswith("2026-12-13T07"))
+        self.assertEqual(collect.relative_date("", now), "")
+
+    def test_sans_cle_google_et_careerjet_ignores(self):
+        with mock.patch.dict(collect.os.environ, {"SERPAPI_KEY": "", "CAREERJET_API_KEY": ""}):
+            self.assertEqual(collect.fetch_google_jobs({"queries": [{"q": "stockiste Paris"}]}), [])
+            self.assertEqual(collect.fetch_careerjet({"queries": [{"keywords": "stockiste"}]}), [])
+
+    def test_flux_service_public(self):
+        rss = (b'<?xml version="1.0"?><rss><channel><item><title>MINT_BS094GNC-125500 - Magasinier / '
+               b'Magasini\xc3\xa8re</title><link>https://choisirleservicepublic.gouv.fr/offre-emploi/X/?tracking=1'
+               b'</link><description>Gestion du stock</description><pubDate>Sun, 13 Dec 2026 04:16:54 Z</pubDate>'
+               b'</item></channel></rss>')
+
+        class Resp:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self, n): return rss
+
+        feed = {"url": "https://ex.fr/rss", "location": "Val-de-Marne (94)", "sansParametres": True,
+                "employeurs": {"MINT": "Ministère de l'Intérieur"}, "name": "Service public"}
+        with mock.patch.object(collect, "urlopen", lambda *a, **k: Resp()):
+            offers = collect.fetch_feed(feed)
+        self.assertEqual(len(offers), 1)
+        self.assertEqual(offers[0]["title"], "Magasinier / Magasinière")
+        self.assertEqual(offers[0]["company"], "Ministère de l'Intérieur")
+        self.assertEqual(offers[0]["dept"], "94")
+        self.assertEqual(offers[0]["url"], "https://choisirleservicepublic.gouv.fr/offre-emploi/X/")
+
     def test_adzuna_une_collecte_sur_deux(self):
         from datetime import datetime, timedelta, timezone
         recent = (datetime.now(timezone.utc) - timedelta(hours=3)).isoformat()
