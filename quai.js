@@ -20,7 +20,7 @@ function quaiTitle(t) {
 function quaiFit(score) {
   const lvl = score >= 60 ? ' hi' : score < 30 ? ' lo' : '';
   return `<span class="q-fit${lvl}" title="Adéquation avec ton CV : ${score} sur 100"><span class="q-fit-l">CV</span>`
-    + `<span class="q-bar" style="--p:${Math.floor(score / 10) * 10}%"></span><b>${score}</b></span>`;
+    + `<span class="q-bar" style="--p:${Math.max(0, Math.min(100, score))}%"></span><b>${score}</b></span>`;
 }
 
 const QUAI_GROUPS = { coeur: '★ Cœur de cible', bon: 'Bonnes pistes', repli: 'Repli' };

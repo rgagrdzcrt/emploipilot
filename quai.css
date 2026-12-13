@@ -708,19 +708,24 @@ td { padding: 12px 16px; font-size: 14px; }
   --label: 600 14px/18px var(--sans);
 }
 :root[data-theme="dark"] {
-  --bg: #15120f; --surface: #1f1b17; --surface-2: #25201b; --surface-3: #2f2922;
-  --ink: #f7f0e8; --ink-2: #ddd2c6; --muted: #a89c8f; --faint: #7b7064;
-  --line: #322b24; --line-strong: #453c33;
-  --brand: #a99bff; --signal: #ff8b5e; --signal-soft: #3a2218;
-  --violet: #a99bff; --violet-soft: #29243f; --coral-soft: #3a2218; --green-soft: #1a3324; --blue-soft: #1c2840; --amber-soft: #3a2f14;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .35), 0 4px 14px rgba(0, 0, 0, .25);
-  --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 28px rgba(0, 0, 0, .35);
+  /* Noir neutre (13/12/2026, 2e passe : le brun ne plaisait pas). */
+  --bg: #0a0a0b; --surface: #141416; --surface-2: #19191c; --surface-3: #232327;
+  --ink: #f4f4f5; --ink-2: #d4d4d8; --muted: #a1a1aa; --faint: #71717a;
+  --line: #26262b; --line-strong: #38383f;
+  --brand: #a99bff; --signal: #ff8b5e; --signal-soft: #2a1a14; --signal-text: #ffb08f;
+  --violet: #a99bff; --violet-soft: #1f1c33; --coral-soft: #2a1a14; --green-soft: #132a1c; --blue-soft: #16213a; --amber-soft: #2a2310;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .5), 0 4px 14px rgba(0, 0, 0, .35);
+  --shadow: 0 1px 2px rgba(0, 0, 0, .55), 0 10px 28px rgba(0, 0, 0, .45);
 }
 body {
   background:
     radial-gradient(900px 420px at 0% -10%, color-mix(in srgb, var(--signal) 13%, transparent), transparent 65%),
     radial-gradient(800px 420px at 100% -5%, color-mix(in srgb, var(--violet) 11%, transparent), transparent 60%),
     var(--bg);
+  background-attachment: fixed;
+}
+:root[data-theme="dark"] body {
+  background: radial-gradient(900px 420px at 100% -5%, color-mix(in srgb, var(--violet) 9%, transparent), transparent 60%), var(--bg);
   background-attachment: fixed;
 }
 .top h1 { font: 800 32px/1.12 var(--display); font-stretch: normal; letter-spacing: -.02em; }
@@ -803,3 +808,81 @@ input[type="checkbox"] { accent-color: var(--violet); }
   #dashboard > .pilot-bar > * { flex-shrink: 0; }
 }
 .pilot-bar .q-days { grid-column: 1 / -1; }
+
+/* Sombre : cartes noires sans teinte (les couleurs restent sur les pastilles et les boutons). */
+:root[data-theme="dark"] #triageBtn, :root[data-theme="dark"] #triageBtn:hover, :root[data-theme="dark"] #queueBtn, :root[data-theme="dark"] #queueBtn:hover, :root[data-theme="dark"] .goal { background: var(--surface); }
+
+/* ---------- Offres repérées (13/12/2026, 2e passe) : cartes plus vivantes ----------
+   Fini les étiquettes carrées en majuscules, les logos gris, la jauge en cases et le talon perforé :
+   pastilles arrondies et colorées, logo teinté, liseré par niveau, jauge pleine, pied de carte net. */
+.jobs { gap: 14px; }
+.job.q-card { position: relative; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.job.q-card::before { content: ""; display: block; position: absolute; left: 0; top: 18px; width: 4px; height: 44px; border-radius: 0 4px 4px 0; background: transparent; }
+.job.q-card.q-coeur::before { background: linear-gradient(180deg, #ffb15c, var(--signal)); }
+.job.q-card.q-bon::before { background: linear-gradient(180deg, #c4b8ff, var(--violet)); }
+.job.q-card.q-repli::before { background: var(--line-strong); }
+.q-card .job-main { gap: 12px; padding: 18px 20px 16px 22px; }
+.job.q-card h3 { font: 700 19px/1.3 var(--display); letter-spacing: -.01em; }
+
+/* Pastilles : arrondies, en phrase, couleur douce */
+.pill, .pill.tier-coeur, .pill.tier-repli, .badge-new, :root[data-theme="dark"] .badge-new,
+.contract, .c-cdi, .c-cdd, .c-interim, .c-verifier, .q-sector.key {
+  display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 11px; border: 0; border-radius: 999px;
+  box-shadow: none; font: 600 13px/1 var(--sans); letter-spacing: 0; text-transform: none;
+}
+.pill { background: var(--surface-3); color: var(--ink-2); }
+.pill.tier-coeur { background: var(--coral-soft); color: var(--signal-text); }
+.pill.tier-repli { background: var(--surface-3); color: var(--muted); }
+.badge-new, :root[data-theme="dark"] .badge-new { background: var(--green-soft); color: var(--ok); }
+.badge-new::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.c-cdi { background: var(--green-soft); color: var(--ok); }
+.c-cdd { background: var(--blue-soft); color: var(--talk); }
+.c-interim { background: var(--violet-soft); color: var(--violet); }
+.c-verifier { border: 1px dashed var(--line-strong); background: none; color: var(--muted); }
+.q-sector.key { background: var(--violet-soft); color: var(--violet); }
+.q-top .m-date { padding: 0 2px; }
+
+/* Logo : initiales sur une couleur propre à l'entreprise (--h, ui.js) */
+.job-logo, :root[data-theme="dark"] .job-logo {
+  width: 44px; height: 44px; border-radius: 14px; box-shadow: none;
+  background: hsl(var(--h, 255) 80% 94%); color: hsl(var(--h, 255) 45% 36%); font: 750 14px/1 var(--display); font-stretch: normal;
+}
+:root[data-theme="dark"] .job-logo { background: hsl(var(--h, 255) 30% 18%); color: hsl(var(--h, 255) 80% 80%); }
+.job-logo.has-logo, :root[data-theme="dark"] .job-logo.has-logo { background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+.q-co-t b { font-size: 15px; font-weight: 650; }
+
+/* Lieu et trajet : petites puces */
+.q-card .job-meta { gap: 8px; }
+.q-card .job-meta > span:not(.contract):not(.pill):not(.hidden-why) { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 999px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line); }
+.q-card .job-meta .travel { color: var(--ink); }
+
+/* Pied de carte : net, sans perforation */
+.q-card .job-side { margin: 0; padding: 12px 18px 12px 22px; border-top: 1px solid var(--line); border-radius: 0 0 calc(var(--radius-lg) - 1px) calc(var(--radius-lg) - 1px); background: var(--surface-2); }
+.q-card .job-side::before, .q-card .job-side::after { display: none; }
+.q-card .job-side .status-select { border-radius: 999px; padding-left: 14px; background-color: var(--surface); }
+.q-card .prep-main { min-height: 40px; padding: 0 18px; border-radius: 999px; background: linear-gradient(135deg, var(--violet), color-mix(in srgb, var(--violet) 72%, #000)); color: #fff; box-shadow: 0 4px 12px color-mix(in srgb, var(--violet) 28%, transparent); }
+.q-card .prep-main:hover { background: linear-gradient(135deg, var(--violet), color-mix(in srgb, var(--violet) 72%, #000)); filter: brightness(1.08); }
+:root[data-theme="dark"] .q-card .prep-main { color: #0a0a0b; }
+.q-repli .prep-main, :root[data-theme="dark"] .q-repli .prep-main { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-strong); filter: none; }
+
+/* Adéquation au CV : jauge pleine et arrondie */
+.q-fit-l { color: var(--muted); font: 600 13px/1 var(--sans); }
+.q-bar, :root[data-theme="dark"] .q-bar { width: 72px; height: 8px; border-radius: 99px; background: linear-gradient(90deg, #c4b8ff, var(--violet)) 0 0 / var(--p, 0%) 100% no-repeat, var(--surface-3); }
+.q-fit.hi .q-bar, :root[data-theme="dark"] .q-fit.hi .q-bar { background: linear-gradient(90deg, #ffb15c, var(--signal)) 0 0 / var(--p, 0%) 100% no-repeat, var(--surface-3); }
+.q-fit.lo .q-bar, :root[data-theme="dark"] .q-fit.lo .q-bar { background: linear-gradient(90deg, var(--faint), var(--faint)) 0 0 / var(--p, 0%) 100% no-repeat, var(--surface-3); }
+.q-fit b { min-width: 36px; padding: 4px 8px; border-radius: 99px; background: var(--surface-3); box-shadow: none; color: var(--ink); font: 700 13px/16px var(--sans); }
+.q-fit.hi b { background: var(--coral-soft); color: var(--signal-text); }
+
+/* Titres de section : en phrase, compteur en pastille */
+.q-grp { padding: 18px 2px 2px; color: var(--ink); font: 700 17px/1.2 var(--display); letter-spacing: -.01em; text-transform: none; }
+.q-grp b { padding: 3px 9px; border-radius: 99px; background: var(--surface-3); color: var(--ink-2); font: 650 13px/16px var(--sans); }
+.q-grp::after { background: linear-gradient(90deg, var(--line-strong), transparent); }
+.q-grp-coeur b { background: var(--coral-soft); color: var(--signal-text); }
+@media (max-width: 640px) {
+  /* Pied de carte étroit : la jauge laisse place au statut ; le score reste en pastille « CV 75 ». */
+  .q-card .job-side { padding: 12px 14px 12px 18px; }
+  .q-card .q-bar { display: none; }
+  .q-fit b::before { content: "CV "; font-weight: 600; opacity: .75; }
+  .q-card .job-side .status-select { flex: 1 1 120px; }
+  .q-card .prep-main { padding: 0 14px; }
+}
