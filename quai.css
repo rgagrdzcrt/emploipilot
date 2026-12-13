@@ -886,3 +886,25 @@ input[type="checkbox"] { accent-color: var(--violet); }
   .q-card .job-side .status-select { flex: 1 1 120px; }
   .q-card .prep-main { padding: 0 14px; }
 }
+
+/* ---------- Points clés de l'annonce (13/12/2026) : puces + surlignage, texte d'origine intact ---------- */
+.q-facts { display: flex; flex-wrap: wrap; gap: 6px; }
+.q-fact { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; height: 28px; padding: 0 11px; overflow: hidden; border-radius: 999px; font: 650 13px/1 var(--sans); white-space: nowrap; text-overflow: ellipsis; }
+.q-fact .ic { flex: none; width: 15px; height: 15px; }
+.q-fact-pay { background: var(--green-soft); color: var(--ok); }
+.q-fact-hours { background: var(--blue-soft); color: var(--talk); }
+.q-fact-start { background: var(--coral-soft); color: var(--signal-text); }
+.q-fact-exp { background: var(--violet-soft); color: var(--violet); }
+.q-fact-req { background: var(--amber-soft); color: var(--wait); }
+.q-fact-perk { background: var(--surface-3); color: var(--ink-2); }
+.q-card .job-main > p .q-full { display: none; }
+.q-card .job-main > p.open .q-full { display: inline; }
+.q-card .job-main > p.open .q-ex { display: none; }
+.q-card .job-main > p b { color: var(--ink); font-weight: 650; }
+.q-hl { padding: 0 3px; border-radius: 5px; color: var(--ink); font-weight: 650; }
+.q-hl-pay { background: color-mix(in srgb, var(--ok) 16%, transparent); }
+.q-hl-hours { background: color-mix(in srgb, var(--talk) 14%, transparent); }
+.q-hl-start { background: color-mix(in srgb, var(--signal) 18%, transparent); }
+.q-hl-exp { background: color-mix(in srgb, var(--violet) 16%, transparent); }
+.q-hl-req { background: color-mix(in srgb, var(--wait) 18%, transparent); }
+.q-hl-perk { background: var(--surface-3); }

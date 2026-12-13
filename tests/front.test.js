@@ -476,3 +476,22 @@ test('historique des jours : candidatures par date d’envoi, du plus ancien à 
   assert.deepStrictEqual(days.map(d => d.count), [0, 0, 0, 0, 0, 1, 2]);
   assert.deepStrictEqual(days.map(d => d.ago), [7, 6, 5, 4, 3, 2, 1]);
 });
+
+test('titres courts et points clés de l’annonce (quai.js)', () => {
+  const p = read('pilot.js'), q = read('quai.js');
+  const cut = (src, a, b) => { const i = src.indexOf(a), j = src.indexOf(b, i + a.length); assert.ok(i >= 0 && j > i, a); return src.slice(i, j); };
+  const code = 'const deptOf = () => "";' + cut(p, 'const JOB_WORD_RE', '\n') + '\n' + cut(p, 'function cleanTitle', '\nfunction ')
+    + cut(q, 'const QT_NOISE', '/* ---------- Points clés') + cut(q, 'const QK_FACTS', '/** Puces') + '\nreturn { quaiTitle, quaiFacts };';
+  const { quaiTitle, quaiFacts } = new Function(code)();
+  assert.strictEqual(quaiTitle('CDD 2MOIS - STOCKISTE (H/F) - GALERIES LAFAYETTE PARIS'), 'Stockiste');
+  assert.strictEqual(quaiTitle('Magasinier / Magasinière en pièces aéronautiques (H/F)'), 'Magasinier en pièces aéronautiques');
+  assert.strictEqual(quaiTitle('Agent logistique au sein de la Direction des Grands Evenements et Partenariats (F/H) - EC22135'), 'Agent logistique');
+  assert.strictEqual(quaiTitle('WeFix - Chargé / Chargée d\'organisation logistique (H/F)', 'WeFix'), 'Chargé d\'organisation logistique');
+  assert.strictEqual(quaiTitle('Stockiste H/F à Paris Galeries Lafayette du 17/08 au 21/08'), 'Stockiste');
+  assert.strictEqual(quaiTitle('Coordinateur logistique anesthésie Pitié Salpêtrière F/H'), 'Coordinateur logistique anesthésie Pitié Salpêtrière');
+  const text = 'Rémunération : 12,31 EUR brut/heure. Horaires : de 7h15 à 15h45, 24h/24 sur le site. CACES R485 exigé. Apport personnel : 15 000 €.';
+  const facts = quaiFacts(text);
+  assert.deepStrictEqual(facts.map(f => f.k), ['pay', 'hours', 'req']);
+  assert.deepStrictEqual(facts.map(f => f.text), ['12,31 EUR brut/heure', 'de 7h15 à 15h45', 'CACES R485']);
+  facts.forEach(f => assert.strictEqual(text.slice(f.start, f.end).trim(), f.text)); // le texte d'origine n'est pas réécrit
+});

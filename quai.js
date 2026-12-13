@@ -11,9 +11,117 @@
 /* ---------- Gabarits appelés par app.js, ui.js et pilot.js ---------- */
 
 /** Titre affiché : sans « H/F », sans contrat en tête, sans majuscules partout (le titre exact reste en infobulle). */
-function quaiTitle(t) {
-  const s = cleanTitle(t).replace(/^(?:cdi|cdd|int[ée]rim|alternance|stage)\s*[-–:|]\s*/i, '').trim();
-  return s ? s.charAt(0).toUpperCase() + s.slice(1) : String(t || '');
+/* ---------- Titre court (13/12/2026) : seulement le métier ----------
+ * Retire le contrat, la durée, les dates, les références, le lieu, le nom de l'entreprise, les accroches
+ * (« Devenez… », « … au sein de… ») et les doublons masculin / féminin. Le titre complet reste en infobulle. */
+const QT_NOISE = [
+  /\([^()]*\b(?:cdi|cdd|int[ée]rim|alternance|stage|temps (?:plein|partiel)|mois|an)\b[^()]*\)/gi,
+  /\b(?:cdi|cdd|int[ée]rim|alternance|stage)(?:\s+(?:de\s+)?\d+\s*(?:mois|ans?|semaines?))?\b/gi,
+  /\b\d+\s*mois\b/gi,
+  /\b(?:avant|puis|vers)\s*$/gi,
+  /\b(?:temps\s+(?:plein|partiel)|full[- ]time|part[- ]time)\b/gi,
+  /\b(?:du|le|à partir du)\s+\d{1,2}\/\d{1,2}(?:\/\d{2,4})?(?:\s+au\s+\d{1,2}\/\d{1,2}(?:\/\d{2,4})?)?/gi,
+  /\b(?:r[ée]f(?:[ée]rence)?\.?)\s*:?\s*[\w-]*\d[\w-]*/gi,
+  /\b[A-Z]{1,4}\d{3,}\b/g,
+  /\s+(?:à|a)\s+[A-ZÉÎ][\w'’-]*(?:[\s-]+(?:[A-ZÉÎ][\w'’-]*|le|la|les|en|sur|sous|de|du|d'))*(?:\s+dans le \d{2})?(?=\s*(?:[-–|,(]|$))/g,
+  /\s+dans le \d{2}\b/gi,
+  /\(\s*\d{2,5}\s*\)/g,
+  /\b(?:paris|[iî]le[- ]de[- ]france|idf)\s*\d{0,2}\s*$/gi,
+  /\b(?:urgent|nous recrutons|on recrute|recrute)\b\s*!?/gi,
+];
+const QT_COMMON = /^(?:logisti|stock|gestion|approvision|responsable|coordinat|technici|entrep|[ée]quipe|magasin|r[ée]ception|exp[ée]di|mati[èe]re|premi[èe]re|produit|fini|flux|projet|adjoint|achat|op[ée]ration|charg|support|service|client|commande|transport|supply|chain|retail|luxe|composant|tissu|d[ée]veloppement|durable|entreposage|pi[èe]ce|rechange|automobile|r[ée]serv|polyvalent|fiabilit|optimisation|contr[ôo]l|assistant|agent|employ|op[ée]rateur|technique|communication|showroom|pharmaceut|activit|marchandise|accueil|p[ôo]le|secteur|manutention|pr[ée]parat|cariste|inventaire|reverse|junior|senior|commercial|chef|r[ée]f[ée]rent|maintenance|qualit|s[ée]curit|planning|ordonnanc|distribution|transit|fret|colis|tri\b|vente|rayon|caisse|h[ôo]te|conseill)/i;
+const QT_TAIL = /\s+(?:au sein (?:de|du|des|d')|pour (?:une?|le|la|les|l'|des|notre|nos|son|ses)\b|chez\b|dans le cadre\b|afin de\b|bas[ée]e? (?:à|a)\b|sur (?:le|la) site\b|site\b).*$/i;
+function quaiTitle(t, company) {
+  const full = cleanTitle(t);
+  let s = ' ' + full + ' ';
+  if (company && company.length > 2) {
+    const co = company.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    s = s.replace(new RegExp('(^|[\\s(\\-–|])' + co + '(?=[\\s)\\-–|,]|$)', 'gi'), '$1');
+  }
+  QT_NOISE.forEach(re => { s = s.replace(re, ' '); });
+  // Doublon masculin / féminin : « Magasinier / Magasinière » → « Magasinier ».
+  s = s.replace(/\b(([A-Za-zÀ-ÿ]{4})[A-Za-zÀ-ÿ]*)\s*\/\s*\2[A-Za-zÀ-ÿ]*\b/gi, '$1');
+  let parts = s.split(/\s+[-–|:]\s+|\s*\|\s*|\s+[-–]\s*$|^\s*[-–]\s+/)
+    .map(x => x.replace(/\(\s*\)/g, ' ').replace(/[\s,;:/–-]+$/g, '').replace(/^[)\s,;:/–-]+/g, '').replace(/\s{2,}/g, ' ').trim())
+    .map(x => ((x.match(/\(/g) || []).length > (x.match(/\)/g) || []).length ? x + ')' : x))
+    .filter(x => x && !/^(?:devenez|rejoignez|venez|postulez|h\/f|f\/h)\b/i.test(x));
+  // Segment de tête sans métier et très court (enseigne, « Specialist ») : écarté s'il y a mieux après.
+  while (parts.length > 1 && !JOB_WORD_RE.test(parts[0]) && parts[0].split(' ').length <= 2 && parts.slice(1).some(x => JOB_WORD_RE.test(x))) parts.shift();
+  parts = [parts[0], ...parts.slice(1).filter(x => JOB_WORD_RE.test(x))].filter(Boolean);
+  parts = parts.map(x => x.replace(QT_TAIL, '').trim()).filter(Boolean);
+  let out = parts[0] || '';
+  if (parts[1] && parts[1].length <= 32 && (out + parts[1]).length <= 50) out += ' · ' + parts[1];
+  // Majuscule À Chaque Mot → minuscules pour les mots courants du métier seulement (pas les noms propres).
+  out = out.split(' ').map((w, i) => (i && QT_COMMON.test(w) && /^[A-ZÀ-Ý][a-zà-ÿ'’()-]+$/.test(w) ? w.toLowerCase() : w)).join(' ');
+  if (out.length > 54) out = out.slice(0, 52).replace(/\s+\S*$/, '') + '…';
+  out = out.trim();
+  if (out.length < 3) out = full;
+  return out ? out.charAt(0).toUpperCase() + out.slice(1) : String(t || '');
+}
+
+/* ---------- Points clés de l'annonce (13/12/2026) ----------
+ * Le texte de l'annonce n'est jamais réécrit : on en relève le salaire, les horaires, la date de début,
+ * l'expérience et les permis, affichés en puces et surlignés dans le texte. */
+const QK_FACTS = [
+  { k: 'pay', icon: 'tag', re: /(?:\d{1,3}(?:[ \u00a0.]\d{3})+|\d+)(?:[,.]\d{1,2})?\s*(?:k\s*)?(?:€|euros?\b|eur\b)(?:\s*(?:brut|net)s?)?(?:\s*(?:\/|par|de l')\s*(?:h(?:eure)?|mois|an(?:n[ée]e)?)\b)?(?:\s*(?:brut|net)s?)?|\bsmic\b(?:\s*\+\s*\d+\s*%)?/gi,
+    skip: /(?:apport|capital|chiffre d.affaires|\bca\b|budget|financ|investiss)[^.]{0,30}$/i },
+  { k: 'hours', icon: 'clock', re: /\b(?:de\s+)?\d{1,2}\s?h(?:\d{2})?\s*(?:à|-|–)\s*\d{1,2}\s?h(?:\d{2})?(?![\w])|\b(?:[1-3]\d)(?:[,.]\d+)?\s?h(?:eures?)?\s?(?:\/|par)\s?semaine\b|\b(?:[1-3]\d)(?:[,.]\d+)?\s?h(?:eures?)?\s?hebdo(?:madaires?)?\b|\b3\d(?:[,.]\d+)?\s?h(?:eures?)?(?![\w/])|\btemps\s+(?:plein|partiel)\b|\bdu lundi au (?:vendredi|samedi|dimanche)\b|\b(?:horaires?|travail)\s+(?:de\s+)?(?:jour|journ[ée]e|nuit|matin)\b|\b(?:en\s+)?2\s?[x×]\s?8\b/gi },
+  { k: 'start', icon: 'calendar', re: /\bd[èe]s que possible\b|\b(?:poste\s+)?(?:à pourvoir\s+)?imm[ée]diatement\b|\b(?:démarrage|début|prise de poste|à partir du)\s*:?\s*(?:le\s+)?(?:\d{1,2}(?:er)?\s+[a-zéû]+|\d{1,2}\/\d{1,2}(?:\/\d{2,4})?|imm[ée]diat\w*|asap)/gi },
+  { k: 'exp', icon: 'user', re: /\b(?:\d+|un|une|deux|trois)\s*(?:à\s*\d+\s*)?ans?\s+(?:minimum\s+)?d.exp[ée]rience\b|\bpremi[èe]re\s+exp[ée]rience\b|\bd[ée]butant(?:\(e\)|e)?s?\s+accept[ée](?:\(e\)|e)?s?\b|\bsans\s+exp[ée]rience\b/gi },
+  { k: 'req', icon: 'check', re: /\bcaces\s*(?:r\s?\d{3})?(?:\s*(?:cat[ée]gorie\s*)?\d(?:\s*[,/et-]+\s*\d)*)?|\bpermis\s+[bc]\b/gi },
+  { k: 'perk', icon: 'zap', re: /\btickets?[- ]restaurants?\b|\b13(?:e|ème|eme)\s+mois\b|\bprimes?\s+(?:de\s+)?(?:fin d.ann[ée]e|vacances|transport|panier|annuelle|d.int[ée]ressement|sur objectifs)\b|\bmutuelle\b|\bremise\s+(?:du\s+)?personnel\b/gi },
+];
+
+/** Relevés dans le texte : [{k, icon, start, end, text}], sans chevauchement, dans l'ordre du texte. */
+function quaiFacts(text) {
+  const t = String(text || ''), found = [];
+  QK_FACTS.forEach(f => {
+    f.re.lastIndex = 0;
+    let m;
+    while ((m = f.re.exec(t))) {
+      if (!m[0].trim()) { f.re.lastIndex++; continue; }
+      if (f.skip && f.skip.test(t.slice(Math.max(0, m.index - 40), m.index))) continue;
+      found.push({ k: f.k, icon: f.icon, start: m.index, end: m.index + m[0].length, text: m[0].trim() });
+    }
+  });
+  found.sort((a, b) => a.start - b.start || b.end - a.end);
+  return found.filter((f, i) => !found.slice(0, i).some(g => f.start < g.end && g.start < f.end));
+}
+
+/** Puces : un relevé par type (le premier rencontré), quatre au plus. */
+function quaiFactChips(facts) {
+  const seen = new Set(), chips = [];
+  facts.forEach(f => {
+    if (seen.has(f.k) || chips.length >= 4) return;
+    seen.add(f.k);
+    const txt = f.text.replace(/\s*eur\b/i, ' €').replace(/\s*euros?\b/i, ' €').replace(/\s{2,}/g, ' ');
+    chips.push(`<span class="q-fact q-fact-${f.k}">${ic(f.icon)}${esc(txt.charAt(0).toUpperCase() + txt.slice(1))}</span>`);
+  });
+  return chips.length ? `<div class="q-facts">${chips.join('')}</div>` : '';
+}
+
+/** Texte de l'annonce, intact, avec les relevés surlignés et les intitulés (« Missions : ») en gras. */
+function quaiMarked(text, facts, from = 0) {
+  let out = '', at = from;
+  const plain = s => esc(s).replace(/((?:^|[.!?·•\-–]\s*|\s)(?:vos |tes |les |nos )?(?:missions?(?: principales)?|profil(?: recherché)?|horaires?|rémunération|salaire|avantages?|compétences?|qualités?|le poste|votre rôle|description du poste|lieu de travail|type de contrat|contrat)\s*:)/gi, '<b>$1</b>');
+  facts.filter(f => f.start >= from).forEach(f => {
+    out += plain(text.slice(at, f.start)) + `<mark class="q-hl q-hl-${f.k}">${esc(text.slice(f.start, f.end))}</mark>`;
+    at = f.end;
+  });
+  return out + plain(text.slice(at));
+}
+
+/** Description de la carte : replié, l'extrait part des missions quand l'annonce commence par la
+ * présentation de l'entreprise ; déplié (clic), le texte complet. Rien n'est réécrit. */
+function quaiDesc(o) {
+  const text = String(o.notes || '');
+  if (!text.trim()) return '<p>Pas de description.</p>';
+  const facts = quaiFacts(text);
+  const m = /(?:^|[.!?:·•]\s*|\s)((?:vos |tes |les |ses )?missions?\b|en tant que\b|le poste\b|votre r[ôo]le\b|vous (?:serez|aurez|assurez|êtes chargé))/i.exec(text);
+  const cut = m && m.index > 90 ? m.index + m[0].indexOf(m[1]) : 0;
+  const full = quaiMarked(text, facts);
+  const body = cut ? `<span class="q-ex">… ${quaiMarked(text, facts, cut).replace(/^\s+/, '')}</span><span class="q-full">${full}</span>` : full;
+  return quaiFactChips(facts) + `<p title="Cliquer pour lire la suite">${body}</p>`;
 }
 
 /** Adéquation au CV : jauge en dix cases et score sur 100. */
@@ -45,14 +153,14 @@ function quaiCard(o) {
   return `<article class="job q-card q-${tier}${nw ? ' is-new' : ''}" data-cat="${categoryOf(o)}" data-status="${esc(st)}"><div class="job-main">`
     + `<div class="q-top">${tierBadge(o)}${nw ? '<span class="badge-new">Nouveau</span>' : ''}${o.demo ? '<span class="pill">Exemple fictif</span>' : ''}`
     + `<span class="m-date${nw ? ' fresh' : ''}" title="${esc(when)}">${uiAge(o)}</span></div>`
-    + `<h3 title="${esc(o.title)}">${esc(quaiTitle(o.title))}</h3>`
+    + `<h3 title="${esc(o.title)}">${esc(quaiTitle(o.title, o.company))}</h3>`
     + `<div class="q-co">${uiLogo(o.company)}<div class="q-co-t"><b>${esc(o.company)}</b>`
     + (sec ? `<span class="q-sector${key ? ' key' : ''}">${key ? ic(sec === 'sante' ? 'health' : 'warehouse') : ''}${esc(sectorLabel(sec))}</span>` : '')
     + `</div></div><div class="job-meta"><span>${ic('pin')}${esc(o.location || 'Lieu non précisé')}</span>`
     + (travelLabel(o) ? `<span class="travel">${ic('route')}${esc(uiTravel(o))}</span>` : '')
     + uiContract(o.contract) + repeatBadge(o)
     + (why ? `<span class="hidden-why">${ic('eyeoff')}Masquée : ${esc(why)}</span>` : '')
-    + `</div><p>${esc(o.notes || 'Pas de description.')}</p>`
+    + `</div>${quaiDesc(o)}`
     + (adzuna ? '<div class="job-tags"><a class="source-credit" href="https://www.adzuna.fr/" target="_blank" rel="noopener">Adzuna</a></div>' : '')
     + `</div><div class="job-side">${quaiFit(score(o))}${uiStatusSelect(o)}`
     + `<button class="prep-main" onclick="prep('${o.id}')">Préparer${ic('arrow')}</button></div></article>`;
@@ -65,7 +173,7 @@ function quaiPilotHead(o, cat, total) {
     + `<span class="q-count">${label}${pilot.single ? '' : ` · ${n} / ${total}`}</span>${pilotCatPill(cat)}</div>`
     + (pilot.single ? '' : `<div class="q-progress" role="progressbar" aria-label="Avancement" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${n}"><i style="width:${Math.round(n / Math.max(1, total) * 100)}%"></i></div>`)
     + `<div class="q-tags">${tierBadge(o)}${sectorBadge(o)}${repeatBadge(o)}</div>`
-    + `<h2 title="${esc(o.title)}">${esc(quaiTitle(o.title))}</h2><div class="job-meta">${metaLine(o)}</div>`;
+    + `<h2 title="${esc(o.title)}">${esc(quaiTitle(o.title, o.company))}</h2><div class="job-meta">${metaLine(o)}</div>`;
 }
 
 /** Tri : Annuler et Ouvrir au-dessus ; Ignorer, Plus tard et À postuler sous le pouce. */
