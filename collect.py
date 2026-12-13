@@ -197,7 +197,8 @@ GARAGE_RE = re.compile(
 )
 # Autres métiers où « logistique » n'est qu'un à-côté du poste.
 STOCK_SIDE_RE = re.compile(
-    r"maintenance|sonorisation|services? g[eé]n[eé]raux|moyens g[eé]n[eé]raux|b[aâ]timent|r[eé]gie|[eé]v[eé]nementiel"
+    # « Agent polyvalent logistique / moyens généraux » gardé depuis le 13/12/2026 (choix de Ryan).
+    r"maintenance|sonorisation|b[aâ]timent|r[eé]gie|[eé]v[eé]nementiel"
     r"|administrati|commercial|boulanger"
     r"|cantine|restauration scolaire|[eé]lectricien|monteur|m[eé]canicien|plombier|soudeur|frigoriste|chauffagiste",
     re.I,
@@ -262,7 +263,9 @@ STOCK_EXCLUDE_RE = re.compile(
     r"\bsi\b|chef de projet|soutien logistique|\bsli\b|d[eé]fense|biomasse|chantier|usinage|sciage"
     r"|efficacit[eé] [eé]nerg|cadre sup|\bd['’ ]affaires\b|logisti\w*\s+et\s+[eé]v[eèé]nementiel|\brh\b"
     r"|area manager|supply chain manager|tracfin"
-    r"|(?:responsable|directeur|directrice|manager)\b.{0,25}(?:exploitation|plateforme|r[eé]gional|site\b)"
+    # Responsable d'exploitation gardé depuis le 13/12/2026 (choix de Ryan) ; directeur et manager restent écartés.
+    r"|(?:directeur|directrice|manager)\b.{0,25}(?:exploitation|plateforme|r[eé]gional|site\b)"
+    r"|responsable\b.{0,25}(?:plateforme|r[eé]gional|site\b)"
     r"|logistique r[eé]gional"
     r"|conseill|vend(?:eur|euse)|\bvente\b|caiss"  # stockiste / conseiller de vente : non voulu
     r"|plong(?:eur|euse)"  # « Plongeur magasinier » : plonge en restauration (26/11/2026)
@@ -393,6 +396,9 @@ STOCK_BIG_SITE_RE = re.compile(
 )
 STOCK_DOCK_RE = re.compile(r"\bquai\b|manutention", re.I)
 STOCK_KEEP_RE = re.compile(r"stock|magasini|r[eé]serv", re.I)
+# Responsable ou chef d'entrepôt, d'exploitation (logistique) : gardés depuis le 13/12/2026 (choix de Ryan,
+# pour viser 50 offres par jour) ; directeur, superviseur, secteur, site et plateforme restent écartés.
+STOCK_SITE_KEEP_RE = re.compile(r"(?:responsable|chef)\w*.{0,40}?(?:entrep[oô]t|exploitation)", re.I)
 # Revue de l'onglet Encadrement (21/11/2026) : ni responsable, directeur, gérant ou adjoint de
 # magasin, de boutique ou de point de vente (store manager, co-manager…) ; restent les chefs et
 # managers de rayon, de caisse, de secteur, de département ou d'univers.
@@ -415,14 +421,15 @@ def stock_review_reject(title, sante=False):
       agent de quai, manutention, sauf si le titre nomme le stock, la réserve ou le magasinier
       (« Stock Manager », « Superviseur stock » restent ; « Chef d'équipe logistique » aussi).
     """
-    if STOCK_DRIVE_RE.search(title):
-        return True
+    if STOCK_DRIVE_RE.search(title) and not re.search(r"magasini", title, re.I):
+        return True  # « Magasinier livreur » gardé depuis le 13/12/2026 ; « Chauffeur livreur » écarté
     if STOCK_OTHER_JOB_RE.search(title) and not re.search(r"stock|r[eé]serv", title, re.I):
         return True
     if (STOCK_TECH_RE.search(title) and not re.search(r"stock|r[eé]serv", title, re.I)
-            and not (sante and STOCK_TECH_KEEP_RE.search(title))):
+            and not STOCK_TECH_KEEP_RE.search(title)):  # « Technicien logistique » partout depuis le 13/12/2026
         return True
-    return bool((STOCK_BIG_SITE_RE.search(title) or STOCK_DOCK_RE.search(title)) and not STOCK_KEEP_RE.search(title))
+    big_site = STOCK_BIG_SITE_RE.search(title) and not STOCK_SITE_KEEP_RE.search(title)
+    return bool((big_site or STOCK_DOCK_RE.search(title)) and not STOCK_KEEP_RE.search(title))
 
 
 def stock_off_topic(title):

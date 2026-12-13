@@ -85,9 +85,10 @@ class Categories(unittest.TestCase):
         self.assertEqual(cat("Technicien supérieur hospitalier logistique", "GHU Paris"), "stock")
         self.assertEqual(cat("Technicien logistique", "ACME", "Paris", "Matériel médical livré aux établissements de santé."),
                          "stock")
-        self.assertIsNone(cat("Technicien logistique (H/F)", "ACME Industrie", "Saint-Denis", "Mutuelle santé."))
+        # 13/12/2026 : technicien logistique gardé partout (choix de Ryan) ; la maintenance reste écartée.
+        self.assertEqual(cat("Technicien logistique (H/F)", "ACME Industrie", "Saint-Denis", "Mutuelle santé."), "stock")
         self.assertIsNone(cat("Technicien de maintenance logistique", "Hôpital Avicenne"))
-        self.assertIsNone(cat("Technicien logistique"))
+        self.assertEqual(cat("Technicien logistique"), "stock")
         for title in ("Référent logistique et approvisionnement", "Coordinateur logistique et approvisionnements"):
             with self.subTest(title=title):
                 self.assertEqual(cat(title), "stock")
@@ -146,16 +147,20 @@ class Categories(unittest.TestCase):
 
     def test_revue_onglet_stock(self):
         # Écartées sans passer à un autre onglet (« Responsable de secteur » n'est pas un chef de rayon).
-        for title in ("Responsable de Secteur Logistique H/F", "Responsable entrepôt logistique (H/F)",
+        for title in ("Responsable de Secteur Logistique H/F", "Directeur d'entrepôt logistique (H/F)",
                       "Superviseur d'Opérations Logistiques et Entrepôt (H/F)", "Agent de quai H/F",
-                      "Agent de logistique et de manutention en grande distribution (H/F)", "MAGASINIER LIVREUR",
+                      "Agent de logistique et de manutention en grande distribution (H/F)", "Chauffeur livreur",
                       "DISPATCHER TRANSPORT ET LOGISTIQUE (H/F)", "Tech Lead Data | Logistique 2.0 | Paris",
-                      "Technicien logistique (H/F)", "Gestionnaire ADV et Flux Logistiques (H/F)"):
+                      "Gestionnaire ADV et Flux Logistiques (H/F)"):
             with self.subTest(title=title):
                 self.assertIsNone(self.cat(title))
         for title in ("Chef d'équipe logistique (H/F)", "Responsable logistique (H/F)", "Coordinateur logistique (H/F)",
                       "Stock Manager H/F", "SUPERVISEUR STOCK VALLÉE VILLAGE (F/H)", "Agent logistique (H/F)",
-                      "Magasinier manutentionnaire", "Responsable Adjoint Logistique F/H"):
+                      "Magasinier manutentionnaire", "Responsable Adjoint Logistique F/H",
+                      # 13/12/2026, choix de Ryan pour viser 50 offres par jour :
+                      "Responsable entrepôt logistique (H/F)", "Responsable d'exploitation logistique", "MAGASINIER LIVREUR",
+                      "Magasinier - chauffeur livreur", "Technicien logistique (H/F)",
+                      "Agent Polyvalent Logistique/Moyens Généraux"):
             with self.subTest(title=title):
                 self.assertEqual(self.cat(title), "stock")
 
@@ -166,7 +171,7 @@ class Categories(unittest.TestCase):
 
     def test_hors_sujet_et_trop_senior_ecartes(self):
         for title in ("CHEF DE PROJET SI - Domaine Logistique", "Logisticien biomasse F/H",
-                      "Responsable Soutien Logistique Intégré (SLI)", "Responsable d'exploitation logistique",
+                      "Responsable Soutien Logistique Intégré (SLI)", "Directeur d'exploitation logistique",
                       "Responsable plateforme logistique H/F", "Responsable Optimisation logistique H/F",
                       "Responsable logistique et évènementiel", "Assistant(e) rh/logistique (F/H)",
                       "ASSISTANT LOGISTIQUE, ACHATS (F/H)", "Responsable d'equipe logistique (H/F), Area Manager"):
@@ -604,7 +609,7 @@ class Refonte(unittest.TestCase):
 
     def test_faux_positifs_ecartes(self):
         for title in ("Responsable Stockage Energie / BESS C&I H/F", "Technico-Commercial - Aménagement & Stockage Industriel",
-                      "Plongeur Magasinier (H/F)", "Magasinier Plongeur (H/F)", "Agent Polyvalent Logistique/Moyens Généraux",
+                      "Plongeur Magasinier (H/F)", "Magasinier Plongeur (H/F)",
                       "Préparateur de commandes / livreur drive F/H", "Chauffeur Poids Lourd - Préparateur de Commandes",
                       "Extras Bagagistes"):
             with self.subTest(title=title):

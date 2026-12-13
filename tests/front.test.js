@@ -53,7 +53,7 @@ test('« À postuler » : offres non voulues retirées, les autres gardées', ()
   const cases = [
     ['Approvisionneur H/F', '', true], ['Magasinier approvisionneur', '', false],
     ['Magasinier cariste H/F', '', true], ['Stockiste / conseiller de vente', '', true],
-    ["Responsable d'exploitation logistique", '', true],
+    ["Responsable d'exploitation logistique", '', false], ["Directeur d'exploitation logistique", '', true],
     ['Préparateur de commandes', 'Vous êtes titulaire du CACES 1 et 3.', true],
     ['Préparateur de commandes', 'CACES 1 souhaité.', false],
     ['Gestionnaire de stock H/F', '', false], ['Assistant logistique', '', false],
@@ -84,7 +84,8 @@ test('« À postuler » : règles d’intitulé limitées aux métiers de la log
     ['Manager Drive (F/H) - Hypermarché', 'encadrement', '', true],
     // Stock : ni gros sites, quai, manutention ou livraison ; « Stock Manager », chef d'équipe et coordinateur restent.
     ['Responsable de Secteur Logistique H/F', 'stock', '', true], ['Chef d’équipe logistique', 'stock', '', false],
-    ['Agent de quai H/F', 'stock', '', true], ['Agent de quai H/F', 'tri', '', true], ['MAGASINIER LIVREUR', 'stock', '', true],
+    ['Agent de quai H/F', 'stock', '', true], ['Agent de quai H/F', 'tri', '', true], ['MAGASINIER LIVREUR', 'stock', '', false], ['Chauffeur livreur', 'stock', '', true],
+    ['Responsable entrepôt logistique', 'stock', '', false],
     ['Stock Manager H/F', 'stock', '', false], ['Coordinateur logistique', 'stock', '', false],
     ['Préparateur de commandes vendeur', 'stock', '', true],
     ['Agent de tri', 'tri', 'CACES 1 obligatoire.', true], ['Agent de tri', 'tri', '', true],
@@ -95,7 +96,7 @@ test('« À postuler » : règles d’intitulé limitées aux métiers de la log
   // 27/11/2026 : technicien logistique gardé dans la santé seulement ; logistique et approvisionnement gardé.
   const postuler = o => r.isPurged({ status: 'À postuler', category: 'stock', ...o });
   assert.strictEqual(postuler({ title: 'Technicien logistique', sector: 'sante' }), false);
-  assert.strictEqual(postuler({ title: 'Technicien logistique' }), true);
+  assert.strictEqual(postuler({ title: 'Technicien logistique' }), false); // partout depuis le 13/12/2026
   assert.strictEqual(postuler({ title: 'Technicien de maintenance', sector: 'sante' }), true);
   assert.strictEqual(postuler({ title: 'Référent logistique et approvisionnement' }), false);
 });
@@ -225,13 +226,13 @@ test('stockistes : 15 jours et jamais masqués par un type, sauf cariste et dire
   const t = new Function('norm', 'profile', 'ACTIVE_PROFILE', 'parseDate', 'offerDate', 'deptOf', 'categoryOf',
     src.slice(a, b) + '\nfunction hiddenTypes() { return DEFAULT_HIDDEN_TYPES; }\nreturn { maxAgeDays, hidingType, tooOld, zoneHides };')(
     s => String(s || '').toLowerCase(), {}, { zones: ryan.zones }, s => (s ? new Date(s) : null), o => o.date, o => o.dept, o => o.category);
-  // Zones de Ryan (12/12/2026) : 75, 93 et 94 ; 92, 77 et 95 masqués, stockistes compris.
-  assert.deepStrictEqual([...ryan.zones.hidden], ['92', '77', '95']);
-  assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '77', category: 'stock' }), true);
-  assert.strictEqual(t.zoneHides({ title: 'Stockiste H/F', dept: '92', category: 'stock' }), true);
+  // Zones de Ryan : 92, 77 et 95 masqués le 12/12/2026, de nouveau affichés le 13/12/2026.
+  assert.deepStrictEqual([...ryan.zones.hidden], []);
+  assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '77', category: 'stock' }), false);
+  assert.strictEqual(t.zoneHides({ title: 'Stockiste H/F', dept: '92', category: 'stock' }), false);
   assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '75', category: 'stock' }), false);
   assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '93', category: 'stock' }), false);
-  assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '95', category: 'stock' }), true);
+  assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '95', category: 'stock' }), false);
   assert.strictEqual(t.zoneHides({ title: 'Magasinier Orly', dept: '94', category: 'stock' }), false);
   const daysAgo = n => new Date(Date.now() - n * 864e5).toISOString();
   assert.strictEqual(t.maxAgeDays({ title: 'Stockiste H/F' }), 15);

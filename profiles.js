@@ -106,13 +106,13 @@ const ZCRT_PROFILES = {
     // Remise à zéro des candidatures (19/11/2026) : celles envoyées avant le 12/11 (statut envoyée,
     // à relancer ou refus) sont supprimées partout (pilot.js, isPurged). Les entretiens restent.
     purgeSentBefore: Date.UTC(2026, 10, 12),
-    // Zones (12/12/2026) : 75, 93 et 94 seulement. Le 92, le 77 et le 95 sont masqués, stockistes
-    // compris (pilot.js, zoneHides). Les autres départements gardent la règle de trajet (60 min).
-    zones: { hidden: ['92', '77', '95'] },
+    // Zones : le 92, le 77 et le 95, masqués le 12/12/2026, sont de nouveau affichés le 13/12/2026
+    // (choix de Ryan, pour viser 50 offres par jour). La règle de trajet (60 min) s'applique partout.
+    zones: { hidden: [] },
     // Offres non voulues (mêmes règles que collect.py) : retirées de « À postuler ».
     unwanted: {
       // Autre métier, poste trop senior, cariste / CACES, poste mêlé de vente.
-      title: /plong(?:eur|euse)|stockage\s+(?:d['’]\s*)?[eé]nergie|\bbess\b|technico.?commercial|^\W*formations?\b|\bformations?\s+(?:qualifiante|dipl[oô]mante|certifiante|gratuite|financ[eé]e|r[eé]mun[eé]r[eé]e)|\bpoei\b|cariste|conducteur d['’ ]engins?|chariot|c[aà]c[eèé]s|conseill|vend(?:eur|euse)|\bvente\b|caiss|\bsi\b|chef de projet|soutien logistique|\bsli\b|d[eé]fense|biomasse|chantier|usinage|sciage|efficacit[eé] [eé]nerg|cadre sup|\bd['’ ]affaires\b|logisti\w*\s+et\s+[eé]v[eèé]nementiel|\brh\b|area manager|supply chain manager|tracfin|(?:responsable|directeur|directrice|manager)\b.{0,25}(?:exploitation|plateforme|r[eé]gional|site\b)|logistique r[eé]gional/i,
+      title: /plong(?:eur|euse)|stockage\s+(?:d['’]\s*)?[eé]nergie|\bbess\b|technico.?commercial|^\W*formations?\b|\bformations?\s+(?:qualifiante|dipl[oô]mante|certifiante|gratuite|financ[eé]e|r[eé]mun[eé]r[eé]e)|\bpoei\b|cariste|conducteur d['’ ]engins?|chariot|c[aà]c[eèé]s|conseill|vend(?:eur|euse)|\bvente\b|caiss|\bsi\b|chef de projet|soutien logistique|\bsli\b|d[eé]fense|biomasse|chantier|usinage|sciage|efficacit[eé] [eé]nerg|cadre sup|\bd['’ ]affaires\b|logisti\w*\s+et\s+[eé]v[eèé]nementiel|\brh\b|area manager|supply chain manager|tracfin|(?:directeur|directrice|manager)\b.{0,25}(?:exploitation|plateforme|r[eé]gional|site\b)|responsable\b.{0,25}(?:plateforme|r[eé]gional|site\b)|logistique r[eé]gional/i,
       // Écartés sauf si le titre nomme aussi le stock (tout ce qui touche au stock est voulu) :
       // [mots écartés, mots qui gardent l'offre].
       unless: [
@@ -125,13 +125,13 @@ const ZCRT_PROFILES = {
         [/achats?\b|optimisation|planificat/i, /stock/i],
         // Revue de l'onglet Stock (21/11/2026), comme stock_review_reject dans collect.py ;
         // 3e élément : onglets où la règle s'applique.
-        [/chauffeu|livreu|conducteu|dispatch|transport/i, /(?!)/, ['stock']], // jamais gardé, même « Magasinier livreur »
+        [/chauffeu|livreu|conducteu|dispatch|transport/i, /magasini/i, ['stock']], // « Magasinier livreur » gardé (13/12/2026)
         [/\badv\b|\bdata\b|tech\s*lead|d[eé]veloppeu|maintenance/i, /stock|r[eé]serv/i, ['stock']],
         // Technicien : écarté, sauf dans la santé (« Technicien logistique » à l'hôpital, 27/11/2026,
         // comme STOCK_TECH_KEEP_RE dans collect.py) ; 4e élément : secteurs exemptés.
-        [/technicien/i, /stock|r[eé]serv/i, ['stock'], ['sante']],
+        [/technicien/i, /stock|r[eé]serv|technicien\S*(?:\s+\S+){0,2}?\s+(?:de\s+|en\s+)?logisti/i, ['stock'], ['sante']], // technicien logistique partout (13/12/2026)
         [/(?:responsable|directeu|directrice|manager|superviseu|chef)\S*.{0,40}?(?:entrep[oô]t|\bsite\b|secteur|activit[eé]|d[eé]partement|plateforme|exploitation|op[eé]rations)|superviseu|pilotage|\bmanager\b/i,
-          /stock|magasini|r[eé]serv/i, ['stock']],
+          /stock|magasini|r[eé]serv|(?:responsable|chef)\S*.{0,40}?(?:entrep[oô]t|exploitation)/i, ['stock']], // responsable d'entrepôt ou d'exploitation gardé (13/12/2026)
         [/\bquai\b|manutention/i, /stock|magasini|r[eé]serv/i, ['stock']],
         // Onglet Encadrement : ni responsable, directeur, gérant ou adjoint de magasin (ENCADREMENT_STORE_RE).
         [/(?:responsable|directeu|directrice|g[eé]rant|manager|chef|adjoint|assistant|second)\S*(?:\s+\S+){0,4}?\s+(?:magasin|boutique|point\s+de\s+vente|supermarch|hypermarch|sup[eé]rette|surface\s+de\s+vente|store|shop)|(?:store|shop|assistant)\s+manager|co.?manager|adjoint\S*\s+de\s+direction/i,

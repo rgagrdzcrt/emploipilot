@@ -813,12 +813,7 @@
         "name": "logistique et entrepôt",
         "enabled": true,
         "keywords": "logistique logisticienne entrepot",
-        "maxPages": 10,
-        "departements": [
-          "75",
-          "93",
-          "94"
-        ]
+        "maxPages": 10
       },
       {
         "name": "préparation de commandes",
