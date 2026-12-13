@@ -140,6 +140,15 @@
   "min": 71,
   "minAt": "2026-12-13"
  },
+ "bourg-la-reine||92": {
+  "dept": "92",
+  "km": 18.5,
+  "label": "Bourg-la-Reine",
+  "lat": 48.77989,
+  "lon": 2.31641,
+  "min": 68,
+  "minAt": "2026-12-13"
+ },
  "bussy-saint-georges||77": {
   "dept": "77",
   "km": 18.3,
@@ -613,14 +622,6 @@
   "lon": 2.34056,
   "min": 97,
   "minAt": "2026-12-12"
- },
- "montreuil||93": {
-  "km": 5.2,
-  "label": "Montreuil",
-  "lat": 48.86373,
-  "lon": 2.44936,
-  "min": 61,
-  "minAt": "2026-11-14"
  },
  "montrouge||92": {
   "dept": "92",
