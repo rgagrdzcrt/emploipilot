@@ -124,7 +124,6 @@
   "min": null,
   "minAt": "2026-11-14"
  },
- "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
@@ -139,15 +138,6 @@
   "lat": 48.8378,
   "lon": 2.2432,
   "min": 71,
-  "minAt": "2026-12-13"
- },
- "brie-comte-robert||77": {
-  "dept": "77",
-  "km": 25.7,
-  "label": "Brie-Comte-Robert",
-  "lat": 48.68978,
-  "lon": 2.61659,
-  "min": 118,
   "minAt": "2026-12-13"
  },
  "bussy-saint-georges||77": {
@@ -193,15 +183,6 @@
   "lat": 48.88646,
   "lon": 2.60037,
   "min": 58,
-  "minAt": "2026-12-13"
- },
- "chessy|77700|77": {
-  "dept": "77",
-  "km": 20.7,
-  "label": "Chessy",
-  "lat": 48.87144,
-  "lon": 2.76478,
-  "min": 106,
   "minAt": "2026-12-13"
  },
  "chessy||77": {
@@ -281,15 +262,6 @@
   "lon": 2.19574,
   "min": 68,
   "minAt": "2026-11-14"
- },
- "courbevoie|92400|92": {
-  "dept": "92",
-  "km": 16.7,
-  "label": "Courbevoie",
-  "lat": 48.89797,
-  "lon": 2.25706,
-  "min": 65,
-  "minAt": "2026-11-13"
  },
  "courbevoie||92": {
   "dept": "92",
@@ -483,24 +455,6 @@
   "min": 56,
   "minAt": "2026-12-13"
  },
- "la défense||92": {
-  "dept": "92",
-  "km": 18.3,
-  "label": "Puteaux",
-  "lat": 48.88416,
-  "lon": 2.2372,
-  "min": 57,
-  "minAt": "2026-12-13"
- },
- "la garenne-colombes||92": {
-  "dept": "92",
-  "km": 17.6,
-  "label": "La Garenne-Colombes",
-  "lat": 48.90716,
-  "lon": 2.24441,
-  "min": 64,
-  "minAt": "2026-11-14"
- },
  "la queue-en-brie||94": {
   "dept": "94",
   "km": 14.8,
@@ -562,15 +516,6 @@
   "lon": 2.57623,
   "min": 68,
   "minAt": "2026-12-04"
- },
- "le pré-saint-gervais||93": {
-  "dept": "93",
-  "km": 6.2,
-  "label": "Le Pré-Saint-Gervais",
-  "lat": 48.88414,
-  "lon": 2.40538,
-  "min": 55,
-  "minAt": "2026-12-08"
  },
  "le raincy||93": {
   "dept": "93",
@@ -932,15 +877,6 @@
   "min": 58,
   "minAt": "2026-11-15"
  },
- "paris 5e arrondissement|75005|75": {
-  "dept": "75",
-  "km": 11.8,
-  "label": "Paris 5e Arrondissement",
-  "lat": 48.84528,
-  "lon": 2.35055,
-  "min": 60,
-  "minAt": "2026-12-13"
- },
  "paris 6e arrondissement|75006|75": {
   "dept": "75",
   "km": 12.8,
@@ -1115,15 +1051,6 @@
   "lon": 2.3334,
   "min": 56,
   "minAt": "2026-11-16"
- },
- "saint-ouen||93": {
-  "dept": "93",
-  "km": 11.1,
-  "label": "Saint-Ouen-sur-Seine",
-  "lat": 48.9117,
-  "lon": 2.3334,
-  "min": 54,
-  "minAt": "2026-12-13"
  },
  "saint-thibault-des-vignes|77400|77": {
   "dept": "77",
