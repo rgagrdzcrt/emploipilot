@@ -564,14 +564,6 @@
   "min": 72,
   "minAt": "2026-11-28"
  },
- "le plessis-robinson||92": {
-  "km": 21.3,
-  "label": "Le Plessis-Robinson",
-  "lat": 48.78133,
-  "lon": 2.26106,
-  "min": 96,
-  "minAt": "2026-11-16"
- },
  "le plessis-trévise||94": {
   "dept": "94",
   "km": 12.3,
@@ -651,6 +643,15 @@
   "min": 106,
   "minAt": "2026-12-13"
  },
+ "marolles-en-brie|94440|94": {
+  "dept": "94",
+  "km": 19.3,
+  "label": "Marolles-en-Brie",
+  "lat": 48.7356,
+  "lon": 2.55326,
+  "min": 120,
+  "minAt": "2026-12-14"
+ },
  "mauchamps||IDF": {
   "dept": "91",
   "km": 46.7,
@@ -678,15 +679,6 @@
   "min": 68,
   "minAt": "2026-12-12"
  },
- "moisselles|95570|95": {
-  "dept": "95",
-  "km": 19.1,
-  "label": "Moisselles",
-  "lat": 49.04677,
-  "lon": 2.34056,
-  "min": 93,
-  "minAt": "2026-12-03"
- },
  "moisselles||95": {
   "dept": "95",
   "km": 19.1,
@@ -713,6 +705,15 @@
   "lon": 2.31183,
   "min": 90,
   "minAt": "2026-12-09"
+ },
+ "montsoult||IDF": {
+  "dept": "95",
+  "km": 22.3,
+  "label": "Montsoult",
+  "lat": 49.06858,
+  "lon": 2.31183,
+  "min": 90,
+  "minAt": "2026-12-14"
  },
  "montévrain||77": {
   "km": 19.8,
