@@ -5,8 +5,8 @@
   "label": "Alfortville",
   "lat": 48.79718,
   "lon": 2.42152,
-  "min": 70,
-  "minAt": "2026-11-13"
+  "min": 71,
+  "minAt": "2026-12-14"
  },
  "arcueil||94": {
   "dept": "94",
@@ -124,13 +124,14 @@
   "min": null,
   "minAt": "2026-11-14"
  },
+ "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "km": 14.5,
   "label": "Bonneuil-sur-Marne",
   "lat": 48.7734,
   "lon": 2.48964,
-  "min": 82,
-  "minAt": "2026-11-13"
+  "min": 87,
+  "minAt": "2026-12-14"
  },
  "boulogne-billancourt||92": {
   "km": 19.2,
@@ -149,6 +150,15 @@
   "min": 68,
   "minAt": "2026-12-13"
  },
+ "brie-comte-robert||77": {
+  "dept": "77",
+  "km": 25.7,
+  "label": "Brie-Comte-Robert",
+  "lat": 48.68978,
+  "lon": 2.61659,
+  "min": 118,
+  "minAt": "2026-12-14"
+ },
  "bussy-saint-georges||77": {
   "dept": "77",
   "km": 18.3,
@@ -166,6 +176,15 @@
   "lon": 2.52127,
   "min": 72,
   "minAt": "2026-12-13"
+ },
+ "chanteloup-en-brie|77600|77": {
+  "dept": "77",
+  "km": 19.3,
+  "label": "Chanteloup-en-Brie",
+  "lat": 48.85986,
+  "lon": 2.74125,
+  "min": 95,
+  "minAt": "2026-12-14"
  },
  "charenton-le-pont||94": {
   "dept": "94",
@@ -193,6 +212,15 @@
   "lon": 2.60037,
   "min": 58,
   "minAt": "2026-12-13"
+ },
+ "chessy|77700|77": {
+  "dept": "77",
+  "km": 20.7,
+  "label": "Chessy",
+  "lat": 48.87144,
+  "lon": 2.76478,
+  "min": 106,
+  "minAt": "2026-12-14"
  },
  "chessy||77": {
   "dept": "77",
@@ -272,6 +300,15 @@
   "min": 68,
   "minAt": "2026-11-14"
  },
+ "courbevoie|92400|92": {
+  "dept": "92",
+  "km": 16.7,
+  "label": "Courbevoie",
+  "lat": 48.89797,
+  "lon": 2.25706,
+  "min": 63,
+  "minAt": "2026-12-14"
+ },
  "courbevoie||92": {
   "dept": "92",
   "km": 16.7,
@@ -314,7 +351,7 @@
   "lat": 48.92416,
   "lon": 2.4442,
   "min": 36,
-  "minAt": "2026-11-13"
+  "minAt": "2026-12-14"
  },
  "enghien-les-bains||95": {
   "dept": "95",
@@ -464,6 +501,24 @@
   "min": 56,
   "minAt": "2026-12-13"
  },
+ "la défense||92": {
+  "dept": "92",
+  "km": 18.3,
+  "label": "Puteaux",
+  "lat": 48.88416,
+  "lon": 2.2372,
+  "min": 57,
+  "minAt": "2026-12-14"
+ },
+ "la garenne-colombes||92": {
+  "dept": "92",
+  "km": 17.6,
+  "label": "La Garenne-Colombes",
+  "lat": 48.90716,
+  "lon": 2.24441,
+  "min": 64,
+  "minAt": "2026-12-14"
+ },
  "la queue-en-brie||94": {
   "dept": "94",
   "km": 14.8,
@@ -489,7 +544,7 @@
   "lat": 48.93668,
   "lon": 2.45783,
   "min": 41,
-  "minAt": "2026-11-13"
+  "minAt": "2026-12-14"
  },
  "le bourget||93": {
   "dept": "93",
@@ -498,7 +553,7 @@
   "lat": 48.93778,
   "lon": 2.42885,
   "min": 53,
-  "minAt": "2026-11-13"
+  "minAt": "2026-12-14"
  },
  "le kremlin-bicêtre||94": {
   "dept": "94",
@@ -525,6 +580,15 @@
   "lon": 2.57623,
   "min": 68,
   "minAt": "2026-12-04"
+ },
+ "le pré-saint-gervais||93": {
+  "dept": "93",
+  "km": 6.2,
+  "label": "Le Pré-Saint-Gervais",
+  "lat": 48.88414,
+  "lon": 2.40538,
+  "min": 55,
+  "minAt": "2026-12-14"
  },
  "le raincy||93": {
   "dept": "93",
@@ -561,6 +625,15 @@
   "lon": 2.63607,
   "min": 75,
   "minAt": "2026-11-16"
+ },
+ "maisons-alfort||94": {
+  "dept": "94",
+  "km": 11.8,
+  "label": "Maisons-Alfort",
+  "lat": 48.80168,
+  "lon": 2.44032,
+  "min": 78,
+  "minAt": "2026-12-14"
  },
  "malakoff||92": {
   "km": 17.0,
@@ -640,15 +713,6 @@
   "lon": 2.31183,
   "min": 90,
   "minAt": "2026-12-09"
- },
- "montsoult||IDF": {
-  "dept": "95",
-  "km": 22.3,
-  "label": "Montsoult",
-  "lat": 49.06858,
-  "lon": 2.31183,
-  "min": 90,
-  "minAt": "2026-12-13"
  },
  "montévrain||77": {
   "km": 19.8,
@@ -733,7 +797,7 @@
   "lat": 48.74229,
   "lon": 2.39525,
   "min": 92,
-  "minAt": "2026-11-13"
+  "minAt": "2026-12-14"
  },
  "ormesson-sur-marne||94": {
   "dept": "94",
@@ -749,8 +813,8 @@
   "label": "Ozoir-la-Ferrière",
   "lat": 48.76728,
   "lon": 2.67328,
-  "min": 76,
-  "minAt": "2026-11-13"
+  "min": 83,
+  "minAt": "2026-12-14"
  },
  "pantin||93": {
   "dept": "93",
@@ -759,7 +823,7 @@
   "lat": 48.90027,
   "lon": 2.40946,
   "min": 43,
-  "minAt": "2026-11-13"
+  "minAt": "2026-12-14"
  },
  "paris 10e arrondissement|75010|75": {
   "dept": "75",
@@ -787,6 +851,15 @@
   "lon": 2.365,
   "min": 66,
   "minAt": "2026-12-09"
+ },
+ "paris 14e arrondissement|75014|75": {
+  "dept": "75",
+  "km": 14.4,
+  "label": "Paris 14e Arrondissement",
+  "lat": 48.83011,
+  "lon": 2.32303,
+  "min": 66,
+  "minAt": "2026-12-14"
  },
  "paris 15e arrondissement|75015|75": {
   "dept": "75",
@@ -868,6 +941,15 @@
   "lon": 2.35684,
   "min": 58,
   "minAt": "2026-11-15"
+ },
+ "paris 5e arrondissement|75005|75": {
+  "dept": "75",
+  "km": 11.8,
+  "label": "Paris 5e Arrondissement",
+  "lat": 48.84528,
+  "lon": 2.35055,
+  "min": 60,
+  "minAt": "2026-12-14"
  },
  "paris 6e arrondissement|75006|75": {
   "dept": "75",
@@ -978,8 +1060,8 @@
   "label": "Rueil-Malmaison",
   "lat": 48.87453,
   "lon": 2.18045,
-  "min": 85,
-  "minAt": "2026-11-13"
+  "min": 77,
+  "minAt": "2026-12-14"
  },
  "rungis||94": {
   "km": 19.7,
@@ -1044,6 +1126,15 @@
   "min": 56,
   "minAt": "2026-11-16"
  },
+ "saint-ouen||93": {
+  "dept": "93",
+  "km": 11.1,
+  "label": "Saint-Ouen-sur-Seine",
+  "lat": 48.9117,
+  "lon": 2.3334,
+  "min": 54,
+  "minAt": "2026-12-14"
+ },
  "saint-thibault-des-vignes|77400|77": {
   "dept": "77",
   "km": 14.8,
@@ -1085,8 +1176,8 @@
   "label": "Serris",
   "lat": 48.84696,
   "lon": 2.78475,
-  "min": 84,
-  "minAt": "2026-11-13"
+  "min": 102,
+  "minAt": "2026-12-14"
  },
  "sevran||93": {
   "dept": "93",
@@ -1218,8 +1309,8 @@
   "label": "Villeneuve-le-Roi",
   "lat": 48.7348,
   "lon": 2.42011,
-  "min": 87,
-  "minAt": "2026-11-13"
+  "min": 89,
+  "minAt": "2026-12-14"
  },
  "villeneuve-saint-georges||94": {
   "dept": "94",
@@ -1244,8 +1335,8 @@
   "label": "Vincennes",
   "lat": 48.84728,
   "lon": 2.43778,
-  "min": 49,
-  "minAt": "2026-11-13"
+  "min": 57,
+  "minAt": "2026-12-14"
  },
  "vitry-sur-seine||94": {
   "dept": "94",
