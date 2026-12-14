@@ -341,11 +341,11 @@ function switchProfile() {
   location.reload();
 }
 
-/** Logo Quai (13/12/2026, remplace l'étiquette jaune « RG / RD ») : un R blanc et une étincelle, sur un
- * carré arrondi en dégradé violet-corail dessiné en CSS (.q-logo), sans identifiant SVG en double. */
+/** Logo Quai (14/12/2026, inspiré du logo ZR) : monogramme « RG » en traits droits, la jambe du R filant
+ * dans le G, blanc sur un carré arrondi en dégradé nuit-violet-rose dessiné en CSS (.q-logo), sans identifiant SVG. */
 function quaiLogoSvg() {
-  return '<svg viewBox="0 0 32 32" aria-hidden="true"><path class="q-logo-r" d="M11 24V8h6a4.75 4.75 0 0 1 0 9.5h-6M16.5 17.5 22 24"/>'
-    + '<circle class="q-logo-dot" cx="24.5" cy="7.5" r="2.6"/></svg>';
+  return '<svg viewBox="0 0 120 120" aria-hidden="true"><path class="q-logo-r" transform="translate(60 60) scale(.8) translate(-60 -61)"'
+    + ' d="M22 88V34H46V60H22M34 60L62 88H98V64H82M98 34H62V88"/></svg>';
 }
 
 /** Logo du profil actif ; le toucher bascule vers l'autre profil (barre latérale et en-tête mobile). */

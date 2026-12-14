@@ -117,15 +117,15 @@ button.secondary kbd, button.ghost kbd { background: var(--surface-3); color: va
 button.ok kbd, button.q-go kbd { background: color-mix(in srgb, var(--surface) 20%, transparent); color: inherit; }
 :root[data-theme="dark"] button:not(.secondary):not(.ghost):not(.ok):not(.q-go) kbd { background: rgba(0, 0, 0, .12); }
 
-/* ---------- Marque : le R et l'étincelle sur un carré noir (blanc en mode sombre) ---------- */
+/* ---------- Marque : monogramme « RG » sur un carré en dégradé ---------- */
 .brand { margin: 0; font: inherit; }
 .brand-btn { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 6px; border-radius: var(--r-ctl); background: none; color: var(--ink); text-align: left; }
 .brand-btn:hover { background: var(--hover); opacity: 1; }
-.brand-mark.q-logo { display: inline-grid; place-items: center; flex: none; width: 34px; height: 34px; padding: 0; border: 0; border-radius: var(--r-ctl); background: var(--logo);
-  box-shadow: none; color: var(--brand-ink); }
-.q-logo svg { width: 70%; height: 70%; overflow: visible; }
-.q-logo-r { fill: none; stroke: var(--brand-ink); stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
-.q-logo-dot { fill: #ffd36e; }
+/* Logo (14/12/2026, dans l'esprit de ZR) : monogramme « RG » blanc en traits droits sur un carré en dégradé, identique en clair et en sombre. */
+.brand-mark.q-logo { display: inline-grid; place-items: center; flex: none; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 24%;
+  background: linear-gradient(135deg, #0b0820, #5b2bd6 55%, #ff7ab6); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18); color: #fff; }
+.q-logo svg { width: 100%; height: 100%; overflow: visible; }
+.q-logo-r { fill: none; stroke: #fff; stroke-width: 9.5; stroke-linecap: square; stroke-linejoin: miter; }
 .brand-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .brand-name { font: 600 16px/1 var(--display); letter-spacing: -.02em; }
 .brand-sub { overflow: hidden; color: var(--muted); font-size: 12.5px; line-height: 16px; white-space: nowrap; text-overflow: ellipsis; }
@@ -250,8 +250,8 @@ button.ok kbd, button.q-go kbd { background: color-mix(in srgb, var(--surface) 2
   background: conic-gradient(from 0deg, transparent 0 62%, rgba(180, 150, 255, .6) 80%, #fff 96%, transparent 100%);
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px)); mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #000 calc(100% - 3px)); }
 .q-hero-art .q-logo.q-logo-xl { display: grid; place-items: center; width: 33%; aspect-ratio: 1; height: auto; border: 1px solid rgba(255, 255, 255, .4); border-radius: 28%;
-  background: linear-gradient(150deg, rgba(255, 255, 255, .34), rgba(255, 255, 255, .05) 60%);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), inset 0 -10px 24px rgba(106, 67, 255, .25), 0 30px 60px -20px rgba(20, 0, 80, .9); animation: q-float 7s ease-in-out infinite; }
+  background: linear-gradient(150deg, rgba(255, 255, 255, .3), rgba(255, 255, 255, 0) 46%), linear-gradient(135deg, #0b0820, #5b2bd6 55%, #ff7ab6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), inset 0 -10px 24px rgba(20, 0, 60, .35), 0 30px 60px -20px rgba(20, 0, 80, .9); animation: q-float 7s ease-in-out infinite; }
 .q-hero-art .q-logo-r { stroke: #fff; }
 .q-spark { position: absolute; border-radius: 50%; animation: q-bob 6s ease-in-out infinite; }
 .q-spark-1 { top: 10%; left: 12%; width: 22px; height: 22px; background: radial-gradient(circle at 32% 30%, #fff 0 7%, #ffa3d0 22%, #d9327f 68%, #4a0b30 100%); box-shadow: 0 10px 20px -8px rgba(255, 92, 168, .8); }
@@ -991,8 +991,7 @@ tbody tr:hover { background: var(--hover); }
   .top-brand .brand-sub { display: none; }
   .top-brand .brand-name { font-size: 16px; }
   .top-brand .brand-chev { color: rgba(255, 255, 255, .5); }
-  .top-brand .q-logo { background: #fff; color: #000; }
-  .top-brand .q-logo-r { stroke: #000; }
+  .top-brand .q-logo { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 0 0 1px rgba(255, 255, 255, .14); }
   html[data-view="home"] .top-text { position: relative; min-width: 0; padding-right: 0; }
   html[data-view="home"] .top h1 { margin-top: 14px; color: #fff; font-size: 33px; line-height: 1.06; letter-spacing: -.045em; }
   html[data-view="home"] .top h1 .q-it { font-size: 1.1em; }
