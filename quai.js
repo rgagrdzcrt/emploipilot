@@ -523,8 +523,9 @@ function quaiDaysHtml() {
     const when = d.ago === 1 ? 'hier' : d.ago === 2 ? 'avant-hier' : 'le ' + day.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
     const level = d.count >= goal ? 'full' : d.count >= goal / 2 ? 'good' : d.count ? 'some' : 'none';
     const h = d.count ? Math.max(10, Math.round(d.count / top * 100)) : 4;
+    // Case au style du calendrier du Suivi (14/12/2026) : jour de la semaine au-dessus, date et nombre dans la case.
     return `<div class="q-day ${level}${d.ago === 1 ? ' yday' : ''}" title="${d.count} candidature${s(d.count)} ${when}">`
-      + `<b>${d.count}</b><span class="q-day-bar"><i style="height:${h}%"></i></span><small>${wd}<br>${day.getDate()}</small></div>`;
+      + `<small>${wd}</small><span class="q-cal-d ${level}" style="--h:${h}%"><i>${day.getDate()}</i>${d.count ? `<b>${d.count}</b>` : ''}</span></div>`;
   }).join('');
   const total = list.reduce((n, d) => n + d.count, 0);
   const at = ago => list.find(d => d.ago === ago).count;
