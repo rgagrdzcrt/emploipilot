@@ -968,8 +968,10 @@ input[type="checkbox"] { accent-color: var(--violet); }
   html[data-view="home"] .top h1 { margin-top: 4px; font-size: 25px; }
   html[data-view="home"] .q-hero-kick, html[data-view="home"] .q-hero-line { display: block; }
   html[data-view="home"] .q-hero-line { font-size: 15px; }
-  html[data-view="home"] .q-hero-chips { display: flex; flex-wrap: nowrap; gap: 6px; margin: 12px -16px 0 0; padding-right: 16px; overflow-x: auto; scrollbar-width: none; }
-  html[data-view="home"] .q-hchip { flex: none; min-height: 28px; padding: 0 10px; font-size: 13px; white-space: nowrap; }
+  /* Pastilles sur deux lignes au plus, sans défilement ni débordement (14/12/2026) ; « On m'appelle » : bouton téléphone de l'en-tête. */
+  html[data-view="home"] .q-hero-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  html[data-view="home"] .q-hchip { min-height: 30px; padding: 0 11px; font-size: 13.5px; white-space: nowrap; }
+  html[data-view="home"] .q-hchip.call { display: none; }
   html[data-view="home"] .top .top-actions { top: 14px; right: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1092,3 +1094,13 @@ td .iv-when { display: flex; width: max-content; }
   .q-call-act { flex-direction: row; width: 100%; justify-content: flex-end; }
 }
 :root[data-theme="dark"] .q-sent.near { color: var(--ink-2); }
+
+/* Téléphone (14/12/2026) : tuiles « À trier » et « À postuler » plus compactes. */
+@media (max-width: 600px) {
+  #triageBtn, #queueBtn { gap: 6px; padding: 14px; }
+  #triageBtn .count, #queueBtn .count { font-size: 42px; }
+  #triageBtn .tile-name, #queueBtn .tile-name { font-size: 13px; line-height: 1.3; }
+  #triageBtn .tile-sub, #queueBtn .tile-sub { font-size: 13px; }
+  #triageBtn .tile-go, #queueBtn .tile-go { min-height: 42px; margin-top: auto; font-size: 15px; }
+  #triageBtn .tile-tag, #queueBtn .tile-tag { font-size: 14px; }
+}

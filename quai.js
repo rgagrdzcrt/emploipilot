@@ -337,9 +337,9 @@ function quaiHeroHtml() {
     ? `Entretien ${uiIvLabel(next.interviewAt)} chez <b>${esc(next.company || '')}</b> 💼 ` : '';
   const chips = [
     `<button type="button" class="q-hchip call" data-qcall>${ic('phone')}On m’appelle</button>`,
-    streak >= 2 && `<span class="q-hchip fire">${ic('flame')}${streak} jours d’affilée</span>`,
-    `<span class="q-hchip">${ic('send')}<b>${week}</b> envoyée${s(week)} en 7 jours</span>`,
-    `<span class="q-hchip">${ic('clock')}Collecte vers ${quaiNextCollect()}</span>`,
+    streak >= 2 && `<span class="q-hchip fire" title="${streak} jours d’affilée avec au moins une candidature">${ic('flame')}${streak} jours de suite</span>`,
+    `<span class="q-hchip" title="${week} candidature${s(week)} envoyée${s(week)} ces 7 derniers jours">${ic('send')}<b>${week}</b> en 7 jours</span>`,
+    `<span class="q-hchip" title="Prochaine collecte d’offres">${ic('clock')}Collecte ${quaiNextCollect()}</span>`,
   ].filter(Boolean).join('');
   return { line: ivSoon + line, chips };
 }
@@ -411,6 +411,7 @@ function quaiHome() {
   if (tags[0]) tags[0].innerHTML = chip('inbox', 'violet') + 'À trier';
   if (tags[1]) tags[1].innerHTML = chip('send', 'coral') + 'À postuler';
   bar.querySelector('#triageBtn .count')?.insertAdjacentHTML('afterend', '<span class="q-mix" id="qMix" aria-hidden="true" hidden></span>');
+  bar.querySelector('#queueBtn .tile-name')?.insertAdjacentHTML('afterend', '<span class="tile-sub" id="qQueueSub" hidden></span>');
   const label = bar.querySelector('.goal-label');
   if (label) label.innerHTML = chip('target', 'green') + 'Objectif du jour';
   const days = document.createElement('div');
@@ -544,6 +545,13 @@ function quaiRefresh() {
     mix.hidden = !total;
     mix.innerHTML = ['coeur', 'bon', 'repli'].map(t => (by[t] ? `<i class="q-mix-${t}" style="flex:${by[t]}"></i>` : '')).join('');
     mix.title = `${by.coeur} cœur de cible · ${by.bon} bonnes pistes · ${by.repli} repli`;
+  }
+  // « À postuler » : dont ★ cœur de cible, comme la tuile « À trier » (14/12/2026).
+  const qsub = document.getElementById('qQueueSub');
+  if (qsub && TIERS) {
+    const n = pilotList('queue').filter(o => tierOf(o) === 'coeur').length;
+    qsub.textContent = n ? `★ ${n} cœur de cible` : '';
+    qsub.hidden = !n;
   }
   const watch = document.getElementById('qWatch');
   if (watch) watch.innerHTML = quaiWatchHtml();
