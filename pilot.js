@@ -431,7 +431,7 @@ function hidingType(o) {
   return JOB_TYPES.find(t => hidden.includes(t.id) && matchesType(t, o) && (!stockiste || STOCKISTE_TYPES_KEPT.includes(t.id)));
 }
 
-/** Départements masqués (profil de Ryan, 12/12/2026) : 92, 77 et 95. Seuls 75, 93 et 94 restent. */
+/** Départements masqués du profil (Ryan : le 77 depuis le 14/12/2026). */
 function zoneHides(o) {
   const z = ACTIVE_PROFILE.zones;
   return !!z && (z.hidden || []).includes(deptOf(o));
@@ -482,7 +482,7 @@ function hiddenReason(o) {
   const t = norm(o.title || '');
   const word = excludedWords().find(w => t.includes(w));
   if (word) return 'mot exclu « ' + word + ' »';
-  if (isTooFar(o)) return 'trajet > ' + MAX_TRAJET_HORS_PARIS + ' min';
+  if (isTooFar(o)) return tooFarReason(o);
   if ((profile.excluded || []).some(x => x.trim() && norm(o.company).includes(norm(x)))) return 'entreprise exclue';
   return '';
 }
@@ -514,13 +514,22 @@ function travelLabel(o) {
   return '';
 }
 
-/** Hors Paris et 93, on masque les nouvelles offres à plus de 60 min (ces deux-là sont toujours gardés). */
+/** Nouvelles offres trop loin. Par défaut : plus de 60 min hors Paris et 93 (ces deux-là toujours gardés),
+ * offres sans temps connu gardées. Profil avec `trajet` (Ryan, 14/12/2026) : plus de maxMin minutes
+ * partout ; sans temps ni distance (lieu donné au département seulement), gardées dans `sansTemps` seulement. */
+const TRAJET = ACTIVE_PROFILE.trajet || null;
 const ZONES_TOUJOURS_GARDEES = ['75', '93'];
-const MAX_TRAJET_HORS_PARIS = 60;
+const MAX_TRAJET_HORS_PARIS = (TRAJET && TRAJET.maxMin) || 60;
 function isTooFar(o) {
-  if (ZONES_TOUJOURS_GARDEES.includes(deptOf(o)) || (o.status || 'À examiner') !== 'À examiner') return false;
+  if ((o.status || 'À examiner') !== 'À examiner') return false;
+  const cost = travelCost(o), known = cost < 1e6;
+  if (!TRAJET) return !ZONES_TOUJOURS_GARDEES.includes(deptOf(o)) && known && cost > MAX_TRAJET_HORS_PARIS;
+  return known ? cost > MAX_TRAJET_HORS_PARIS : !(TRAJET.sansTemps || []).includes(deptOf(o));
+}
+function tooFarReason(o) {
   const cost = travelCost(o);
-  return cost < 1e6 && cost > MAX_TRAJET_HORS_PARIS;
+  return cost < 1e6 ? 'trajet ≈ ' + Math.round(cost) + ' min, plus d’une heure'
+    : 'lieu imprécis' + (deptOf(o) ? ' (' + deptOf(o) + ')' : '') + ', trajet inconnu';
 }
 
 /** Pour trier : minutes si connues, sinon distance convertie (≈ 3 min/km). */

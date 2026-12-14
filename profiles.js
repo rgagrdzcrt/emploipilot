@@ -107,8 +107,13 @@ const ZCRT_PROFILES = {
     // à relancer ou refus) sont supprimées partout (pilot.js, isPurged). Les entretiens restent.
     purgeSentBefore: Date.UTC(2026, 10, 12),
     // Zones : le 92, le 77 et le 95, masqués le 12/12/2026, sont de nouveau affichés le 13/12/2026
-    // (choix de Ryan, pour viser 50 offres par jour). La règle de trajet (60 min) s'applique partout.
-    zones: { hidden: [] },
+    // (choix de Ryan, pour viser 50 offres par jour). Le 14/12/2026, Ryan ne veut plus rien à plus d'une
+    // heure : le 77 est masqué (24 offres sur 27 au-delà d'une heure, les autres à 58 min).
+    zones: { hidden: ['77'] },
+    // Trajet (pilot.js, isTooFar ; 14/12/2026) : plus de 60 min en transports depuis Bondy, masquée partout,
+    // Paris et 93 compris. Sans temps connu (lieu donné au département seulement, « Val-de-Marne (94) »),
+    // seules les offres de Paris et du 93 restent : ailleurs, la plupart dépassent l'heure.
+    trajet: { maxMin: 60, sansTemps: ['75', '93'] },
     // Offres non voulues (mêmes règles que collect.py) : retirées de « À postuler ».
     unwanted: {
       // Autre métier, poste trop senior, cariste / CACES, poste mêlé de vente.

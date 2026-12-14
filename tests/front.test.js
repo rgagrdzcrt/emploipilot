@@ -219,6 +219,28 @@ test('lettre en PDF : fichier valide, accents, justifiée, coordonnées en tête
   assert.deepStrictEqual(['Bondy 93140', '12 rue X, 93140 Bondy', 'Bondy (93)', '12 rue X'].map(a => ctx.__city(a)), ['Bondy', 'Bondy', 'Bondy', '']);
 });
 
+test('trajet de Ryan : plus d’une heure masqué partout, lieu imprécis gardé à Paris et dans le 93 seulement', () => {
+  const src = read('pilot.js');
+  const a = src.indexOf('const TRAJET'), b = src.indexOf('/* ---------- Statuts', a);
+  assert.ok(a >= 0 && b > a);
+  const make = trajet => new Function('ACTIVE_PROFILE', 'deptOf', src.slice(a, b) + '\nreturn { isTooFar, tooFarReason };')({ trajet }, o => o.dept);
+  const r = make(ryan.trajet), old = make(undefined);
+  const far = { dept: '93', trajetMin: 70 }, near = { dept: '94', trajetMin: 49 }, vague = { dept: '94' }, paris = { dept: '75' };
+  assert.strictEqual(r.isTooFar(far), true);
+  assert.strictEqual(r.isTooFar(near), false);
+  assert.strictEqual(r.isTooFar({ dept: '92', trajetMin: 60 }), false);
+  assert.strictEqual(r.isTooFar(vague), true);
+  assert.strictEqual(r.isTooFar(paris), false);
+  assert.strictEqual(r.isTooFar({ dept: '95', km: 25 }), true); // ≈ 75 min (3 min/km)
+  assert.strictEqual(r.isTooFar({ ...far, status: 'À postuler' }), false); // offre suivie : jamais masquée
+  assert.match(r.tooFarReason(far), /70 min/);
+  assert.match(r.tooFarReason(vague), /lieu imprécis \(94\)/);
+  // Autres profils : règle d'avant (Paris et 93 gardés, lieu imprécis gardé).
+  assert.strictEqual(old.isTooFar(far), false);
+  assert.strictEqual(old.isTooFar(vague), false);
+  assert.strictEqual(old.isTooFar({ dept: '92', trajetMin: 77 }), true);
+});
+
 test('stockistes : 15 jours et jamais masqués par un type, sauf cariste et direction', () => {
   const src = read('pilot.js');
   const a = src.indexOf('const JOB_TYPES'), b = src.indexOf('function hiddenTypes', a);
@@ -226,9 +248,9 @@ test('stockistes : 15 jours et jamais masqués par un type, sauf cariste et dire
   const t = new Function('norm', 'profile', 'ACTIVE_PROFILE', 'parseDate', 'offerDate', 'deptOf', 'categoryOf',
     src.slice(a, b) + '\nfunction hiddenTypes() { return DEFAULT_HIDDEN_TYPES; }\nreturn { maxAgeDays, hidingType, tooOld, zoneHides };')(
     s => String(s || '').toLowerCase(), {}, { zones: ryan.zones }, s => (s ? new Date(s) : null), o => o.date, o => o.dept, o => o.category);
-  // Zones de Ryan : 92, 77 et 95 masqués le 12/12/2026, de nouveau affichés le 13/12/2026.
-  assert.deepStrictEqual([...ryan.zones.hidden], []);
-  assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '77', category: 'stock' }), false);
+  // Zones de Ryan : 92, 77 et 95 masqués le 12/12/2026, réaffichés le 13/12/2026 ; le 77 masqué le 14/12/2026.
+  assert.deepStrictEqual([...ryan.zones.hidden], ['77']);
+  assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '77', category: 'stock' }), true);
   assert.strictEqual(t.zoneHides({ title: 'Stockiste H/F', dept: '92', category: 'stock' }), false);
   assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '75', category: 'stock' }), false);
   assert.strictEqual(t.zoneHides({ title: 'Magasinier', dept: '93', category: 'stock' }), false);
