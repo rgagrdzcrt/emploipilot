@@ -252,11 +252,12 @@ function uiRenderApps() {
       present.map(s => `<button class="seg${uiAppsFilter === s ? ' active' : ''}" data-apps-filter="${uiEsc(s)}">${ic(UI_STATUS[s].icon)}${uiEsc(s)} <b>${count(s)}</b></button>`).join('');
   }
 
-  // Recherche rapide : entreprise, poste, lieu, date. Sans accents ni majuscules ; avec une recherche, les archivées aussi.
+  // Recherche rapide : entreprise, poste, lieu, date. Sans accents ni majuscules.
+  // « Toutes » montre aussi les archivées (14/12/2026 : Ryan voyait 99 candidatures au lieu de 360).
   const uiNorm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const uiQ = uiNorm(document.getElementById('appsSearch')?.value || '').trim();
   document.querySelectorAll('#applicationRows tr[data-status]').forEach(tr => {
-    const shown = uiAppsFilter === 'all' ? (!!uiQ || tr.dataset.status !== 'Archivée') : tr.dataset.status === uiAppsFilter;
+    const shown = uiAppsFilter === 'all' || tr.dataset.status === uiAppsFilter;
     tr.hidden = !shown || (!!uiQ && !uiNorm(tr.textContent).includes(uiQ));
   });
 

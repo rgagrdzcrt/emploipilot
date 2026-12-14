@@ -308,10 +308,17 @@ function quaiTop() {
   // Boutons du bandeau : ils déclenchent les tuiles « À trier » et « À postuler » (aucune logique propre).
   top.addEventListener('click', e => {
     const b = e.target.closest('[data-qhero]');
-    if (b) document.getElementById(b.dataset.qhero === 'queue' ? 'queueBtn' : 'triageBtn')?.click();
+    if (!b) return;
+    if (b.dataset.qhero === 'triage') document.getElementById('triageBtn')?.click();
+    else quaiGo(b.dataset.qhero === 'queue' ? 'queue' : 'applications');
   });
   top.insertAdjacentHTML('beforeend', '<div class="q-hero-art" aria-hidden="true"><span class="q-ring q-ring-1"></span><span class="q-ring q-ring-2"></span>'
     + `<span class="q-spark q-spark-1"></span><span class="q-spark q-spark-2"></span><span class="q-spark q-spark-3"></span><span class="brand-mark q-logo q-logo-xl">${quaiLogoSvg()}</span></div>`);
+}
+
+/** Toutes les candidatures envoyées, archivées comprises (12/12/2026 : envoyées avant le 13/12 passées en « Archivée »). */
+function quaiAppsTotal() {
+  return typeof offers === 'undefined' ? 0 : offers.filter(o => [...UI_APP_COLUMNS, 'À relancer', 'Archivée'].includes(o.status)).length;
 }
 
 /** Prochaine collecte (collect.yml : à 7 min de chaque heure multiple de 3, en UTC), à l'heure de Paris. */
@@ -326,12 +333,11 @@ function quaiNextCollect(now = new Date()) {
 function quaiHeroHtml() {
   const s = n => (n > 1 ? 's' : '');
   const triage = pilotList('triage'), queue = pilotList('queue').length;
-  const coeur = TIERS ? triage.filter(o => tierOf(o) === 'coeur').length : 0;
   const today = new Date().toLocaleDateString('sv-SE');
   const done = offers.filter(o => o.appliedDate === today).length, goal = dayGoalOf();
   const left = Math.max(0, goal - done);
   const line = done >= goal ? 'Objectif du jour atteint, bravo ! Tout le reste, c’est du bonus.'
-    : triage.length ? `<b>${triage.length}</b> nouvelle${s(triage.length)} offre${s(triage.length)} à trier${coeur ? `, dont <b>${coeur}</b> cœur de cible` : ''}.`
+    : triage.length ? `<b>${triage.length}</b> nouvelle${s(triage.length)} offre${s(triage.length)} à trier.`
     : queue ? `Tout est trié. <b>${queue}</b> candidature${s(queue)} t’attend${queue > 1 ? 'ent' : ''} : encore <b>${left}</b> pour l’objectif du jour.`
     : `Tout est à jour. Les prochaines offres arrivent vers ${quaiNextCollect()}.`;
   const streak = typeof dayStreak === 'function' ? dayStreak() : 0;
@@ -346,8 +352,16 @@ function quaiHeroHtml() {
     `<span class="q-hchip" title="${week} candidature${s(week)} envoyée${s(week)} ces 7 derniers jours">${ic('send')}<b>${week}</b> en 7 jours</span>`,
     `<span class="q-hchip" title="Prochaine collecte d’offres">${ic('clock')}Collecte ${quaiNextCollect()}</span>`,
   ].filter(Boolean).join('');
-  const cta = (triage.length ? `<button type="button" class="q-cta main" data-qhero="triage">Trier les offres <b>${triage.length}</b>${ic('arrow')}</button>` : '')
-    + (queue ? `<button type="button" class="q-cta ${triage.length ? 'alt' : 'main'}" data-qhero="queue">Postuler <b>${queue}</b>${ic('arrow')}</button>` : '');
+  // Écran d'accueil (14/12/2026) : trois cartes qui mènent au tri, à « À postuler » et au Suivi, plus l'objectif du jour.
+  const apps = quaiAppsTotal();
+  const card = (go, cls, label, n, sub) => `<button type="button" class="q-launch ${cls}" data-qhero="${go}"><span class="q-launch-t">${label}</span>`
+    + `<b>${n}</b><small>${sub}</small><span class="q-launch-go">${ic('arrow')}</span></button>`;
+  const pct = Math.min(100, Math.round(done / Math.max(1, goal) * 100));
+  const cta = `<div class="q-hgoal"><span>Objectif du jour</span><b>${done}<i> / ${goal}</i></b>`
+    + `<span class="q-hgoal-bar"><i style="width:${pct}%"></i></span></div>`
+    + card('triage', triage.length ? 'main' : '', 'Trier', triage.length, `offre${s(triage.length)} à trier`)
+    + card('queue', triage.length ? '' : 'main', 'À postuler', queue, `candidature${s(queue)} à envoyer`)
+    + card('apps', 'wide', 'Suivi', apps, `candidature${s(apps)} envoyée${s(apps)}`);
   return { line: ivSoon + line, chips, cta };
 }
 
@@ -773,6 +787,13 @@ if (QUAI) {
     // Prénom en italique à empattements (Instrument Serif), comme les titres des pages d'accueil (14/12/2026).
     const name = (typeof profile !== 'undefined' && profile.infos && profile.infos.prenom) || ACTIVE_PROFILE.name;
     title.innerHTML = esc(greeting()).replace(esc(name), `<em class="q-it">${esc(name)}</em>`);
+  };
+  // Onglet Suivi : total des candidatures (archivées comprises) au lieu des seules candidatures en cours (14/12/2026).
+  const quaiBaseCounts = uiRefreshCounts;
+  window.uiRefreshCounts = function () {
+    quaiBaseCounts();
+    const n = quaiAppsTotal();
+    document.querySelectorAll('[data-nav-count="applications"]').forEach(el => { el.textContent = n || ''; el.hidden = !n; });
   };
   window.renderStreak = function () {
     const top = document.querySelector('#goalBox .goal-top');
