@@ -18,7 +18,7 @@
 // Habillage du profil, chargé avant l'affichage : « Quai » pour RGRD (quai.css), « entrepôt » pour ZCRT.
 document.write(ACTIVE_PROFILE.design === 'quai'
   // RGRD : police Geist chargée sans bloquer l'affichage (police du système en attendant).
-  ? '<link rel="stylesheet" href="quai.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&display=swap" media="print" onload="this.media=\'all\'">'
+  ? '<link rel="stylesheet" href="quai.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media=\'all\'">'
   : '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="entrepot.css">');
 </script>
 <script>

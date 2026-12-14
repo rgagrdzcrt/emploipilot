@@ -304,7 +304,12 @@ function quaiTop() {
   const top = document.querySelector('.top'), text = top?.querySelector('.top-text');
   if (!text) return;
   text.insertAdjacentHTML('afterbegin', '<p class="q-hero-kick" id="qHeroKick"></p>');
-  text.insertAdjacentHTML('beforeend', '<p class="q-hero-line" id="qHeroLine"></p><div class="q-hero-chips" id="qHeroChips"></div>');
+  text.insertAdjacentHTML('beforeend', '<p class="q-hero-line" id="qHeroLine"></p><div class="q-hero-cta" id="qHeroCta"></div><div class="q-hero-chips" id="qHeroChips"></div>');
+  // Boutons du bandeau : ils déclenchent les tuiles « À trier » et « À postuler » (aucune logique propre).
+  top.addEventListener('click', e => {
+    const b = e.target.closest('[data-qhero]');
+    if (b) document.getElementById(b.dataset.qhero === 'queue' ? 'queueBtn' : 'triageBtn')?.click();
+  });
   top.insertAdjacentHTML('beforeend', '<div class="q-hero-art" aria-hidden="true"><span class="q-ring q-ring-1"></span><span class="q-ring q-ring-2"></span>'
     + `<span class="q-spark q-spark-1"></span><span class="q-spark q-spark-2"></span><span class="q-spark q-spark-3"></span><span class="brand-mark q-logo q-logo-xl">${quaiLogoSvg()}</span></div>`);
 }
@@ -341,7 +346,9 @@ function quaiHeroHtml() {
     `<span class="q-hchip" title="${week} candidature${s(week)} envoyée${s(week)} ces 7 derniers jours">${ic('send')}<b>${week}</b> en 7 jours</span>`,
     `<span class="q-hchip" title="Prochaine collecte d’offres">${ic('clock')}Collecte ${quaiNextCollect()}</span>`,
   ].filter(Boolean).join('');
-  return { line: ivSoon + line, chips };
+  const cta = (triage.length ? `<button type="button" class="q-cta main" data-qhero="triage">Trier les offres <b>${triage.length}</b>${ic('arrow')}</button>` : '')
+    + (queue ? `<button type="button" class="q-cta ${triage.length ? 'alt' : 'main'}" data-qhero="queue">Postuler <b>${queue}</b>${ic('arrow')}</button>` : '');
+  return { line: ivSoon + line, chips, cta };
 }
 
 /** Plus rien à trier : un écran utile au lieu de « aucune offre ne correspond » (13/12/2026). */
@@ -581,6 +588,8 @@ function quaiRefresh() {
     document.getElementById('qHeroKick').textContent = kick;
     heroLine.innerHTML = h.line;
     document.getElementById('qHeroChips').innerHTML = h.chips;
+    const cta = document.getElementById('qHeroCta');
+    if (cta) cta.innerHTML = h.cta;
   }
   // Rien à trier et aucun filtre : écran « Tout est trié » avec les premières offres à postuler.
   const jobs = document.getElementById('jobs');
@@ -760,7 +769,10 @@ if (QUAI) {
   window.applyGreeting = function () {
     const title = document.getElementById('pageTitle');
     if (!title || !document.getElementById('dashboard')?.classList.contains('active')) return;
-    title.textContent = QUAI_SMALL.matches && document.documentElement.dataset.view === 'offers' ? 'Offres' : greeting();
+    if (QUAI_SMALL.matches && document.documentElement.dataset.view === 'offers') { title.textContent = 'Offres'; return; }
+    // Prénom en italique à empattements (Instrument Serif), comme les titres des pages d'accueil (14/12/2026).
+    const name = (typeof profile !== 'undefined' && profile.infos && profile.infos.prenom) || ACTIVE_PROFILE.name;
+    title.innerHTML = esc(greeting()).replace(esc(name), `<em class="q-it">${esc(name)}</em>`);
   };
   window.renderStreak = function () {
     const top = document.querySelector('#goalBox .goal-top');
