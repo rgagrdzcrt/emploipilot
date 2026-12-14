@@ -14,11 +14,13 @@
   --bg: #ffffff; --surface: #ffffff; --surface-2: #fafafa; --surface-3: #f4f4f5; --hover: #f4f4f5;
   --ink: #09090b; --ink-2: #3f3f46; --muted: #71717a; --faint: #a1a1aa;
   --line: #e4e4e7; --line-strong: #d4d4d8;
-  --side-bg: #fafafa; --side-active: #ececee;
+  --side-bg: #fafafa; --side-active: #f0ecff;
   --brand: var(--ink); --brand-ink: #ffffff;
 
-  /* Violet : seulement pour les données (calendrier, jours, objectif, adéquation). Boutons et éléments actifs : noir et gris. */
-  --violet: #6a43ff; --violet-btn: var(--ink); --violet-soft: var(--surface-3); --violet-ink: var(--ink); --violet-on-ink: #b9a6ff;
+  /* Violet (14/12/2026, Ryan veut de la couleur) : boutons principaux, éléments actifs, données. */
+  --violet: #6a43ff; --violet-btn: #6a43ff; --violet-soft: #f0ecff; --violet-ink: #4a27d6; --violet-on-ink: #b9a6ff;
+  --grad: linear-gradient(135deg, #5b2bd6 0%, #7c4dff 55%, #b04cf0 100%);
+  --grad-glow: 0 8px 22px -10px rgba(106, 67, 255, .65);
   --coral: #ff5c35; --coral-soft: #fff0ea; --coral-text: #c43c12;
   --ok: #0f9d55; --green-soft: #e5f7ed;
   --talk: #2a68ff; --blue-soft: #e9f0ff;
@@ -53,14 +55,17 @@
   --label: 600 13px/16px var(--sans);
 }
 :root[data-theme="dark"] {
-  /* Noir pur (Ryan n'aime pas le brun) : cartes à peine plus claires, filets fins, aucune ombre portée. */
+  /* Nuit violette (14/12/2026 : « le full black ça rend un peu niais ») : l'univers du bandeau d'accueil sur tout le site,
+     fonds bleu nuit teintés de violet, lueurs violette et rose, accents en dégradé. Jamais de brun. */
   color-scheme: dark;
-  --bg: #000000; --surface: #0a0a0a; --surface-2: #0f0f10; --surface-3: #18181b; --hover: #141416;
-  --ink: #fafafa; --ink-2: #d4d4d8; --muted: #a1a1aa; --faint: #52525b;
-  --line: #27272a; --line-strong: #3f3f46;
-  --side-bg: #000000; --side-active: #18181b;
+  --bg: #09071a; --surface: #120f26; --surface-2: #161230; --surface-3: #1e1940; --hover: #1b1638;
+  --ink: #f5f3ff; --ink-2: #d9d4f2; --muted: #a49dc8; --faint: #625a8c;
+  --line: #2a2350; --line-strong: #3d3470;
+  --side-bg: #0c0a20; --side-active: #241d4d;
   --brand: #fafafa; --brand-ink: #000000;
-  --violet: #9b82ff; --violet-btn: var(--ink); --violet-soft: var(--surface-3); --violet-ink: var(--ink); --violet-on-ink: #6a43ff;
+  --violet: #a48bff; --violet-btn: #7c5cff; --violet-soft: rgba(124, 92, 255, .18); --violet-ink: #cfc3ff; --violet-on-ink: #6a43ff;
+  --grad: linear-gradient(135deg, #6a43ff 0%, #8b5cff 55%, #d35bd8 100%);
+  --grad-glow: 0 10px 28px -10px rgba(139, 92, 255, .8);
   --coral: #ff7a52; --coral-soft: #2a140c; --coral-text: #ffa585;
   --ok: #34d17c; --green-soft: #0d2116;
   --talk: #6f9bff; --blue-soft: #0f1a33;
@@ -69,7 +74,7 @@
   --shadow-xs: none; --shadow-sm: none;
   --shadow: 0 0 0 1px rgba(255, 255, 255, .02), 0 16px 40px -12px rgba(0, 0, 0, .9);
   --shadow-lg: 0 0 0 1px rgba(255, 255, 255, .04), 0 32px 80px -16px rgba(0, 0, 0, .95);
-  --nav-bg: #000000;
+  --nav-bg: #0c0a20;
   --hero: radial-gradient(70% 120% at 100% 0%, rgba(255, 94, 170, .38) 0%, transparent 60%),
     radial-gradient(80% 140% at 0% 100%, rgba(52, 26, 255, .5) 0%, transparent 60%),
     linear-gradient(125deg, #170a44 0%, #3c1bb4 52%, #6a2bea 100%);
@@ -109,7 +114,7 @@ button.ok:hover, button.q-go:hover { background: color-mix(in srgb, var(--ink) 8
 }
 .field input:hover, .field select:hover, .field textarea:hover, select:hover { border-color: var(--line-strong); }
 .field input:focus, .field select:focus, .field textarea:focus, select:focus, .search-box:focus-within {
-  border-color: var(--faint); box-shadow: 0 0 0 3px color-mix(in srgb, var(--faint) 35%, transparent);
+  border-color: var(--violet); box-shadow: 0 0 0 3px color-mix(in srgb, var(--violet) 26%, transparent);
 }
 input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--violet-btn); }
 kbd { min-width: 22px; border-radius: 6px; background: rgba(255, 255, 255, .2); font: 600 11.5px/20px var(--sans); }
@@ -492,7 +497,7 @@ button.ok kbd, button.q-go kbd { background: color-mix(in srgb, var(--surface) 2
 .q-card .q-co-t b { color: var(--ink-2); font-size: 13.5px; font-weight: 600; }
 .q-card .q-co-t .q-sector, .q-card .q-co-t .q-sector.key { height: auto; padding: 0; box-shadow: none; color: var(--muted); font: 500 13px/1.3 var(--sans); }
 .q-card .q-co-t .q-sector .ic { display: none; }
-.q-card .q-co-t .q-sector::before { content: "·"; margin-right: 8px; color: var(--faint); }
+.q-card .q-co-t .q-sector::before { content: "·"; margin-right: 8px; color: var(--muted); }
 .q-card .job-main { display: flex; flex-direction: column; gap: 12px; padding: 18px 20px 16px; }
 .q-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 26px; }
 .q-top .m-date { display: inline-flex; align-items: center; gap: 7px; margin-left: auto; padding: 0 2px; color: var(--muted); font-size: 13px; white-space: nowrap; }
@@ -1132,4 +1137,72 @@ tbody tr:hover { background: var(--hover); }
   .q-main button { font-size: 15px; }
   .top h1 { font-size: 26px; }
   html[data-view="home"] .top h1 { font-size: 24px; }
+}
+
+/* ==========================================================================
+   Couleur (14/12/2026) : l'univers du bandeau d'accueil (nuit violette, lueurs violette et rose,
+   dégradés) gagne tout le site. Mode sombre surtout (celui de Ryan), accents violets en clair.
+   ========================================================================== */
+/* Fond (14/12/2026 : « pas une couleur unie, du dégradé, des motifs ») : dégradé et lueurs fixes (body::before),
+   grille de points comme dans le bandeau d'accueil, estompée vers le centre (body::after). Calques sans flou : légers sur téléphone. */
+body::before, body::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+body::before {
+  background: radial-gradient(70% 50% at 100% 0%, rgba(124, 92, 255, .14), transparent 70%),
+    radial-gradient(60% 45% at 0% 100%, rgba(255, 92, 168, .09), transparent 70%),
+    linear-gradient(180deg, #faf8ff 0%, #ffffff 40%, #fdf7fb 100%); }
+body::after {
+  background-image: radial-gradient(rgba(74, 39, 214, .11) 1px, transparent 1.4px); background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(120% 70% at 100% 0%, #000 0%, transparent 55%), radial-gradient(90% 60% at 0% 100%, #000 0%, transparent 50%);
+  mask-image: radial-gradient(120% 70% at 100% 0%, #000 0%, transparent 55%), radial-gradient(90% 60% at 0% 100%, #000 0%, transparent 50%); }
+:root[data-theme="dark"] body::before {
+  background: radial-gradient(75% 55% at 100% 0%, rgba(124, 92, 255, .34), transparent 70%),
+    radial-gradient(65% 50% at 0% 100%, rgba(255, 92, 168, .2), transparent 70%),
+    radial-gradient(45% 35% at 0% 25%, rgba(70, 120, 255, .13), transparent 70%),
+    linear-gradient(170deg, #110c30 0%, #09071a 45%, #150a2a 100%); }
+:root[data-theme="dark"] body::after { background-image: radial-gradient(rgba(255, 255, 255, .16) 1px, transparent 1.4px); }
+
+/* Boutons principaux : dégradé violet, lueur en sombre. */
+button.ok, :root[data-theme="dark"] button.ok, button.q-go, .q-card .prep-main, .seg.active, .seg.active:hover {
+  border-color: transparent; background: var(--grad); color: #fff; box-shadow: var(--grad-glow); }
+button.ok:hover, button.q-go:hover, .q-card .prep-main:hover { background: var(--grad); filter: brightness(1.08); }
+.q-repli .prep-main, :root[data-theme="dark"] .q-repli .prep-main { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-strong); filter: none; }
+button.ok kbd, button.q-go kbd { background: rgba(255, 255, 255, .2); color: #fff; }
+.q-progress i { background: var(--grad); }
+
+/* Éléments actifs : pastille violette. */
+.q-fchip.on, .q-fchip.on:hover, :root[data-theme="dark"] .q-fchip.on { background: var(--violet-soft); color: var(--violet-ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--violet) 35%, transparent); }
+.category-tabs button.active::after { background: var(--grad); }
+.q-seg button.on, .q-seg button.on:hover { background: var(--violet-soft); color: var(--violet-ink); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--violet) 35%, transparent); }
+
+/* Cartes et panneaux en sombre : fond nuit à peine éclairé par le haut, filet violet au survol. */
+.job.q-card, .panel, .pilot-card, .pilot-bar > * {
+  background: radial-gradient(rgba(106, 67, 255, .1) 1px, transparent 1.3px) 100% 0 / 16px 16px no-repeat,
+    linear-gradient(145deg, rgba(124, 92, 255, .07) 0%, rgba(124, 92, 255, 0) 42%),
+    linear-gradient(325deg, rgba(255, 92, 168, .05) 0%, rgba(255, 92, 168, 0) 38%), var(--surface); }
+:root[data-theme="dark"] .job.q-card, :root[data-theme="dark"] .panel, :root[data-theme="dark"] .pilot-card, :root[data-theme="dark"] .pilot-bar > * {
+  background: linear-gradient(145deg, rgba(124, 92, 255, .17) 0%, rgba(124, 92, 255, 0) 45%),
+    linear-gradient(325deg, rgba(255, 92, 168, .1) 0%, rgba(255, 92, 168, 0) 40%),
+    linear-gradient(180deg, #16123a 0%, #100d27 100%);
+  border-color: color-mix(in srgb, var(--violet) 18%, var(--line)); }
+/* Motif de points dans le coin des cartes d'offres (comme le bandeau). */
+.job.q-card::before { content: ""; display: block; position: absolute; inset: 0 0 auto auto; width: 140px; height: 90px; border-top-right-radius: inherit; pointer-events: none;
+  background-image: radial-gradient(color-mix(in srgb, var(--violet) 55%, transparent) 1.1px, transparent 1.5px); background-size: 12px 12px;
+  -webkit-mask-image: radial-gradient(100% 100% at 100% 0%, #000, transparent 70%); mask-image: radial-gradient(100% 100% at 100% 0%, #000, transparent 70%); }
+.job.q-card > * { position: relative; }
+:root[data-theme="dark"] .q-card .job-main > p { background: rgba(9, 7, 26, .45); }
+/* Barre du bas (téléphone) et barre latérale : dégradé nuit. */
+:root[data-theme="dark"] .app .side { background: linear-gradient(180deg, #130f30 0%, #0b0920 100%); }
+:root[data-theme="dark"] .job.q-card:hover { border-color: color-mix(in srgb, var(--violet) 40%, var(--line)); }
+:root[data-theme="dark"] .pilot-bar { background: var(--line); }
+
+@media (min-width: 901px) {
+  :root[data-theme="dark"] .app .side { background: linear-gradient(180deg, rgba(22, 17, 56, .92) 0%, rgba(11, 9, 32, .92) 100%); }
+  .app .nav button.active, .app .nav button.active:hover { background: var(--violet-soft); color: var(--violet-ink); }
+  .app .nav button.active .ic { color: var(--violet); }
+  .app .nav button.active .nav-count { background: var(--violet-btn); color: #fff; }
+}
+@media (max-width: 900px) {
+  .app .nav button.active, .app .nav button.active span { color: var(--violet-ink); }
+  .app .nav button.active .ic { color: var(--violet); }
+  .app .nav .nav-count, .app .nav [data-tab="queue"] .nav-count { background: var(--grad); color: #fff; }
 }
