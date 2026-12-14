@@ -973,10 +973,14 @@ tbody tr:hover { background: var(--hover); }
   html[data-view="home"] .q-syncbtn { display: inline-grid; place-items: center; }
   html[data-view="home"] .footer { display: none; }
 
-  /* Bandeau de l'accueil : héros sombre pleine largeur, visuel en haut à droite, texte et boutons en bas. */
+  /* Bandeau de l'accueil : héros sombre sur tout l'écran, visuel en haut à droite, texte et boutons en bas.
+     Pas de barre de navigation sur l'accueil (Ryan, 14/12/2026) : les cartes mènent au tri, à « À postuler » et au Suivi,
+     la barre revient sur les autres écrans. */
+  html[data-view="home"] .app .side { display: none; }
   html[data-view="home"] .top { display: flex; flex-direction: column; align-items: stretch; justify-content: space-between; gap: 18px;
-    min-height: calc(100dvh - 78px - env(safe-area-inset-bottom)); margin: -14px -16px -90px; padding: 14px 18px 20px;
-    border-radius: 0 0 28px 28px; overflow: hidden; isolation: isolate; color: #fff; border: 1px solid #1f1c2b;
+    min-height: 100dvh; margin: -14px -16px calc(-104px - env(safe-area-inset-bottom));
+    padding: max(14px, env(safe-area-inset-top)) 18px calc(22px + env(safe-area-inset-bottom));
+    border-width: 0; border-radius: 0; overflow: hidden; isolation: isolate; color: #fff; border: 1px solid #1f1c2b;
     background: radial-gradient(80% 110% at 85% 15%, rgba(106, 67, 255, .32), transparent 60%), radial-gradient(70% 90% at 0% 115%, rgba(255, 92, 168, .16), transparent 60%), #07060b; box-shadow: none; }
   html[data-view="home"] .top::before { content: ""; display: block; position: absolute; inset: 0; z-index: -2; pointer-events: none;
     background-image: radial-gradient(rgba(255, 255, 255, .13) 1px, transparent 1.3px); background-size: 22px 22px;
@@ -997,7 +1001,7 @@ tbody tr:hover { background: var(--hover); }
   html[data-view="home"] .q-hero-cta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
   html[data-view="home"] .q-hgoal, html[data-view="home"] .q-launch.wide { grid-column: 1 / -1; }
   html[data-view="home"] #dashboard { display: none; }
-  html[data-view="home"] .q-hero-chips { display: none; } /* Ryan, 14/12 : pas de petits widgets en bas de l'accueil */
+  html[data-view="home"] .q-hero-chips { display: flex; gap: 6px 14px; margin-top: 16px; }
   html[data-view="home"] .q-hchip { font-size: 12.5px; }
   html[data-view="home"] .q-hchip.call { display: none; }
   html[data-view="home"] .q-hero-art { display: block; top: 34px; right: -46px; width: 320px; height: 280px; }
