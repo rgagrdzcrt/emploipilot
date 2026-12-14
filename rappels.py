@@ -3,18 +3,19 @@
 Lancé toutes les demi-heures (à 7 et 37) par .github/workflows/rappels.yml : planification GitHub, et réveil
 externe qui lance le workflow (GitHub saute beaucoup de passages planifiés). Lit les candidatures du gist de
 synchronisation (zcrt-suivi.json, mis à jour par le site peu après chaque modification). Objectif : deux sessions
-de 25 candidatures par jour, à l'heure de Paris. Envoie :
+de 30 candidatures par jour (60 au total), à l'heure de Paris (60 depuis le 14/12/2026, avant 2 × 25). Envoie :
 - une invitation chaque jour, au premier passage après 9 h ;
 - un rappel toutes les 30 min entre 9 h et 21 h 59 tant que la journée n'est pas bouclée, sur un ton de coach
   qui insiste (et plus fort le soir) : messages variés selon l'heure, l'avancement et la série de jours ;
-- un message à la fin de la session 1 (25) et à la fin de la journée (50) ;
+- un message à la fin de la session 1 (30) et à la fin de la journée (60) ;
 - pour chaque entretien daté sur le site (interviewAt, heure de Paris) : un rappel la veille à partir de 18 h,
   puis un autre dans les 2 h qui précèdent (14/12/2026) ;
 - le bilan de la semaine, le dimanche au premier passage après 19 h (14/12/2026).
 Ce qui a déjà été envoyé est gardé dans zcrt-rappels.json, dans le même gist (« iv » et « week » d'un jour à l'autre).
 
 SESSION_GOAL et SESSIONS reprennent le réglage du site (pilot.js : objectif d'une session, GOAL_SESSIONS).
-Si l'objectif d'une session change dans « Mes infos », le site change mais ce script garde 25 : à aligner à la main.
+Si l'objectif d'une session change dans « Mes infos », le site change mais ce script garde 30 : à aligner à la main
+(les messages suivent SESSION_GOAL et DAY_GOAL : {goal} et {day}).
 
 Lancer : python rappels.py   |   tests : python -m unittest discover -s tests -p "test_rappels.py"
 """
@@ -29,7 +30,7 @@ import mail
 
 RAPPELS_FILE = "zcrt-rappels.json"
 PARIS = "Europe/Paris"
-SESSION_GOAL = 25     # candidatures par session
+SESSION_GOAL = 30     # candidatures par session (14/12/2026, avant 25)
 SESSIONS = 2          # sessions par jour
 DAY_GOAL = SESSION_GOAL * SESSIONS
 HOURS = range(9, 22)  # rappels entre 9 h et 21 h 59, heure de Paris
@@ -50,54 +51,54 @@ class Rappel(NamedTuple):
 # Messages des rappels, par avancement (zero : rien envoyé, s1 : session 1 en cours, s2 : session 2) et moment.
 # Chaque passage en prend un différent ; {sent} : envoyées aujourd'hui, {left} : restantes pour la session en cours.
 INVITES = (
-    ("sunrise", "Nouvelle journée, nouvelles candidatures", "Au programme : 2 sessions de 25. On attaque la première ?"),
-    ("dart", "Objectif du jour : 50", "2 sessions de 25 candidatures. La première commence quand tu veux… genre maintenant."),
-    ("coffee", "Café, puis session 1", "25 candidatures pour lancer la journée, 25 de plus après. C'est parti ?"),
+    ("sunrise", "Nouvelle journée, nouvelles candidatures", "Au programme : 2 sessions de {goal}. On attaque la première ?"),
+    ("dart", "Objectif du jour : {day}", "2 sessions de {goal} candidatures. La première commence quand tu veux… genre maintenant."),
+    ("coffee", "Café, puis session 1", "{goal} candidatures pour lancer la journée, {goal} de plus après. C'est parti ?"),
 )
 INVITE_STARTED = ("muscle", "Déjà {sent} au compteur",
-                  "Encore {left} pour finir la session 1, puis 25 pour la session 2. Tu gères.")
+                  "Encore {left} pour finir la session 1, puis {goal} pour la session 2. Tu gères.")
 NUDGES = {
     ("zero", "matin"): (
-        ("alarm_clock", "C'est l'heure de ta session", "Session 1 : 0/25. Ouvre tes offres, on y va."),
-        ("point_right", "Psst… ta session 1", "25 candidatures et ta matinée est réussie. Allez, la première !"),
-        ("coffee", "Le café est bu ?", "Alors c'est l'heure : session 1, 0/25."),
-        ("dart", "Mission du matin", "25 candidatures. Tu les fais, je me tais. Marché conclu ?"),
+        ("alarm_clock", "C'est l'heure de ta session", "Session 1 : 0/{goal}. Ouvre tes offres, on y va."),
+        ("point_right", "Psst… ta session 1", "{goal} candidatures et ta matinée est réussie. Allez, la première !"),
+        ("coffee", "Le café est bu ?", "Alors c'est l'heure : session 1, 0/{goal}."),
+        ("dart", "Mission du matin", "{goal} candidatures. Tu les fais, je me tais. Marché conclu ?"),
     ),
     ("zero", "aprem"): (
-        ("eyes", "Toujours 0/25…", "Ce n'est pas que je te surveille, mais tes offres t'attendent depuis ce matin."),
-        ("sweat_smile", "Je vais continuer, tu sais", "Une session de 25 et je te laisse tranquille. Promis."),
+        ("eyes", "Toujours 0/{goal}…", "Ce n'est pas que je te surveille, mais tes offres t'attendent depuis ce matin."),
+        ("sweat_smile", "Je vais continuer, tu sais", "Une session de {goal} et je te laisse tranquille. Promis."),
         ("hourglass_flowing_sand", "La journée avance", "Toujours aucune candidature. Commence par une seule, la suite viendra."),
         ("pleading_face", "Tes offres se sentent seules", "Elles attendent ta candidature depuis ce matin. Juste une session ?"),
         ("point_right", "Allez, 10 minutes", "Pas besoin d'y passer l'après-midi : lance la session 1, on verra après."),
     ),
     ("zero", "soir"): (
-        ("rotating_light", "Alerte journée vide", "0/25 aujourd'hui. Une session ce soir et la journée est sauvée."),
+        ("rotating_light", "Alerte journée vide", "0/{goal} aujourd'hui. Une session ce soir et la journée est sauvée."),
         ("triumph", "On ne lâche rien", "Il reste quelques heures. Lance ta session 1, même courte."),
-        ("loudspeaker", "Appel du soir", "Tes 25 candidatures ne vont pas s'envoyer toutes seules. Maintenant ?"),
-        ("crescent_moon", "Avant de dormir…", "Une session de 25 et tu te couches avec une journée réussie."),
-        ("sweat_smile", "Je ne vais pas te lâcher", "Toujours 0/25. Une session et je te laisse tranquille ce soir."),
+        ("loudspeaker", "Appel du soir", "Tes {goal} candidatures ne vont pas s'envoyer toutes seules. Maintenant ?"),
+        ("crescent_moon", "Avant de dormir…", "Une session de {goal} et tu te couches avec une journée réussie."),
+        ("sweat_smile", "Je ne vais pas te lâcher", "Toujours 0/{goal}. Une session et je te laisse tranquille ce soir."),
     ),
     ("s1", "jour"): (
-        ("muscle", "Session 1 : {sent}/25", "Plus que {left}. C'est lancé, ne t'arrête pas maintenant !"),
-        ("fire", "Ça chauffe !", "{sent}/25 : encore {left} et la session 1 est bouclée."),
+        ("muscle", "Session 1 : {sent}/{goal}", "Plus que {left}. C'est lancé, ne t'arrête pas maintenant !"),
+        ("fire", "Ça chauffe !", "{sent}/{goal} : encore {left} et la session 1 est bouclée."),
         ("point_right", "Ne laisse pas ta session en plan", "{sent} faites, {left} à faire. On finit ?"),
-        ("zap", "Continue sur ta lancée", "{sent}/25. Encore {left} et la moitié de la journée est faite."),
+        ("zap", "Continue sur ta lancée", "{sent}/{goal}. Encore {left} et la moitié de la journée est faite."),
     ),
     ("s1", "soir"): (
-        ("hourglass_flowing_sand", "Finis ta session 1", "{sent}/25. Encore {left} avant la fin de la journée !"),
-        ("triumph", "Allez, on termine", "Session 1 à {sent}/25. Plus que {left}, c'est faisable ce soir."),
+        ("hourglass_flowing_sand", "Finis ta session 1", "{sent}/{goal}. Encore {left} avant la fin de la journée !"),
+        ("triumph", "Allez, on termine", "Session 1 à {sent}/{goal}. Plus que {left}, c'est faisable ce soir."),
         ("fire", "Ne casse pas ton élan", "{sent} candidatures aujourd'hui. Encore {left} pour finir la session 1."),
     ),
     ("s2", "jour"): (
-        ("rocket", "Session 2 : {sent}/50", "Session 1 faite ✅ Encore {left} pour boucler la journée."),
+        ("rocket", "Session 2 : {sent}/{day}", "Session 1 faite ✅ Encore {left} pour boucler la journée."),
         ("dart", "Plus qu'une session", "Le plus dur est fait. Encore {left} candidatures et c'est gagné."),
-        ("zap", "La session 2 t'attend", "{sent} aujourd'hui, bravo. Mais l'objectif, c'est 50 : encore {left} !"),
+        ("zap", "La session 2 t'attend", "{sent} aujourd'hui, bravo. Mais l'objectif, c'est {day} : encore {left} !"),
         ("muscle", "À mi-parcours", "{sent} candidatures, c'est déjà bien. Encore {left} pour finir en beauté."),
     ),
     ("s2", "soir"): (
-        ("crescent_moon", "Termine en beauté", "{sent}/50. Encore {left} et la journée est bouclée."),
+        ("crescent_moon", "Termine en beauté", "{sent}/{day}. Encore {left} et la journée est bouclée."),
         ("triumph", "Si près du but", "Plus que {left} pour tes 2 sessions. Tu ne vas pas t'arrêter là ?"),
-        ("hourglass_flowing_sand", "Dernière ligne droite", "{sent}/50 : encore {left} avant ce soir !"),
+        ("hourglass_flowing_sand", "Dernière ligne droite", "{sent}/{day} : encore {left} avant ce soir !"),
     ),
 }
 
@@ -144,7 +145,7 @@ def pick(options, now):
 
 def fill(text, sent):
     left = SESSION_GOAL - sent if sent < SESSION_GOAL else DAY_GOAL - sent
-    return text.format(sent=sent, left=left)
+    return text.format(sent=sent, left=left, goal=SESSION_GOAL, day=DAY_GOAL)
 
 
 def invite(sent, now, streak):

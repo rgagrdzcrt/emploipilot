@@ -548,9 +548,9 @@ function today() { return new Date().toLocaleDateString('sv-SE'); }
 
 /* ---------- Objectif du jour ---------- */
 
-const DEFAULT_DAILY_GOAL = 25;   // objectif d'une session (12/12/2026)
-const GOAL_SESSIONS = 2;         // deux sessions par jour : 2 × 25 (12/12/2026)
-const DAY_CAP = 50;              // plafond : au-delà, un avertissement (la qualité passe avant le volume)
+const DEFAULT_DAILY_GOAL = 30;   // objectif d'une session (14/12/2026, avant 25)
+const GOAL_SESSIONS = 2;         // deux sessions par jour : 2 × 30 = 60 (14/12/2026)
+const DAY_CAP = 60;              // plafond : au-delà, un avertissement (la qualité passe avant le volume)
 let lastGoalCount = null;
 
 /** Objectif d'une session (le réglage « Objectif » des critères). */
@@ -1621,6 +1621,12 @@ function pilotInit() {
   if (!profile.goalMigrated) {
     if (Number(profile.dailyGoal) === 10) delete profile.dailyGoal;
     profile.goalMigrated = true;
+    store(PROFILE, JSON.stringify(profile));
+  }
+  // Objectif passé de 2 × 25 à 2 × 30 (14/12/2026) : un 25 enregistré dans « Mes infos » suit le nouveau défaut.
+  if (!profile.goal30Migrated) {
+    if (Number(profile.dailyGoal) === 25) delete profile.dailyGoal;
+    profile.goal30Migrated = true;
     store(PROFILE, JSON.stringify(profile));
   }
   // Archivage des candidatures jusqu'au 12/12/2026 : une seule fois (voir archiveOldApplications).

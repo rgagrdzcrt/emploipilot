@@ -64,7 +64,7 @@ class Logique(unittest.TestCase):
         items = rappels.plan(10, at(9, 7), day())
         self.assertEqual(keys(items), ["invite"])
         self.assertEqual(items[0].title, "Déjà 10 au compteur")
-        self.assertIn("Encore 15", items[0].message)
+        self.assertIn("Encore 20", items[0].message)
 
     def test_rappel_toutes_les_30_minutes_meme_avec_un_demarrage_decale(self):
         premier = at(9, 7, 40).timestamp()
@@ -77,17 +77,17 @@ class Logique(unittest.TestCase):
         self.assertIn(rien.title, titles(rappels.NUDGES[("zero", "matin")]))
         s1 = rappels.plan(12, at(14, 7), day(done=["invite"]))[0]
         self.assertIn(s1.title, titles(rappels.NUDGES[("s1", "jour")], 12))
-        self.assertIn("13", s1.title + s1.message)  # 25 - 12
-        s2 = rappels.plan(30, at(15, 7), day(done=["invite", "session1"]))[0]
-        self.assertIn(s2.title, titles(rappels.NUDGES[("s2", "jour")], 30))
-        self.assertIn("20", s2.message)  # 50 - 30
+        self.assertIn("18", s1.title + s1.message)  # 30 - 12
+        s2 = rappels.plan(35, at(15, 7), day(done=["invite", "session1"]))[0]
+        self.assertIn(s2.title, titles(rappels.NUDGES[("s2", "jour")], 35))
+        self.assertIn("25", s2.message)  # 60 - 35
         self.assertFalse(s2.urgent)
 
     def test_le_soir_les_rappels_insistent(self):
         items = rappels.plan(0, at(19, 7), day(done=["invite"]))
         self.assertIn(items[0].title, titles(rappels.NUDGES[("zero", "soir")]))
         self.assertTrue(items[0].urgent)
-        self.assertTrue(rappels.plan(30, at(20, 37), day(done=["invite", "session1"]))[0].urgent)
+        self.assertTrue(rappels.plan(35, at(20, 37), day(done=["invite", "session1"]))[0].urgent)
 
     def test_la_serie_est_en_jeu_tant_que_rien_n_est_envoye(self):
         rien = rappels.plan(0, at(15, 7), day(done=["invite"]), streak=4)[0]
@@ -105,23 +105,23 @@ class Logique(unittest.TestCase):
         modeles = [*rappels.INVITES, rappels.INVITE_STARTED]
         for liste in rappels.NUDGES.values():
             modeles.extend(liste)
-        for sent in (0, 1, 12, 24, 25, 37, 49):
+        for sent in (0, 1, 12, 29, 30, 37, 59):
             for tag, title, message in modeles:
                 self.assertTrue(tag.isidentifier())
                 self.assertLessEqual(len(rappels.fill(title, sent)), 45)
                 self.assertLessEqual(len(rappels.fill(message, sent)), 110)
 
     def test_fin_de_session_1_annoncee_une_fois(self):
-        items = rappels.plan(25, at(14), day())
+        items = rappels.plan(30, at(14), day())
         self.assertEqual(keys(items), ["session1"])
-        self.assertIn("encore 25", items[0].message)
-        self.assertEqual(keys(rappels.plan(26, at(14, 30), day(done=["session1"]))), ["nudge"])
+        self.assertIn("encore 30", items[0].message)
+        self.assertEqual(keys(rappels.plan(31, at(14, 30), day(done=["session1"]))), ["nudge"])
 
     def test_journee_bouclee_annoncee_une_fois(self):
-        items = rappels.plan(50, at(18), day(done=["session1"]), streak=5)
+        items = rappels.plan(60, at(18), day(done=["session1"]), streak=5)
         self.assertEqual(keys(items), ["done"])
         self.assertIn("Série : 5 jours", items[0].message)
-        self.assertEqual(rappels.plan(55, at(19), day(done=["session1", "done"])), [])
+        self.assertEqual(rappels.plan(65, at(19), day(done=["session1", "done"])), [])
 
     def test_pas_de_rappel_la_nuit_mais_fin_de_session_oui(self):
         self.assertEqual(rappels.plan(10, at(22), day()), [])
@@ -167,7 +167,7 @@ class Passage(unittest.TestCase):
         return envoyes, ecritures
 
     def test_fin_de_session_puis_rappel_puis_silence(self):
-        entries = {str(i): {"appliedDate": "2026-12-12"} for i in range(25)}
+        entries = {str(i): {"appliedDate": "2026-12-12"} for i in range(30)}
         envoyes, ecritures = self.passage(entries, None, at(14))
         self.assertEqual(envoyes, ["Session 1 bouclée !"])
         etat = json.loads(ecritures[0])
@@ -175,7 +175,7 @@ class Passage(unittest.TestCase):
 
         envoyes, ecritures = self.passage(entries, etat, at(14, 7))
         self.assertEqual(len(envoyes), 1)
-        self.assertIn(envoyes[0], titles(rappels.NUDGES[("s2", "jour")], 25))
+        self.assertIn(envoyes[0], titles(rappels.NUDGES[("s2", "jour")], 30))
         etat = json.loads(ecritures[0])
 
         self.assertEqual(self.passage(entries, etat, at(14, 20)), ([], []))
