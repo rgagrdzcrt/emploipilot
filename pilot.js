@@ -431,7 +431,7 @@ function hidingType(o) {
   return JOB_TYPES.find(t => hidden.includes(t.id) && matchesType(t, o) && (!stockiste || STOCKISTE_TYPES_KEPT.includes(t.id)));
 }
 
-/** Départements masqués du profil (Ryan : le 77 depuis le 14/12/2026). */
+/** Départements masqués du profil (aucun pour Ryan depuis le 13/12/2026 : le trajet décide). */
 function zoneHides(o) {
   const z = ACTIVE_PROFILE.zones;
   return !!z && (z.hidden || []).includes(deptOf(o));
@@ -514,21 +514,23 @@ function travelLabel(o) {
   return '';
 }
 
-/** Nouvelles offres trop loin. Par défaut : plus de 60 min hors Paris et 93 (ces deux-là toujours gardés),
- * offres sans temps connu gardées. Profil avec `trajet` (Ryan, 14/12/2026) : plus de maxMin minutes
- * partout ; sans temps ni distance (lieu donné au département seulement), gardées dans `sansTemps` seulement. */
+/** Nouvelles offres trop loin. Paris et 93 toujours gardés. Par défaut : plus de 60 min ailleurs, offres
+ * sans temps connu gardées. Profil avec `trajet` (Ryan, 14/12/2026) : plus de maxMin minutes, sauf à
+ * procheKm km ou moins à vol d'oiseau ; sans temps ni distance (lieu donné au département seulement),
+ * gardée dans `sansTemps` seulement. */
 const TRAJET = ACTIVE_PROFILE.trajet || null;
 const ZONES_TOUJOURS_GARDEES = ['75', '93'];
 const MAX_TRAJET_HORS_PARIS = (TRAJET && TRAJET.maxMin) || 60;
 function isTooFar(o) {
-  if ((o.status || 'À examiner') !== 'À examiner') return false;
+  if ((o.status || 'À examiner') !== 'À examiner' || ZONES_TOUJOURS_GARDEES.includes(deptOf(o))) return false;
   const cost = travelCost(o), known = cost < 1e6;
-  if (!TRAJET) return !ZONES_TOUJOURS_GARDEES.includes(deptOf(o)) && known && cost > MAX_TRAJET_HORS_PARIS;
+  if (!TRAJET) return known && cost > MAX_TRAJET_HORS_PARIS;
+  if (typeof o.km === 'number' && o.km <= (TRAJET.procheKm || 0)) return false;
   return known ? cost > MAX_TRAJET_HORS_PARIS : !(TRAJET.sansTemps || []).includes(deptOf(o));
 }
 function tooFarReason(o) {
   const cost = travelCost(o);
-  return cost < 1e6 ? 'trajet ≈ ' + Math.round(cost) + ' min, plus d’une heure'
+  return cost < 1e6 ? 'trajet ≈ ' + Math.round(cost) + ' min' + (typeof o.km === 'number' ? ' (' + String(o.km).replace('.', ',') + ' km)' : '') + ', plus d’une heure'
     : 'lieu imprécis' + (deptOf(o) ? ' (' + deptOf(o) + ')' : '') + ', trajet inconnu';
 }
 

@@ -107,13 +107,16 @@ const ZCRT_PROFILES = {
     // à relancer ou refus) sont supprimées partout (pilot.js, isPurged). Les entretiens restent.
     purgeSentBefore: Date.UTC(2026, 10, 12),
     // Zones : le 92, le 77 et le 95, masqués le 12/12/2026, sont de nouveau affichés le 13/12/2026
-    // (choix de Ryan, pour viser 50 offres par jour). Le 14/12/2026, Ryan ne veut plus rien à plus d'une
-    // heure : le 77 est masqué (24 offres sur 27 au-delà d'une heure, les autres à 58 min).
-    zones: { hidden: ['77'] },
-    // Trajet (pilot.js, isTooFar ; 14/12/2026) : plus de 60 min en transports depuis Bondy, masquée partout,
-    // Paris et 93 compris. Sans temps connu (lieu donné au département seulement, « Val-de-Marne (94) »),
-    // seules les offres de Paris et du 93 restent : ailleurs, la plupart dépassent l'heure.
-    trajet: { maxMin: 60, sansTemps: ['75', '93'] },
+    // (choix de Ryan, pour viser 50 offres par jour). Aucun département masqué en entier : c'est le trajet
+    // qui décide (le 77 masqué le 14/12 au matin cachait aussi Chelles et Mitry-Mory, proches de Bondy).
+    zones: { hidden: [] },
+    // Trajet (pilot.js, isTooFar ; 14/12/2026, Ryan : « pas plus d'une heure », mais Roissy et Tremblay
+    // gardés). Paris et 93 toujours gardés. Ailleurs, masquée si plus de maxMin minutes en transports,
+    // sauf à procheKm km ou moins de Bondy à vol d'oiseau : le calcul part d'un point loin de la gare et
+    // gonfle les trajets courts (Rosny, 3 km : 45 min ; Tremblay, 10 km : 70 min). Lieu donné au
+    // département seulement : gardé dans sansTemps (95 : 15 offres sur 20 proches), masqué dans le 77,
+    // le 92 et le 94 (la plupart à plus d'une heure).
+    trajet: { maxMin: 60, procheKm: 12, sansTemps: ['95'] },
     // Offres non voulues (mêmes règles que collect.py) : retirées de « À postuler ».
     unwanted: {
       // Autre métier, poste trop senior, cariste / CACES, poste mêlé de vente.
