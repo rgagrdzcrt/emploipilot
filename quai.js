@@ -158,7 +158,7 @@ function quaiCard(o) {
     + (sec ? `<span class="q-sector${key ? ' key' : ''}">${key ? ic(sec === 'sante' ? 'health' : 'warehouse') : ''}${esc(sectorLabel(sec))}</span>` : '')
     + `</div></div><div class="job-meta"><span>${ic('pin')}${esc(o.location || 'Lieu non précisé')}</span>`
     + (travelLabel(o) ? `<span class="travel">${ic('route')}${esc(uiTravel(o))}</span>` : '')
-    + uiContract(o.contract) + repeatBadge(o)
+    + quaiVagueBadge(o) + uiContract(o.contract) + repeatBadge(o) + quaiSentBadge(o)
     + (why ? `<span class="hidden-why">${ic('eyeoff')}Masquée : ${esc(why)}</span>` : '')
     + `</div>${quaiDesc(o)}`
     + (adzuna ? '<div class="job-tags"><a class="source-credit" href="https://www.adzuna.fr/" target="_blank" rel="noopener">Adzuna</a></div>' : '')
@@ -172,7 +172,7 @@ function quaiPilotHead(o, cat, total) {
   return `<div class="pilot-head q-head"><button class="ghost icon-btn q-close" data-act="close" aria-label="Fermer (Échap)" title="Fermer (Échap)">${ic('x')}</button>`
     + `<span class="q-count">${label}${pilot.single ? '' : ` · ${n} / ${total}`}</span>${pilotCatPill(cat)}</div>`
     + (pilot.single ? '' : `<div class="q-progress" role="progressbar" aria-label="Avancement" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${n}"><i style="width:${Math.round(n / Math.max(1, total) * 100)}%"></i></div>`)
-    + `<div class="q-tags">${tierBadge(o)}${sectorBadge(o)}${repeatBadge(o)}</div>`
+    + `<div class="q-tags">${tierBadge(o)}${sectorBadge(o)}${repeatBadge(o)}${quaiVagueBadge(o)}${quaiSentBadge(o)}</div>`
     + `<h2 title="${esc(o.title)}">${esc(quaiTitle(o.title, o.company))}</h2><div class="job-meta">${metaLine(o)}</div>`;
 }
 
@@ -331,12 +331,17 @@ function quaiHeroHtml() {
     : `Tout est à jour. Les prochaines offres arrivent vers ${quaiNextCollect()}.`;
   const streak = typeof dayStreak === 'function' ? dayStreak() : 0;
   const week = dayHistory(7).reduce((n, d) => n + d.count, 0) + done;
+  const next = offers.filter(o => o.status === 'Entretien' && o.interviewAt && new Date(o.interviewAt) > new Date())
+    .sort((a, b) => String(a.interviewAt).localeCompare(String(b.interviewAt)))[0];
+  const ivSoon = next && new Date(next.interviewAt) - Date.now() < 2 * 864e5
+    ? `Entretien ${uiIvLabel(next.interviewAt)} chez <b>${esc(next.company || '')}</b> 💼 ` : '';
   const chips = [
+    `<button type="button" class="q-hchip call" data-qcall>${ic('phone')}On m’appelle</button>`,
     streak >= 2 && `<span class="q-hchip fire">${ic('flame')}${streak} jours d’affilée</span>`,
     `<span class="q-hchip">${ic('send')}<b>${week}</b> envoyée${s(week)} en 7 jours</span>`,
     `<span class="q-hchip">${ic('clock')}Collecte vers ${quaiNextCollect()}</span>`,
   ].filter(Boolean).join('');
-  return { line, chips };
+  return { line: ivSoon + line, chips };
 }
 
 /** Plus rien à trier : un écran utile au lieu de « aucune offre ne correspond » (13/12/2026). */
@@ -418,7 +423,12 @@ function quaiHome() {
   watch.innerHTML = `<span class="q-watch-h">${chip('bell', 'amber')}À surveiller</span><div class="q-list" id="qWatch"></div>`;
   const sync = bar.querySelector('.sync-state');
   if (sync) bar.insertBefore(watch, sync); else bar.append(watch);
-  watch.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) quaiGo(b.dataset.go); });
+  watch.addEventListener('click', e => {
+    const iv = e.target.closest('[data-iv-open]');
+    if (iv) return ivAsk(iv.dataset.ivOpen);
+    const b = e.target.closest('[data-go]');
+    if (b) quaiGo(b.dataset.go);
+  });
 }
 
 /** Liste des offres : lien « Masquées » (remplace la case de compteurs). */
@@ -484,17 +494,19 @@ function quaiGo(dest) {
   }[dest] || (() => tab(dest)))();
 }
 
-/** Bloc « À surveiller » : entretiens. */
+/** Bloc « À surveiller » : entretiens à venir, datés (ou « Date à ajouter »), le plus proche en premier. */
 function quaiWatchHtml() {
-  const talks = offers.filter(o => o.status === 'Entretien').length;
-  const s = n => (n > 1 ? 's' : '');
-  const rows = [
-    talks && ['entretiens', 'talk', 'calendar', `${talks} entretien${s(talks)}`, 'Suivi des candidatures'],
-  ].filter(Boolean);
-  return rows.length
-    ? rows.map(([go, tone, icon, t, sub]) => `<button type="button" class="q-li" data-go="${go}"><span class="q-ico ${tone}">${ic(icon)}</span>`
-      + `<span class="q-li-t"><b>${t}</b><small>${sub}</small></span>${ic('chev', 'q-chev')}</button>`).join('')
-    : `<p class="q-calm">${ic('check')}Rien en attente : place au tri.</p>`;
+  const soon = Date.now() - 3 * 3600e3; // un entretien reste affiché 3 h après son heure
+  const talks = offers.filter(o => o.status === 'Entretien')
+    .map(o => ({ o, t: o.interviewAt ? new Date(o.interviewAt).getTime() : Infinity }))
+    .filter(x => !(x.t < soon))
+    .sort((a, b) => a.t - b.t);
+  const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
+  return talks.length
+    ? talks.map(({ o, t }) => `<button type="button" class="q-li" data-iv-open="${o.id}"><span class="q-ico talk">${ic('calendar')}</span>`
+      + `<span class="q-li-t"><b>${t < Infinity ? 'Entretien ' + uiIvLabel(o.interviewAt) : 'Entretien : date à ajouter'}</b>`
+      + `<small>${esc(o.company || '')} · ${esc(quaiTitle(o.title, o.company))}</small></span>${ic('chev', 'q-chev')}</button>`).join('')
+    : `<p class="q-calm">${ic('check')}Aucun entretien prévu : place aux candidatures.</p>`;
 }
 
 /** Historique des jours : une colonne par jour (7 derniers jours, jusqu'à hier), hauteur selon le nombre de
@@ -569,6 +581,8 @@ function quaiRefresh() {
     const count = document.getElementById('resultCount');
     if (count) count.textContent = '';
   }
+  const month = document.getElementById('qMonth');
+  if (month) month.innerHTML = quaiMonthHtml();
   quaiMarkFilters();
   quaiRailTop();
 }
@@ -589,6 +603,139 @@ function quaiSync(text, error) {
     btn.setAttribute('aria-label', 'Synchro : ' + t);
     btn.querySelector('use')?.setAttribute('href', state === 'err' ? '#i-cloudx' : state === 'ok' ? '#i-cloudok' : '#i-cloud');
   }
+}
+
+/* ---------- 14/12/2026 : lieu à vérifier, déjà postulé, « On m'appelle », calendrier du mois ---------- */
+
+/** Offre collectée dont le lieu n'est donné qu'au département (« Val-de-Marne (94) ») : ni distance ni trajet. */
+function quaiVagueBadge(o) {
+  if (!o.source || typeof o.km === 'number' || typeof o.trajetMin === 'number') return '';
+  return `<span class="q-vague" title="L’annonce ne donne que le département : vérifie l’adresse avant de postuler.">${ic('pin')}Lieu à vérifier</span>`;
+}
+
+/** Même entreprise et même poste (titre court) déjà envoyés : la plus ancienne candidature. Index refait à chaque rendu. */
+let quaiSentIndex = null;
+function quaiSentKey(o) { return norm(o.company) + '|' + norm(quaiTitle(o.title, o.company)); }
+function quaiAlreadySent(o) {
+  if (o.appliedDate || !o.company) return null;
+  if (!quaiSentIndex) {
+    quaiSentIndex = new Map();
+    offers.forEach(x => {
+      if (!x.appliedDate || !x.company) return;
+      const k = quaiSentKey(x), seen = quaiSentIndex.get(k);
+      if (!seen || x.appliedDate < seen.appliedDate) quaiSentIndex.set(k, x);
+    });
+    setTimeout(() => { quaiSentIndex = null; });
+  }
+  const hit = quaiSentIndex.get(quaiSentKey(o));
+  return hit && hit.id !== o.id ? hit : null;
+}
+function quaiSentBadge(o) {
+  const hit = quaiAlreadySent(o);
+  if (!hit) return '';
+  const day = uiDay(hit.appliedDate), place = (hit.location || '').split(/[,(]/)[0].trim();
+  // Même intitulé complet au même endroit : l'annonce est republiée. Sinon : poste voisin chez la même entreprise.
+  const same = contentKey(hit) === contentKey(o);
+  return `<span class="q-sent${same ? '' : ' near'}" title="${esc(`Candidature du ${day} chez ${hit.company} : ${hit.title}${place ? ', ' + place : ''}`)}">`
+    + `${ic('check')}${same ? 'Déjà postulé le ' + day : `Poste proche postulé le ${day}${place && placeKey(hit.location) !== placeKey(o.location) ? ' (' + esc(place) + ')' : ''}`}</span>`;
+}
+
+/** « On m'appelle » : retrouver une candidature (archivées comprises) par entreprise, poste ou ville. */
+const QUAI_CALL_STATUSES = ['Candidature envoyée', 'À relancer', 'Entretien', 'Refus', 'Archivée'];
+function quaiCallOpen() {
+  let m = document.getElementById('qCall');
+  if (!m) {
+    document.body.insertAdjacentHTML('beforeend', `<div class="modal q-call" id="qCall"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="qCallT">`
+      + `<div class="panel-head"><h2 id="qCallT">${ic('phone')}Qui t’appelle ?</h2><button class="ghost icon-btn" type="button" data-qcall-close aria-label="Fermer">${ic('x')}</button></div>`
+      + `<label class="search-box">${ic('search')}<input id="qCallQ" type="search" placeholder="Entreprise, poste ou ville…" autocomplete="off" aria-label="Rechercher une candidature"></label>`
+      + '<div class="q-call-res" id="qCallRes" aria-live="polite"></div></div></div>');
+    m = document.getElementById('qCall');
+    m.addEventListener('click', e => {
+      if (e.target === m || e.target.closest('[data-qcall-close]')) return m.classList.remove('open');
+      const p = e.target.closest('[data-prep]');
+      if (p) { m.classList.remove('open'); prep(p.dataset.prep); }
+    });
+    document.getElementById('qCallQ').addEventListener('input', quaiCallSearch);
+  }
+  document.getElementById('qCallQ').value = '';
+  quaiCallSearch();
+  m.classList.add('open');
+  setTimeout(() => document.getElementById('qCallQ')?.focus(), 60);
+}
+function quaiCallPool() {
+  return offers.filter(o => o.appliedDate || QUAI_CALL_STATUSES.includes(o.status));
+}
+function quaiCallSearch() {
+  const raw = document.getElementById('qCallQ').value.trim(), box = document.getElementById('qCallRes');
+  const pool = quaiCallPool(), words = raw.split(/\s+/).map(norm).filter(Boolean);
+  if (!words.length) {
+    box.innerHTML = `<p class="q-call-hint">Tape le nom que tu entends au téléphone : tu retrouves le poste, la date de ta candidature et l’annonce. <b>${pool.length}</b> candidatures, archivées comprises.</p>`;
+    return;
+  }
+  const list = pool.filter(o => { const t = norm([o.company, o.title, o.location].join(' ')); return words.every(w => t.includes(w)); })
+    .sort((a, b) => String(b.appliedDate || '').localeCompare(String(a.appliedDate || '')));
+  box.innerHTML = list.length
+    ? list.slice(0, 25).map(quaiCallRow).join('') + (list.length > 25 ? `<p class="q-call-hint">… et ${list.length - 25} autres : précise ta recherche.</p>` : '')
+    : `<p class="q-call-hint">Aucune candidature pour « ${esc(raw)} ». Essaie une partie du nom seulement (« Randstad », « Adecco »…).</p>`;
+}
+function quaiCallRow(o) {
+  const from = !o.archivedFrom || o.archivedFrom === 'À relancer' ? 'Candidature envoyée' : o.archivedFrom; // relances retirées le 12/12
+  const st = o.status === 'Archivée' ? from + ', archivée' : o.status === 'À relancer' ? 'Candidature envoyée' : o.status || 'Candidature envoyée';
+  const iv = o.status === 'Entretien' && o.interviewAt ? ` · entretien ${uiIvLabel(o.interviewAt)}` : '';
+  return `<article class="q-call-item">${uiLogo(o.company)}<div class="q-call-t"><b>${esc(o.company || 'Entreprise ?')}</b><span>${esc(o.title || '')}</span>`
+    + `<small>${ic('pin')}${esc(o.location || 'Lieu non précisé')}${o.contract ? ' · ' + esc(o.contract) : ''}</small>`
+    + `<small>${ic('send')}Candidature du ${o.appliedDate ? uiDay(o.appliedDate) : '—'} · ${esc(st)}${esc(iv)}</small>`
+    + `${quaiFactChips(quaiFacts(o.notes || ''))}</div><div class="q-call-act"><button type="button" class="secondary small-btn" data-prep="${o.id}">Lettre et détails</button>`
+    + (o.url ? `<a class="icon-link" href="${esc(o.url)}" target="_blank" rel="noopener" title="Ouvrir l’annonce" aria-label="Ouvrir l’annonce">${ic('external')}</a>` : '')
+    + '</div></article>';
+}
+
+/** Calendrier du mois (onglet Suivi) : une case par jour, couleur selon l'objectif du jour ; mois précédents. */
+let quaiMonthShift = 0;
+function quaiMonthHtml() {
+  const now = new Date(), first = new Date(now.getFullYear(), now.getMonth() + quaiMonthShift, 1);
+  const last = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
+  const counts = new Map();
+  offers.forEach(o => { if (o.appliedDate) counts.set(o.appliedDate, (counts.get(o.appliedDate) || 0) + 1); });
+  const goal = dayGoalOf(), today = now.toLocaleDateString('sv-SE');
+  let cells = ['lun', 'mar', 'mer', 'jeu', 'ven', 'sam', 'dim'].map(d => `<span class="q-cal-h">${d}</span>`).join('')
+    + '<span class="q-cal-pad"></span>'.repeat((first.getDay() + 6) % 7);
+  let total = 0, active = 0, best = 0, bestDay = 0;
+  for (let d = 1; d <= last; d++) {
+    const day = new Date(first.getFullYear(), first.getMonth(), d, 12), iso = day.toLocaleDateString('sv-SE'), n = counts.get(iso) || 0;
+    total += n;
+    if (n) active++;
+    if (n > best) { best = n; bestDay = d; }
+    const level = iso > today ? 'future' : n >= goal ? 'full' : n >= goal / 2 ? 'good' : n ? 'some' : 'none';
+    cells += `<span class="q-cal-d ${level}${iso === today ? ' today' : ''}" title="${n} candidature${n > 1 ? 's' : ''} le ${day.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}">`
+      + `<i>${d}</i>${n ? `<b>${n}</b>` : ''}</span>`;
+  }
+  const name = first.toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' });
+  return `<div class="q-month-top"><button type="button" class="ghost icon-btn q-month-prev" data-month="-1" aria-label="Mois précédent">${ic('chev')}</button>`
+    + `<h2>${name.charAt(0).toUpperCase() + name.slice(1)}</h2><button type="button" class="ghost icon-btn" data-month="1" aria-label="Mois suivant"${quaiMonthShift >= 0 ? ' disabled' : ''}>${ic('chev')}</button>`
+    + `<span class="q-month-legend"><i class="some"></i>quelques-unes<i class="good"></i>moitié de l’objectif<i class="full"></i>objectif atteint</span></div>`
+    + `<div class="q-cal">${cells}</div><p class="q-month-sum"><b>${total}</b> candidature${total > 1 ? 's' : ''} · <b>${active}</b> jour${active > 1 ? 's' : ''} actif${active > 1 ? 's' : ''}`
+    + (best ? ` · record : <b>${best}</b> le ${bestDay}` : '') + '</p>';
+}
+function quaiMonth() {
+  const sec = document.getElementById('applications');
+  if (!sec) return;
+  sec.insertAdjacentHTML('afterbegin', '<div class="panel q-month" id="qMonth"></div>');
+  sec.querySelector('#qMonth').addEventListener('click', e => {
+    const b = e.target.closest('[data-month]');
+    if (!b || b.disabled) return;
+    quaiMonthShift = Math.min(0, quaiMonthShift + Number(b.dataset.month));
+    document.getElementById('qMonth').innerHTML = quaiMonthHtml();
+  });
+  // « Tes derniers jours » (accueil) mène au calendrier.
+  document.querySelector('.q-days-top')?.insertAdjacentHTML('beforeend', '<button type="button" class="q-days-more" data-go="applications">Voir le mois</button>');
+  document.querySelector('.q-days')?.addEventListener('click', e => { if (e.target.closest('.q-days-more')) quaiGo('applications'); });
+  // Suivi : « On m'appelle » à côté de la recherche.
+  document.querySelector('#applications .apps-actions')?.insertAdjacentHTML('afterbegin',
+    `<button type="button" class="secondary" data-qcall>${ic('phone')}<span>On m’appelle</span></button>`);
+  document.querySelector('.top-actions')?.insertAdjacentHTML('afterbegin',
+    `<button class="ghost icon-btn q-callbtn" type="button" data-qcall aria-label="On m’appelle : retrouver une candidature" title="On m’appelle">${ic('phone')}</button>`);
+  document.addEventListener('click', e => { if (e.target.closest('[data-qcall]')) quaiCallOpen(); });
 }
 
 /* ---------- Branchements (Quai seulement) ---------- */
@@ -634,6 +781,7 @@ if (QUAI) {
     quaiHome();
     quaiResults();
     quaiFilters();
+    quaiMonth();
     quaiMore();
     addEventListener('resize', quaiRailTop);
     quaiThemeMark();

@@ -84,6 +84,87 @@ function uiDay(iso) {
   return isNaN(d) ? uiEsc(iso) : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
 }
 
+/* ---------- Entretiens datés (14/12/2026) ----------
+ * Passer une offre en « Entretien » demande le jour et l'heure (interviewAt, heure de Paris, « 2026-12-16T14:00 »).
+ * rappels.py envoie un rappel la veille et 2 h avant. « Ce n'est pas un entretien » remet la candidature
+ * en « Candidature envoyée » (l'ancien tri Gmail, retiré le 12/12, en posait parfois à tort). */
+function uiIvLabel(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return '';
+  const day = x => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+  const gap = Math.round((day(d) - day(new Date())) / 864e5);
+  const when = gap === 0 ? 'aujourd’hui' : gap === 1 ? 'demain' : gap === -1 ? 'hier'
+    : d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+  return when + ' à ' + d.getHours() + ' h' + (d.getMinutes() ? ' ' + String(d.getMinutes()).padStart(2, '0') : '');
+}
+
+function uiInterview(o) {
+  if (o.status !== 'Entretien') return '';
+  return o.interviewAt
+    ? `<button type="button" class="iv-when" onclick="ivAsk('${o.id}')" title="Modifier la date">${ic('calendar')}${uiIvLabel(o.interviewAt)}</button>`
+    : `<button type="button" class="iv-when iv-none" onclick="ivAsk('${o.id}')">${ic('calendar')}Date à ajouter</button>`;
+}
+
+function ivAsk(id) {
+  const o = offers.find(x => x.id === id);
+  if (!o) return;
+  let m = document.getElementById('ivModal');
+  if (!m) {
+    document.body.insertAdjacentHTML('beforeend', `<div class="modal" id="ivModal"><div class="modal-card iv-card" role="dialog" aria-modal="true" aria-labelledby="ivTitle">`
+      + `<div class="panel-head"><h2 id="ivTitle">Date de l’entretien</h2><button class="ghost icon-btn" type="button" data-iv="close" aria-label="Fermer">${ic('x')}</button></div>`
+      + '<p class="iv-who" id="ivWho"></p><form id="ivForm"><div class="two"><div class="field"><label for="ivDay">Jour</label><input id="ivDay" type="date" required></div>'
+      + '<div class="field"><label for="ivHour">Heure</label><input id="ivHour" type="time" step="300" required></div></div>'
+      + '<div class="field"><label for="ivInfo">Adresse ou infos (facultatif)</label><input id="ivInfo" placeholder="Adresse, nom du recruteur, visio…"></div>'
+      + '<p class="hint">Rappel sur ton téléphone la veille au soir et 2 h avant.</p>'
+      + '<div class="panel-foot iv-foot"><button type="submit">Enregistrer</button><button type="button" class="ghost" data-iv="close">Plus tard</button>'
+      + '<button type="button" class="ghost iv-not" data-iv="none">Ce n’est pas un entretien</button></div></form></div></div>');
+    m = document.getElementById('ivModal');
+    m.addEventListener('click', e => {
+      const a = e.target === m ? 'close' : e.target.closest('[data-iv]')?.dataset.iv;
+      if (a) ivAction(a);
+    });
+    document.getElementById('ivForm').addEventListener('submit', e => { e.preventDefault(); ivAction('save'); });
+  }
+  m.dataset.id = id;
+  document.getElementById('ivWho').textContent = [o.company, o.title].filter(Boolean).join(' · ');
+  const [day, hour] = String(o.interviewAt || '').split('T');
+  document.getElementById('ivDay').value = day || '';
+  document.getElementById('ivHour').value = (hour || '').slice(0, 5);
+  document.getElementById('ivInfo').value = o.interviewInfo || '';
+  m.classList.add('open');
+  setTimeout(() => document.getElementById('ivDay')?.focus(), 60);
+}
+
+function ivAction(action) {
+  const m = document.getElementById('ivModal');
+  const o = m && offers.find(x => x.id === m.dataset.id);
+  if (o && action === 'save') {
+    o.interviewAt = document.getElementById('ivDay').value + 'T' + document.getElementById('ivHour').value;
+    const info = document.getElementById('ivInfo').value.trim();
+    if (info) o.interviewInfo = info; else delete o.interviewInfo;
+    o.trackedAt = Date.now(); // la synchro envoie la date aux autres appareils et aux rappels
+    save();
+    toast('Entretien ' + uiIvLabel(o.interviewAt) + ' : rappel la veille et 2 h avant');
+  } else if (o && action === 'none') {
+    setTrack(o, o.appliedDate ? 'Candidature envoyée' : 'À postuler');
+    delete o.interviewAt;
+    delete o.interviewInfo;
+    save();
+    toast('Remise en « ' + o.status + ' »');
+  }
+  m?.classList.remove('open');
+}
+
+// Passage en « Entretien » (menus de statut, kanban) : demande la date. setStatus vient d'app.js, chargé après.
+document.addEventListener('DOMContentLoaded', () => {
+  const base = window.setStatus;
+  if (typeof base !== 'function') return;
+  window.setStatus = function (id, status) {
+    base(id, status);
+    if (status === 'Entretien') ivAsk(id);
+  };
+});
+
 function uiStatusSelect(o, extraClass) {
   const st = o.status || 'À examiner';
   return `<select class="status-select${extraClass ? ' ' + extraClass : ''}" aria-label="Changer le statut" onchange="setStatus('${o.id}',this.value)">${UI_ALL_STATUSES.map(s => `<option ${s === st ? 'selected' : ''}>${s}</option>`).join('')}</select>`;

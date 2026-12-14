@@ -1423,9 +1423,10 @@ function safeJson(text) {
   try { return JSON.parse(text || '{}') || {}; } catch (e) { return {}; }
 }
 
-// Les champs mail* venaient de l'ancien tri Gmail (retiré).
+// Les champs mail* venaient de l'ancien tri Gmail (retiré). archivedFrom / archivedAt (statut d'avant
+// l'archivage) et interviewAt / interviewInfo (entretien daté) suivent aussi d'un appareil à l'autre (14/12/2026).
 const TRACK_FIELDS = ['status', 'appliedDate', 'notes', 'notesEdited', 'trackedAt', 'relanceAuto', 'relanceDate',
-  'mailKind', 'mailAt', 'mailDate', 'mailSubject', 'mailFrom'];
+  'mailKind', 'mailAt', 'mailDate', 'mailSubject', 'mailFrom', 'archivedFrom', 'archivedAt', 'interviewAt', 'interviewInfo'];
 
 /** Applique l'état distant : pour chaque offre, la modification la plus récente gagne.
  * firstSync : première synchro de cet appareil. Le profil du gist (infos, modèles, critères)
