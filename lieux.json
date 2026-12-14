@@ -70,15 +70,6 @@
   "min": 87,
   "minAt": "2026-12-07"
  },
- "bessancourt||95": {
-  "dept": "95",
-  "km": 25.1,
-  "label": "Bessancourt",
-  "lat": 49.03776,
-  "lon": 2.20789,
-  "min": 89,
-  "minAt": "2026-12-06"
- },
  "bobigny|93000|93": {
   "dept": "93",
   "km": 3.1,
@@ -157,6 +148,15 @@
   "lat": 48.68978,
   "lon": 2.61659,
   "min": 118,
+  "minAt": "2026-12-14"
+ },
+ "bry-sur-marne||94": {
+  "dept": "94",
+  "km": 7.7,
+  "label": "Bry-sur-Marne",
+  "lat": 48.83925,
+  "lon": 2.52319,
+  "min": 64,
   "minAt": "2026-12-14"
  },
  "bussy-saint-georges||77": {
@@ -414,6 +414,15 @@
   "min": 45,
   "minAt": "2026-12-13"
  },
+ "garches||92": {
+  "dept": "92",
+  "km": 22.6,
+  "label": "Garches",
+  "lat": 48.84709,
+  "lon": 2.18829,
+  "min": 79,
+  "minAt": "2026-12-14"
+ },
  "garges-lès-gonesse-est||95": {
   "dept": "95",
   "km": 9.6,
@@ -599,6 +608,15 @@
   "lon": 2.28685,
   "min": 60,
   "minAt": "2026-12-13"
+ },
+ "limeil-brévannes||94": {
+  "dept": "94",
+  "km": 17.3,
+  "label": "Limeil-Brévannes",
+  "lat": 48.74791,
+  "lon": 2.49242,
+  "min": 99,
+  "minAt": "2026-12-14"
  },
  "livry-gargan||93": {
   "dept": "93",
