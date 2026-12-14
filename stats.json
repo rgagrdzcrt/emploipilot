@@ -1,13 +1,13 @@
 {
- "collecte": "2026-12-14T17:07:33.069742+00:00",
- "offres_finales": 1126,
- "nouvelles": 10,
+ "collecte": "2026-12-14T20:37:22.537888+00:00",
+ "offres_finales": 1109,
+ "nouvelles": 9,
  "offres_finales_par_source": {
-  "Adzuna": 444,
-  "EURES": 324,
+  "Adzuna": 430,
+  "EURES": 319,
   "Jooble": 244,
   "HelloWork": 48,
-  "Service public": 20,
+  "Service public": 22,
   "Meteojob": 18,
   "SmartRecruiters": 18,
   "Indeed": 8,
@@ -15,66 +15,67 @@
  },
  "retirees": {
   "à plus de 30 km": 2,
-  "publiées il y a plus de 7 jours (15 pour les stockistes)": 8
+  "publiées il y a plus de 7 jours (15 pour les stockistes)": 24
  },
  "rejets": {
   "aucun métier recherché dans le titre": {
-   "nombre": 118,
+   "nombre": 107,
    "exemples": [
     "Coordinateur Retail (×6)",
     "Manutentionnaire (×4)",
-    "Développeur / Développeuse full-stack (×3)",
+    "Mécanicien / Mécanicienne (×4)",
     "Commercial en agence (×3)",
-    "Agent de Réservation (×2)",
     "Gestionnaire ADV (×2)",
     "Employé de caisse accueil (×2)",
-    "SEC-GEN : Adjoint(e) au Responsable de bâtiments Noisy Centre PICAV Grand Est (×2)",
-    "Mécanicien / Mécanicienne (×2)",
-    "Développeur Full Stack TypeScript / NestJS / Vue.js",
-    "Développeur-se full stack",
-    "Consultant(e) confirmé(e) Economie Circulaire des matériaux de réemploi"
+    "SDLP - Electricien automobile (×2)",
+    "Gestionnaire ADV Retail",
+    "Gestionnaire ADV & Réclamations",
+    "Gestionnaire ADV Wholesale",
+    "Gestionnaire de Flux Supply Chain 77 Ok",
+    "Gestionnaire Administration des Ventes - Order To Cash"
    ]
   },
   "stage ou alternance": {
-   "nombre": 60,
+   "nombre": 40,
    "exemples": [
-    "Stockiste - Stage (2 mois) (×4)",
     "Conseiller de Vente en Alternance (×4)",
     "Conseiller de Vente - Alternance (×3)",
-    "Stage : BALENCIAGA - Stage Stockiste - Décembre 2026 (×2)",
-    "Alternance Agent commercial et de réservation, - Paris (×2)",
-    "Alternance - BTS Logistique / Gestion des stocks (×2)",
     "Alternance - Conseiller de Vente (×2)",
     "Vendeur - Titre Pro Conseiller de Vente - Alternance (×2)",
-    "Magasinier / Magasinière cariste",
-    "STAGE - Agent de réservations 4 - 6 mois",
-    "Alternance : Agent de réservation",
-    "Alternance : Agent de réservations groupes"
+    "Alternance Conseiller de Vente en Chocolaterie",
+    "Alternance Conseiller Vendeur - Évry",
+    "Alternance - Conseiller de Vente - Grande Surface",
+    "Alternance Assistant Marketing - Nanterre",
+    "Alternance - Conseiller de Vente - Enseigne Multimédia",
+    "Alternance - Conseiller de Vente - Commerce & Bricolage",
+    "Alternance - Assistant Marketing",
+    "Alternance Assistant Marketing et Digital - la Garenne-Colombes"
    ]
   },
-  "CACES exigé": {
+  "écarté par les règles du métier « stock »": {
    "nombre": 33,
    "exemples": [
-    "Magasinier Cariste (×12)",
-    "Magasinier / Magasinière cariste (×3)",
-    "MAGASINIER CARISTE (×3)",
-    "Magasinier CACES 3 – restauration collective (×3)",
-    "CARISTE-MAGASINIER-CACES 3 (×2)",
-    "Magasinier cariste Teinteur",
-    "Agent Logistique CACES 3",
-    "Magasinier - Cariste",
-    "Magasinier Cariste C1.3",
-    "Magasinier Cariste C3",
-    "Magasinier Cariste 1-3-5",
-    "Magasinier Conseil - Cariste CACES 3"
+    "Directeur / Directrice des services logistiques (×3)",
+    "Agent Polyvalent - Logistique Manutention & Maintenance (×3)",
+    "Manutentionnaire en transport logistique (×2)",
+    "Manutentionnaire transport-logistique (×2)",
+    "Agent de logistique et de manutention en grande distribution (×2)",
+    "Chargé de mission logistique et événementiel",
+    "Gestionnaire administratif logistique",
+    "Assistant logistique, achats",
+    "EXPLOITANT TRANSPORT ET LOGISTIQUE",
+    "Technicien administratif logistique et transport",
+    "Agent d'administration logistique et transport",
+    "Conducteur de Tracteur de Parc Logistique"
    ]
   },
   "métier non collecté (preparation)": {
-   "nombre": 21,
+   "nombre": 22,
    "exemples": [
     "Préparateur de Commandes (×6)",
     "Préparateur de Commandes CACES 1B (×2)",
     "Préparateur de Commande (×2)",
+    "Agent de Préparation de Commandes en Logistique E-commerce",
     "Preparateur de Commandes CDI",
     "Preparateur de Commandes CACES 1.3.5",
     "Preparateur de Commande avec CACES 1B",
@@ -82,42 +83,23 @@
     "Preparateur de Commandes",
     "Préparateur de Commande - Cariste 1-3-5",
     "Préparateur de Commandes CACES 1.3.5",
-    "Préparateur de Commandes Frais et Surgelé",
-    "Préparateur de Commandes CACES 1"
+    "Préparateur de Commandes Frais et Surgelé"
    ]
   },
-  "écarté par les règles du métier « stock »": {
-   "nombre": 20,
+  "CACES exigé": {
+   "nombre": 18,
    "exemples": [
-    "Agent Polyvalent - Logistique Manutention & Maintenance (×3)",
-    "Stockiste - Calvin Klein Underwear La Défense - Temps Plein (CDD 1 an) (×2)",
-    "Assistant Logisticien de chantier (×2)",
-    "Responsable Transport &Performance Logistique - Dropshipping (×2)",
-    "Assistant administratif et logistique",
-    "un agent de manutention et de logistique - Champigny-sur-Marne",
-    "Agent logistique polyvalent - Réceptionnaire / Préparateur de commandes",
-    "Responsable logistique - secteur de l'industrie (Intérim)",
-    "Responsable logistique - secteur de l'industrie",
-    "Réceptionnaire",
-    "Manutentionnaire Cariste CACES 1-3",
-    "Responsable ADV et Approvisionnements"
-   ]
-  },
-  "entreprise exclue": {
-   "nombre": 16,
-   "exemples": [
-    "Magasinier / Magasinière cariste (×3)",
-    "Magasinier cariste logistique (×2)",
-    "Responsable gestionnaire des stocks (×2)",
-    "Magasinier vendeur / Magasinière vendeuse",
-    "Magasinier Cariste CACES 1-3-5",
-    "Magasinier polyvalent",
-    "Responsable approvisionnements et logistique (CDI)",
-    "Responsable Logistique (Intérim)",
-    "Responsable Logistique",
-    "Chef d'Equipe logistique (CDI)",
-    "Chef d'Equipe logistique",
-    "Magasinier Cariste 13H-21H"
+    "Magasinier Cariste (×7)",
+    "Cariste en préparation logistique (×2)",
+    "Opérateur Logistique",
+    "Agent de Contrôle Qualité Logistique",
+    "Magasinier - Cariste",
+    "Magasinier Cariste C1.3",
+    "Magasinier Cariste C3",
+    "Magasinier Cariste 1-3-5",
+    "Magasinier Conseil - Cariste CACES 3",
+    "Magasinier Cariste - - Cergy 95",
+    "Logisticien Préparateur chariot d'intervention"
    ]
   },
   "département exclu (78)": {
@@ -153,6 +135,17 @@
     "CONSEILLER DE VENTE - VENDEUR"
    ]
   },
+  "entreprise exclue": {
+   "nombre": 6,
+   "exemples": [
+    "Responsable Entrepot",
+    "Opérateur de système de tri et de palettisation automatisé en logistique",
+    "Cariste logistique",
+    "Magasinier cariste logistique",
+    "Cariste en préparation logistique",
+    "Magasinier Cariste 13H-21H"
+   ]
+  },
   "hors Île-de-France": {
    "nombre": 3,
    "exemples": [
@@ -162,10 +155,9 @@
    ]
   },
   "écarté par les règles du métier « encadrement »": {
-   "nombre": 2,
+   "nombre": 1,
    "exemples": [
-    "Directeur de Supermarché - Parcours Certifiant",
-    "Responsable magasin hôtelier"
+    "Directeur de Supermarché - Parcours Certifiant"
    ]
   },
   "employeur : hors Île-de-France": {
@@ -179,194 +171,18 @@
   {
    "source": "EURES",
    "recherche": "stock et réserve",
-   "annoncees": 498,
-   "recues": 50,
-   "retenues": 8,
-   "pages": 1
-  },
-  {
-   "source": "EURES",
-   "recherche": "logistique et entrepôt",
    "annoncees": 0,
    "recues": 0,
    "retenues": 0,
    "pages": 0
   },
   {
-   "source": "Adzuna",
-   "recherche": "stockiste · Bondy",
-   "annoncees": 15,
-   "recues": 15,
-   "retenues": 11,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "stockiste · Paris",
-   "annoncees": 13,
-   "recues": 13,
-   "retenues": 9,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "stock associate · Paris",
-   "annoncees": 0,
-   "recues": 0,
-   "retenues": 0,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "réserve · Paris",
-   "annoncees": 13,
-   "recues": 13,
-   "retenues": 1,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "assistant logistique · Bondy",
-   "annoncees": 9,
-   "recues": 9,
-   "retenues": 6,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "réassort · Bondy",
-   "annoncees": 0,
-   "recues": 0,
-   "retenues": 0,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "employé de réserve · Paris",
-   "annoncees": 0,
-   "recues": 0,
-   "retenues": 0,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "magasinier · Bondy",
-   "annoncees": 26,
-   "recues": 26,
-   "retenues": 16,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "magasinier · Paris",
-   "annoncees": 5,
-   "recues": 5,
-   "retenues": 3,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "agent logistique · Bondy",
-   "annoncees": 10,
-   "recues": 10,
-   "retenues": 7,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "agent logistique · Paris",
-   "annoncees": 0,
-   "recues": 0,
-   "retenues": 0,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "stock · Bondy",
-   "annoncees": 10,
-   "recues": 10,
-   "retenues": 9,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "stock · Paris",
-   "annoncees": 9,
-   "recues": 9,
-   "retenues": 8,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "entrepôt · Bondy",
-   "annoncees": 1,
-   "recues": 1,
-   "retenues": 1,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "entrepôt · Paris",
-   "annoncees": 1,
-   "recues": 1,
-   "retenues": 1,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "logisticien · Bondy",
-   "annoncees": 3,
-   "recues": 3,
-   "retenues": 2,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "logisticien · Paris",
-   "annoncees": 2,
-   "recues": 2,
-   "retenues": 1,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "coordinateur logistique · Bondy",
-   "annoncees": 6,
-   "recues": 6,
-   "retenues": 6,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "coordinateur logistique · Paris",
-   "annoncees": 1,
-   "recues": 1,
-   "retenues": 1,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "responsable logistique · Bondy",
-   "annoncees": 15,
-   "recues": 15,
-   "retenues": 9,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "responsable logistique · Paris",
-   "annoncees": 8,
-   "recues": 8,
-   "retenues": 7,
-   "pages": 1
-  },
-  {
-   "source": "Adzuna",
-   "recherche": "chef equipe logistique · Bondy",
-   "annoncees": 4,
-   "recues": 4,
-   "retenues": 2,
-   "pages": 1
+   "source": "EURES",
+   "recherche": "logistique et entrepôt",
+   "annoncees": 314,
+   "recues": 200,
+   "retenues": 23,
+   "pages": 4
   },
   {
    "source": "SmartRecruiters",
@@ -1290,6 +1106,6 @@
  },
  "googleJobs": {
   "vu": "2026-12-13T13:15:19.026753+00:00",
-  "suite": 10
+  "suite": 11
  }
 }
