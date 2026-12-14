@@ -1,1378 +1,1478 @@
 {
  "alfortville||94": {
   "dept": "94",
-  "km": 12.7,
+  "from": "48.894275,2.479501",
+  "km": 11.6,
   "label": "Alfortville",
   "lat": 48.79718,
   "lon": 2.42152,
-  "min": 71,
+  "min": 52,
   "minAt": "2026-12-14"
  },
  "arcueil||94": {
   "dept": "94",
-  "km": 15.6,
+  "from": "48.894275,2.479501",
+  "km": 14.6,
   "label": "Arcueil",
   "lat": 48.80518,
   "lon": 2.33347,
-  "min": 68,
-  "minAt": "2026-11-14"
+  "min": 68
  },
  "argenteuil||95": {
   "dept": "95",
-  "km": 18.0,
+  "from": "48.894275,2.479501",
+  "km": 17.9,
   "label": "Argenteuil",
   "lat": 48.94846,
   "lon": 2.2482,
-  "min": 71,
-  "minAt": "2026-12-08"
+  "min": 71
  },
  "asnières-sur-seine||92": {
   "dept": "92",
-  "km": 14.2,
+  "from": "48.894275,2.479501",
+  "km": 13.9,
   "label": "Asnières-sur-Seine",
   "lat": 48.91817,
   "lon": 2.29238,
-  "min": 62,
-  "minAt": "2026-11-14"
+  "min": 62
  },
  "aubervilliers||93": {
   "dept": "93",
-  "km": 7.3,
+  "from": "48.894275,2.479501",
+  "km": 7.1,
   "label": "Aubervilliers",
   "lat": 48.91288,
   "lon": 2.38617,
-  "min": 60,
-  "minAt": "2026-12-04"
+  "min": 40,
+  "minAt": "2026-12-14"
  },
  "aulnay-sous-bois||93": {
-  "km": 4.2,
+  "from": "48.894275,2.479501",
+  "km": 5.3,
   "label": "Aulnay-sous-Bois",
   "lat": 48.94073,
   "lon": 2.49793,
-  "min": 50,
-  "minAt": "2026-12-13"
+  "min": 41,
+  "minAt": "2026-12-14"
  },
  "bagnolet||93": {
   "dept": "93",
-  "km": 6.0,
+  "from": "48.894275,2.479501",
+  "km": 5.0,
   "label": "Bagnolet",
   "lat": 48.8676,
   "lon": 2.42502,
-  "min": 50,
-  "minAt": "2026-12-13"
+  "min": 54,
+  "minAt": "2026-12-14"
  },
  "bailly-romainvilliers|77700|77": {
   "dept": "77",
-  "km": 24.9,
+  "from": "48.894275,2.479501",
+  "km": 25.1,
   "label": "Bailly-Romainvilliers",
   "lat": 48.84898,
   "lon": 2.81517,
-  "min": 87,
-  "minAt": "2026-12-07"
+  "min": 87
  },
  "bobigny|93000|93": {
   "dept": "93",
-  "km": 3.1,
+  "from": "48.894275,2.479501",
+  "km": 3.0,
   "label": "Bobigny",
   "lat": 48.90736,
   "lon": 2.44334,
-  "min": 32,
-  "minAt": "2026-11-14"
+  "min": 31,
+  "minAt": "2026-12-14"
  },
  "bobigny||93": {
   "dept": "93",
-  "km": 3.1,
+  "from": "48.894275,2.479501",
+  "km": 3.0,
   "label": "Bobigny",
   "lat": 48.90736,
   "lon": 2.44334,
-  "min": 32,
-  "minAt": "2026-12-02"
+  "min": 31,
+  "minAt": "2026-12-14"
  },
  "bois-colombes||92": {
   "dept": "92",
-  "km": 15.9,
+  "from": "48.894275,2.479501",
+  "km": 15.6,
   "label": "Bois-Colombes",
   "lat": 48.91533,
   "lon": 2.26884,
-  "min": 59,
-  "minAt": "2026-12-07"
+  "min": 59
  },
  "bondy|93140|93": {
   "dept": "93",
-  "km": 0.0,
+  "from": "48.894275,2.479501",
+  "km": 1.1,
   "label": "Bondy",
   "lat": 48.90365,
   "lon": 2.48526,
-  "min": null,
-  "minAt": "2026-12-09"
+  "min": null
  },
  "bondy||93": {
   "dept": "93",
-  "km": 0.0,
+  "from": "48.894275,2.479501",
+  "km": 1.1,
   "label": "Bondy",
   "lat": 48.90365,
   "lon": 2.48526,
-  "min": null,
-  "minAt": "2026-11-14"
+  "min": 8,
+  "minAt": "2026-12-14"
  },
  "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
-  "km": 14.5,
+  "from": "48.894275,2.479501",
+  "km": 13.5,
   "label": "Bonneuil-sur-Marne",
   "lat": 48.7734,
   "lon": 2.48964,
-  "min": 87,
+  "min": 66,
   "minAt": "2026-12-14"
  },
  "boulogne-billancourt||92": {
-  "km": 19.2,
+  "from": "48.894275,2.479501",
+  "km": 18.4,
   "label": "Boulogne-Billancourt",
   "lat": 48.8378,
   "lon": 2.2432,
-  "min": 71,
-  "minAt": "2026-12-13"
+  "min": 58,
+  "minAt": "2026-12-14"
  },
  "bourg-la-reine||92": {
   "dept": "92",
-  "km": 18.5,
+  "from": "48.894275,2.479501",
+  "km": 17.4,
   "label": "Bourg-la-Reine",
   "lat": 48.77989,
   "lon": 2.31641,
-  "min": 68,
-  "minAt": "2026-12-13"
+  "min": 52,
+  "minAt": "2026-12-14"
  },
  "brie-comte-robert||77": {
   "dept": "77",
-  "km": 25.7,
+  "from": "48.894275,2.479501",
+  "km": 24.9,
   "label": "Brie-Comte-Robert",
   "lat": 48.68978,
   "lon": 2.61659,
-  "min": 118,
-  "minAt": "2026-12-14"
+  "min": 118
  },
  "bry-sur-marne||94": {
   "dept": "94",
-  "km": 7.7,
+  "from": "48.894275,2.479501",
+  "km": 6.9,
   "label": "Bry-sur-Marne",
   "lat": 48.83925,
   "lon": 2.52319,
-  "min": 64,
-  "minAt": "2026-12-14"
+  "min": 64
  },
  "bussy-saint-georges||77": {
   "dept": "77",
+  "from": "48.894275,2.479501",
   "km": 18.3,
   "label": "Bussy-Saint-Georges",
   "lat": 48.83944,
   "lon": 2.71534,
-  "min": 74,
-  "minAt": "2026-12-06"
+  "min": 58,
+  "minAt": "2026-12-14"
  },
  "champigny-sur-marne||94": {
   "dept": "94",
-  "km": 10.0,
+  "from": "48.894275,2.479501",
+  "km": 9.1,
   "label": "Champigny-sur-Marne",
   "lat": 48.81721,
   "lon": 2.52127,
-  "min": 72,
-  "minAt": "2026-12-13"
+  "min": 53,
+  "minAt": "2026-12-14"
  },
  "chanteloup-en-brie|77600|77": {
   "dept": "77",
-  "km": 19.3,
+  "from": "48.894275,2.479501",
+  "km": 19.5,
   "label": "Chanteloup-en-Brie",
   "lat": 48.85986,
   "lon": 2.74125,
-  "min": 95,
-  "minAt": "2026-12-14"
+  "min": 95
  },
  "charenton-le-pont||94": {
   "dept": "94",
-  "km": 10.5,
+  "from": "48.894275,2.479501",
+  "km": 9.4,
   "label": "Charenton-le-Pont",
   "lat": 48.82395,
   "lon": 2.40713,
-  "min": 72,
-  "minAt": "2026-12-09"
+  "min": 72
  },
  "charles-de-gaulles aéroport||95": {
   "dept": "95",
-  "km": 10.8,
+  "from": "48.894275,2.479501",
+  "km": 11.9,
   "label": "Roissy-en-France",
   "lat": 48.9989,
   "lon": 2.51116,
-  "min": 56,
-  "minAt": "2026-11-15"
+  "min": 62,
+  "minAt": "2026-12-14"
  },
  "chelles||77": {
   "dept": "77",
-  "km": 8.6,
+  "from": "48.894275,2.479501",
+  "km": 8.9,
   "label": "Chelles",
   "lat": 48.88646,
   "lon": 2.60037,
-  "min": 58,
-  "minAt": "2026-12-13"
+  "min": 37,
+  "minAt": "2026-12-14"
  },
  "chessy|77700|77": {
   "dept": "77",
-  "km": 20.7,
+  "from": "48.894275,2.479501",
+  "km": 21.0,
   "label": "Chessy",
   "lat": 48.87144,
   "lon": 2.76478,
-  "min": 106,
-  "minAt": "2026-12-14"
+  "min": 106
  },
  "chessy||77": {
   "dept": "77",
-  "km": 20.7,
+  "from": "48.894275,2.479501",
+  "km": 21.0,
   "label": "Chessy",
   "lat": 48.87144,
   "lon": 2.76478,
-  "min": 106,
-  "minAt": "2026-12-11"
+  "min": 82,
+  "minAt": "2026-12-14"
  },
  "chevilly-larue||94": {
   "dept": "94",
-  "km": 18.1,
+  "from": "48.894275,2.479501",
+  "km": 16.9,
   "label": "Chevilly-Larue",
   "lat": 48.76752,
   "lon": 2.35088,
-  "min": 90,
-  "minAt": "2026-12-07"
+  "min": 69,
+  "minAt": "2026-12-14"
  },
  "clamart||92": {
-  "km": 20.7,
+  "from": "48.894275,2.479501",
+  "km": 19.7,
   "label": "Clamart",
   "lat": 48.7961,
   "lon": 2.25475,
-  "min": 99,
-  "minAt": "2026-12-13"
+  "min": 99
  },
  "claye-souilly||77": {
-  "km": 14.1,
+  "from": "48.894275,2.479501",
+  "km": 14.9,
   "label": "Claye-Souilly",
   "lat": 48.94318,
   "lon": 2.66878,
-  "min": 67,
-  "minAt": "2026-12-13"
+  "min": 71,
+  "minAt": "2026-12-14"
  },
  "clichy-sous-bois||93": {
   "dept": "93",
-  "km": 4.0,
+  "from": "48.894275,2.479501",
+  "km": 4.6,
   "label": "Clichy-sous-Bois",
   "lat": 48.90645,
   "lon": 2.53953,
-  "min": 43,
-  "minAt": "2026-12-11"
+  "min": 30,
+  "minAt": "2026-12-14"
  },
  "clichy||92": {
   "dept": "92",
-  "km": 13.2,
+  "from": "48.894275,2.479501",
+  "km": 12.8,
   "label": "Clichy",
   "lat": 48.90348,
   "lon": 2.30512,
-  "min": 56,
-  "minAt": "2026-12-13"
+  "min": 56
  },
  "colombes||92": {
-  "km": 17.5,
+  "from": "48.894275,2.479501",
+  "km": 17.2,
   "label": "Colombes",
   "lat": 48.92245,
   "lon": 2.2478,
-  "min": 70,
-  "minAt": "2026-12-13"
+  "min": 52,
+  "minAt": "2026-12-14"
  },
  "compans||77": {
   "dept": "77",
-  "km": 16.2,
+  "from": "48.894275,2.479501",
+  "km": 17.1,
   "label": "Compans",
   "lat": 48.99007,
   "lon": 2.66346,
-  "min": 82,
-  "minAt": "2026-12-03"
+  "min": 75,
+  "minAt": "2026-12-14"
  },
  "cormeilles-en-parisis||95": {
   "dept": "95",
+  "from": "48.894275,2.479501",
   "km": 22.4,
   "label": "Cormeilles-en-Parisis",
   "lat": 48.97034,
   "lon": 2.19574,
-  "min": 68,
-  "minAt": "2026-11-14"
+  "min": 52,
+  "minAt": "2026-12-14"
  },
  "courbevoie|92400|92": {
   "dept": "92",
-  "km": 16.7,
+  "from": "48.894275,2.479501",
+  "km": 16.3,
   "label": "Courbevoie",
   "lat": 48.89797,
   "lon": 2.25706,
-  "min": 63,
-  "minAt": "2026-12-14"
+  "min": 63
  },
  "courbevoie||92": {
   "dept": "92",
-  "km": 16.7,
+  "from": "48.894275,2.479501",
+  "km": 16.3,
   "label": "Courbevoie",
   "lat": 48.89797,
   "lon": 2.25706,
-  "min": 65,
-  "minAt": "2026-11-17"
+  "min": 47,
+  "minAt": "2026-12-14"
  },
  "croissy-beaubourg||": {
   "dept": "77",
-  "km": 15.3,
+  "from": "48.894275,2.479501",
+  "km": 15.1,
   "label": "Croissy-Beaubourg",
   "lat": 48.82178,
   "lon": 2.65357,
-  "min": 84,
-  "minAt": "2026-11-14"
+  "min": 72,
+  "minAt": "2026-12-14"
  },
  "croissy-beaubourg||77": {
   "dept": "77",
-  "km": 15.3,
+  "from": "48.894275,2.479501",
+  "km": 15.1,
   "label": "Croissy-Beaubourg",
   "lat": 48.82178,
   "lon": 2.65357,
-  "min": 84,
-  "minAt": "2026-11-25"
+  "min": 72,
+  "minAt": "2026-12-14"
  },
  "créteil||94": {
-  "km": 13.5,
+  "from": "48.894275,2.479501",
+  "km": 12.4,
   "label": "Créteil",
   "lat": 48.78451,
   "lon": 2.45298,
-  "min": 87,
-  "minAt": "2026-12-13"
+  "min": 64,
+  "minAt": "2026-12-14"
  },
  "delle||IDF": {},
  "drancy||93": {
-  "km": 3.8,
+  "from": "48.894275,2.479501",
+  "km": 4.2,
   "label": "Drancy",
   "lat": 48.92416,
   "lon": 2.4442,
-  "min": 36,
+  "min": 43,
   "minAt": "2026-12-14"
  },
  "enghien-les-bains||95": {
   "dept": "95",
-  "km": 15.1,
+  "from": "48.894275,2.479501",
+  "km": 15.3,
   "label": "Enghien-les-Bains",
   "lat": 48.97097,
   "lon": 2.30536,
-  "min": 67,
-  "minAt": "2026-12-12"
+  "min": 45,
+  "minAt": "2026-12-14"
  },
  "ermont||95": {
   "dept": "95",
-  "km": 19.2,
+  "from": "48.894275,2.479501",
+  "km": 19.3,
   "label": "Ermont",
   "lat": 48.98906,
   "lon": 2.2574,
-  "min": 80,
-  "minAt": "2026-12-04"
+  "min": 57,
+  "minAt": "2026-12-14"
  },
  "ferrières-en-brie||77": {
   "dept": "77",
-  "km": 18.5,
+  "from": "48.894275,2.479501",
+  "km": 18.4,
   "label": "Ferrières-en-Brie",
   "lat": 48.82469,
   "lon": 2.70772,
-  "min": 83,
-  "minAt": "2026-12-09"
+  "min": 70,
+  "minAt": "2026-12-14"
  },
  "fontenay-sous-bois||94": {
-  "km": 6.0,
+  "from": "48.894275,2.479501",
+  "km": 4.9,
   "label": "Fontenay-sous-Bois",
   "lat": 48.85003,
   "lon": 2.47351,
-  "min": 61,
-  "minAt": "2026-12-13"
+  "min": 42,
+  "minAt": "2026-12-14"
  },
  "franconville||95": {
-  "km": 21.3,
+  "from": "48.894275,2.479501",
+  "km": 21.4,
   "label": "Franconville",
   "lat": 48.98921,
   "lon": 2.22415,
-  "min": 97,
-  "minAt": "2026-11-14"
+  "min": 97
  },
  "fresnes||94": {
   "dept": "94",
-  "km": 20.1,
+  "from": "48.894275,2.479501",
+  "km": 19.0,
   "label": "Fresnes",
   "lat": 48.75754,
   "lon": 2.32454,
-  "min": 84,
-  "minAt": "2026-11-26"
+  "min": 84
  },
  "gagny||93": {
   "dept": "93",
+  "from": "48.894275,2.479501",
   "km": 5.0,
   "label": "Gagny",
   "lat": 48.88191,
   "lon": 2.54565,
-  "min": 45,
-  "minAt": "2026-12-13"
+  "min": 26,
+  "minAt": "2026-12-14"
  },
  "garches||92": {
   "dept": "92",
-  "km": 22.6,
+  "from": "48.894275,2.479501",
+  "km": 21.9,
   "label": "Garches",
   "lat": 48.84709,
   "lon": 2.18829,
-  "min": 79,
-  "minAt": "2026-12-14"
+  "min": 79
  },
  "garges-lès-gonesse-est||95": {
   "dept": "95",
-  "km": 9.6,
+  "from": "48.894275,2.479501",
+  "km": 10.2,
   "label": "Garges-lès-Gonesse",
   "lat": 48.96975,
   "lon": 2.40086,
-  "min": 74,
-  "minAt": "2026-12-12"
+  "min": 55,
+  "minAt": "2026-12-14"
  },
  "garges-lès-gonesse||95": {
   "dept": "95",
-  "km": 9.6,
+  "from": "48.894275,2.479501",
+  "km": 10.2,
   "label": "Garges-lès-Gonesse",
   "lat": 48.96975,
   "lon": 2.40086,
-  "min": 74,
-  "minAt": "2026-12-10"
+  "min": 74
  },
  "gennevilliers||92": {
-  "km": 14.3,
+  "from": "48.894275,2.479501",
+  "km": 14.1,
   "label": "Gennevilliers",
   "lat": 48.93113,
   "lon": 2.29423,
-  "min": 77,
-  "minAt": "2026-12-13"
+  "min": 56,
+  "minAt": "2026-12-14"
  },
  "gentilly||94": {
   "dept": "94",
-  "km": 14.6,
+  "from": "48.894275,2.479501",
+  "km": 13.5,
   "label": "Gentilly",
   "lat": 48.81232,
   "lon": 2.34261,
-  "min": 65,
-  "minAt": "2026-12-03"
+  "min": 65
  },
  "gonesse||95": {
-  "km": 9.3,
+  "from": "48.894275,2.479501",
+  "km": 10.2,
   "label": "Gonesse",
   "lat": 48.98519,
   "lon": 2.45787,
-  "min": 74,
-  "minAt": "2026-12-13"
+  "min": 62,
+  "minAt": "2026-12-14"
  },
  "goussainville||95": {
   "dept": "95",
-  "km": 13.9,
+  "from": "48.894275,2.479501",
+  "km": 14.9,
   "label": "Goussainville",
   "lat": 49.02773,
   "lon": 2.46692,
-  "min": 81,
-  "minAt": "2026-12-12"
+  "min": 62,
+  "minAt": "2026-12-14"
  },
  "grands magasins||75": {},
  "herblay||95": {
   "dept": "95",
-  "km": 26.7,
+  "from": "48.894275,2.479501",
+  "km": 26.8,
   "label": "Herblay-sur-Seine",
   "lat": 49.00406,
   "lon": 2.15245,
-  "min": 104,
-  "minAt": "2026-11-26"
+  "min": 85,
+  "minAt": "2026-12-14"
  },
  "issy-les-moulineaux||92": {
-  "km": 18.5,
+  "from": "48.894275,2.479501",
+  "km": 17.7,
   "label": "Issy-les-Moulineaux",
   "lat": 48.8239,
   "lon": 2.26289,
-  "min": 79,
-  "minAt": "2026-12-13"
+  "min": 60,
+  "minAt": "2026-12-14"
  },
  "ivry-sur-seine||94": {
   "dept": "94",
-  "km": 12.4,
+  "from": "48.894275,2.479501",
+  "km": 11.3,
   "label": "Ivry-sur-Seine",
   "lat": 48.81275,
   "lon": 2.38643,
-  "min": 77,
-  "minAt": "2026-11-16"
- },
- "la courneuve||93": {
-  "km": 6.9,
-  "label": "La Courneuve",
-  "lat": 48.92976,
-  "lon": 2.39911,
-  "min": 56,
-  "minAt": "2026-12-13"
- },
- "la défense||92": {
-  "dept": "92",
-  "km": 18.3,
-  "label": "Puteaux",
-  "lat": 48.88416,
-  "lon": 2.2372,
   "min": 57,
   "minAt": "2026-12-14"
  },
+ "la courneuve||93": {
+  "from": "48.894275,2.479501",
+  "km": 7.1,
+  "label": "La Courneuve",
+  "lat": 48.92976,
+  "lon": 2.39911,
+  "min": 50,
+  "minAt": "2026-12-14"
+ },
+ "la défense||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 17.8,
+  "label": "Puteaux",
+  "lat": 48.88416,
+  "lon": 2.2372,
+  "min": 57
+ },
  "la garenne-colombes||92": {
   "dept": "92",
-  "km": 17.6,
+  "from": "48.894275,2.479501",
+  "km": 17.2,
   "label": "La Garenne-Colombes",
   "lat": 48.90716,
   "lon": 2.24441,
-  "min": 64,
-  "minAt": "2026-12-14"
+  "min": 64
  },
  "la queue-en-brie||94": {
   "dept": "94",
-  "km": 14.8,
+  "from": "48.894275,2.479501",
+  "km": 14.1,
   "label": "La Queue-en-Brie",
   "lat": 48.78623,
   "lon": 2.57913,
-  "min": 88,
-  "minAt": "2026-12-09"
+  "min": 59,
+  "minAt": "2026-12-14"
  },
  "lagny-sur-marne||77": {
   "dept": "77",
-  "km": 16.5,
+  "from": "48.894275,2.479501",
+  "km": 16.7,
   "label": "Lagny-sur-Marne",
   "lat": 48.87388,
   "lon": 2.70579,
-  "min": 78,
-  "minAt": "2026-12-08"
+  "min": 59,
+  "minAt": "2026-12-14"
  },
  "le blanc-mesnil||93": {
   "dept": "93",
-  "km": 4.2,
+  "from": "48.894275,2.479501",
+  "km": 5.0,
   "label": "Le Blanc-Mesnil",
   "lat": 48.93668,
   "lon": 2.45783,
-  "min": 41,
+  "min": 42,
   "minAt": "2026-12-14"
  },
  "le bourget||93": {
   "dept": "93",
-  "km": 5.6,
+  "from": "48.894275,2.479501",
+  "km": 6.1,
   "label": "Le Bourget",
   "lat": 48.93778,
   "lon": 2.42885,
-  "min": 53,
-  "minAt": "2026-12-14"
+  "min": 53
  },
  "le kremlin-bicêtre||94": {
   "dept": "94",
-  "km": 14.2,
+  "from": "48.894275,2.479501",
+  "km": 13.2,
   "label": "Le Kremlin-Bicêtre",
   "lat": 48.80818,
   "lon": 2.35582,
-  "min": 72,
-  "minAt": "2026-11-28"
+  "min": 72
  },
  "le plessis-trévise||94": {
   "dept": "94",
-  "km": 12.3,
+  "from": "48.894275,2.479501",
+  "km": 11.7,
   "label": "Le Plessis-Trévise",
   "lat": 48.81014,
   "lon": 2.57623,
-  "min": 68,
-  "minAt": "2026-12-04"
+  "min": 68
  },
  "le pré-saint-gervais||93": {
   "dept": "93",
-  "km": 6.2,
+  "from": "48.894275,2.479501",
+  "km": 5.5,
   "label": "Le Pré-Saint-Gervais",
   "lat": 48.88414,
   "lon": 2.40538,
-  "min": 55,
-  "minAt": "2026-12-14"
+  "min": 55
  },
  "le raincy||93": {
   "dept": "93",
-  "km": 2.7,
+  "from": "48.894275,2.479501",
+  "km": 2.9,
   "label": "Le Raincy",
   "lat": 48.89595,
   "lon": 2.51972,
-  "min": 30,
-  "minAt": "2026-12-01"
+  "min": 28,
+  "minAt": "2026-12-14"
  },
  "levallois-perret||92": {
   "dept": "92",
-  "km": 14.5,
+  "from": "48.894275,2.479501",
+  "km": 14.1,
   "label": "Levallois-Perret",
   "lat": 48.89422,
   "lon": 2.28685,
-  "min": 60,
-  "minAt": "2026-12-13"
+  "min": 41,
+  "minAt": "2026-12-14"
  },
  "limeil-brévannes||94": {
   "dept": "94",
-  "km": 17.3,
+  "from": "48.894275,2.479501",
+  "km": 16.3,
   "label": "Limeil-Brévannes",
   "lat": 48.74791,
   "lon": 2.49242,
-  "min": 99,
-  "minAt": "2026-12-14"
+  "min": 99
  },
  "livry-gargan||93": {
   "dept": "93",
-  "km": 3.9,
+  "from": "48.894275,2.479501",
+  "km": 4.7,
   "label": "Livry-Gargan",
   "lat": 48.91766,
   "lon": 2.53377,
-  "min": 22,
-  "minAt": "2026-12-09"
+  "min": 26,
+  "minAt": "2026-12-14"
  },
  "lognes||77": {
   "dept": "77",
-  "km": 13.5,
+  "from": "48.894275,2.479501",
+  "km": 13.3,
   "label": "Lognes",
   "lat": 48.8334,
   "lon": 2.63607,
-  "min": 75,
-  "minAt": "2026-11-16"
+  "min": 75
  },
  "maisons-alfort||94": {
   "dept": "94",
-  "km": 11.8,
+  "from": "48.894275,2.479501",
+  "km": 10.7,
   "label": "Maisons-Alfort",
   "lat": 48.80168,
   "lon": 2.44032,
-  "min": 78,
-  "minAt": "2026-12-14"
+  "min": 78
  },
  "malakoff||92": {
-  "km": 17.0,
+  "from": "48.894275,2.479501",
+  "km": 16.0,
   "label": "Malakoff",
   "lat": 48.81742,
   "lon": 2.29409,
-  "min": 70,
-  "minAt": "2026-12-13"
+  "min": 50,
+  "minAt": "2026-12-14"
  },
  "marly-la-ville||95": {
-  "km": 19.7,
+  "from": "48.894275,2.479501",
+  "km": 20.7,
   "label": "Marly-la-Ville",
   "lat": 49.08002,
   "lon": 2.5067,
-  "min": 106,
-  "minAt": "2026-12-13"
+  "min": 88,
+  "minAt": "2026-12-14"
  },
  "marolles-en-brie|94440|94": {
   "dept": "94",
-  "km": 19.3,
+  "from": "48.894275,2.479501",
+  "km": 18.5,
   "label": "Marolles-en-Brie",
   "lat": 48.7356,
   "lon": 2.55326,
-  "min": 120,
+  "min": 94,
   "minAt": "2026-12-14"
  },
  "mauchamps||IDF": {
   "dept": "91",
-  "km": 46.7,
+  "from": "48.894275,2.479501",
+  "km": 45.6,
   "label": "Mauchamps",
   "lat": 48.53004,
   "lon": 2.195,
-  "min": null,
-  "minAt": "2026-11-19"
+  "min": null
  },
  "meudon||92": {
   "dept": "92",
-  "km": 21.5,
+  "from": "48.894275,2.479501",
+  "km": 20.6,
   "label": "Meudon",
   "lat": 48.80363,
   "lon": 2.23399,
-  "min": 90,
-  "minAt": "2026-11-14"
+  "min": 65,
+  "minAt": "2026-12-14"
  },
  "mitry-mory||77": {
   "dept": "77",
-  "km": 10.9,
+  "from": "48.894275,2.479501",
+  "km": 11.9,
   "label": "Mitry-Mory",
   "lat": 48.96321,
   "lon": 2.6044,
-  "min": 68,
-  "minAt": "2026-12-12"
+  "min": 57,
+  "minAt": "2026-12-14"
  },
  "moisselles||95": {
   "dept": "95",
-  "km": 19.1,
+  "from": "48.894275,2.479501",
+  "km": 19.8,
   "label": "Moisselles",
   "lat": 49.04677,
   "lon": 2.34056,
-  "min": 97,
-  "minAt": "2026-12-12"
+  "min": 74,
+  "minAt": "2026-12-14"
  },
  "montrouge||92": {
   "dept": "92",
-  "km": 15.8,
+  "from": "48.894275,2.479501",
+  "km": 14.8,
   "label": "Montrouge",
   "lat": 48.81593,
   "lon": 2.31621,
-  "min": 70,
-  "minAt": "2026-12-13"
+  "min": 51,
+  "minAt": "2026-12-14"
  },
  "montsoult||95": {
   "dept": "95",
-  "km": 22.3,
+  "from": "48.894275,2.479501",
+  "km": 22.9,
   "label": "Montsoult",
   "lat": 49.06858,
   "lon": 2.31183,
-  "min": 90,
-  "minAt": "2026-12-09"
+  "min": 68,
+  "minAt": "2026-12-14"
  },
  "montsoult||IDF": {
   "dept": "95",
-  "km": 22.3,
+  "from": "48.894275,2.479501",
+  "km": 22.9,
   "label": "Montsoult",
   "lat": 49.06858,
   "lon": 2.31183,
-  "min": 90,
-  "minAt": "2026-12-14"
+  "min": 90
  },
  "montévrain||77": {
-  "km": 19.8,
+  "from": "48.894275,2.479501",
+  "km": 20.0,
   "label": "Montévrain",
   "lat": 48.86711,
   "lon": 2.74974,
-  "min": 105,
-  "minAt": "2026-12-13"
+  "min": 105
  },
  "nanterre|92000|92": {
-  "km": 20.7,
+  "from": "48.894275,2.479501",
+  "km": 20.3,
   "label": "Nanterre",
   "lat": 48.89809,
   "lon": 2.20231,
-  "min": 71,
-  "minAt": "2026-12-13"
+  "min": 50,
+  "minAt": "2026-12-14"
  },
  "nanterre||92": {
   "dept": "92",
-  "km": 20.7,
+  "from": "48.894275,2.479501",
+  "km": 20.3,
   "label": "Nanterre",
   "lat": 48.89809,
   "lon": 2.20231,
-  "min": 71,
-  "minAt": "2026-12-13"
+  "min": 50,
+  "minAt": "2026-12-14"
  },
  "nanteuil-lès-meaux||77": {
   "dept": "77",
-  "km": 30.3,
+  "from": "48.894275,2.479501",
+  "km": 30.8,
   "label": "Nanteuil-lès-Meaux",
   "lat": 48.93344,
   "lon": 2.89736,
-  "min": 112,
-  "minAt": "2026-11-19"
+  "min": 112
  },
  "neuilly-plaisance||93": {
   "dept": "93",
-  "km": 4.7,
+  "from": "48.894275,2.479501",
+  "km": 4.0,
   "label": "Neuilly-Plaisance",
   "lat": 48.86467,
   "lon": 2.50964,
-  "min": 53,
-  "minAt": "2026-12-08"
+  "min": 53
  },
  "neuilly-sur-marne||93": {
   "dept": "93",
-  "km": 5.8,
+  "from": "48.894275,2.479501",
+  "km": 5.3,
   "label": "Neuilly-sur-Marne",
   "lat": 48.8649,
   "lon": 2.53737,
-  "min": 56,
-  "minAt": "2026-12-04"
+  "min": 56
  },
  "neuilly-sur-seine||92": {
-  "km": 16.2,
+  "from": "48.894275,2.479501",
+  "km": 15.6,
   "label": "Neuilly-sur-Seine",
   "lat": 48.88619,
   "lon": 2.26587,
-  "min": 60,
-  "minAt": "2026-12-13"
+  "min": 41,
+  "minAt": "2026-12-14"
  },
  "noisy-le-grand||93": {
-  "km": 8.6,
+  "from": "48.894275,2.479501",
+  "km": 8.0,
   "label": "Noisy-le-Grand",
   "lat": 48.84011,
   "lon": 2.55149,
-  "min": 59,
-  "minAt": "2026-12-13"
+  "min": 40,
+  "minAt": "2026-12-14"
  },
  "noisy-le-sec||93": {
   "dept": "93",
-  "km": 2.5,
+  "from": "48.894275,2.479501",
+  "km": 1.7,
   "label": "Noisy-le-Sec",
   "lat": 48.89149,
   "lon": 2.45675,
-  "min": 36,
-  "minAt": "2026-12-06"
+  "min": 36
  },
  "orly||94": {
-  "km": 19.1,
+  "from": "48.894275,2.479501",
+  "km": 18.0,
   "label": "Orly",
   "lat": 48.74229,
   "lon": 2.39525,
-  "min": 92,
+  "min": 73,
   "minAt": "2026-12-14"
  },
  "ormesson-sur-marne||94": {
   "dept": "94",
-  "km": 13.3,
+  "from": "48.894275,2.479501",
+  "km": 12.5,
   "label": "Ormesson-sur-Marne",
   "lat": 48.78814,
   "lon": 2.5342,
-  "min": 90,
-  "minAt": "2026-12-09"
+  "min": 68,
+  "minAt": "2026-12-14"
  },
  "ozoir-la-ferrière||77": {
-  "km": 20.5,
+  "from": "48.894275,2.479501",
+  "km": 20.0,
   "label": "Ozoir-la-Ferrière",
   "lat": 48.76728,
   "lon": 2.67328,
-  "min": 83,
+  "min": 64,
   "minAt": "2026-12-14"
  },
  "pantin||93": {
   "dept": "93",
-  "km": 5.6,
+  "from": "48.894275,2.479501",
+  "km": 5.2,
   "label": "Pantin",
   "lat": 48.90027,
   "lon": 2.40946,
-  "min": 43,
+  "min": 23,
   "minAt": "2026-12-14"
  },
  "paris 10e arrondissement|75010|75": {
   "dept": "75",
-  "km": 9.5,
+  "from": "48.894275,2.479501",
+  "km": 8.8,
   "label": "Paris 10e Arrondissement",
   "lat": 48.87606,
   "lon": 2.36227,
-  "min": 48,
-  "minAt": "2026-11-17"
+  "min": 29,
+  "minAt": "2026-12-14"
  },
  "paris 12e arrondissement|75012|75": {
   "dept": "75",
-  "km": 9.3,
+  "from": "48.894275,2.479501",
+  "km": 8.2,
   "label": "Paris 12e Arrondissement",
   "lat": 48.83349,
   "lon": 2.41541,
-  "min": 69,
-  "minAt": "2026-12-03"
+  "min": 58,
+  "minAt": "2026-12-14"
  },
  "paris 13e arrondissement|75013|75": {
   "dept": "75",
-  "km": 12.0,
+  "from": "48.894275,2.479501",
+  "km": 11.0,
   "label": "Paris 13e Arrondissement",
   "lat": 48.83019,
   "lon": 2.365,
-  "min": 66,
-  "minAt": "2026-12-09"
+  "min": 66
  },
  "paris 14e arrondissement|75014|75": {
   "dept": "75",
-  "km": 14.4,
+  "from": "48.894275,2.479501",
+  "km": 13.5,
   "label": "Paris 14e Arrondissement",
   "lat": 48.83011,
   "lon": 2.32303,
-  "min": 66,
-  "minAt": "2026-12-14"
+  "min": 66
  },
  "paris 15e arrondissement|75015|75": {
   "dept": "75",
-  "km": 15.5,
+  "from": "48.894275,2.479501",
+  "km": 14.7,
   "label": "Paris 15e Arrondissement",
   "lat": 48.84162,
   "lon": 2.29529,
-  "min": 68,
-  "minAt": "2026-11-17"
+  "min": 49,
+  "minAt": "2026-12-14"
  },
  "paris 16e arrondissement|75016|75": {
   "dept": "75",
-  "km": 16.8,
+  "from": "48.894275,2.479501",
+  "km": 16.1,
   "label": "Paris 16e Arrondissement",
   "lat": 48.8563,
   "lon": 2.26703,
-  "min": 65,
-  "minAt": "2026-11-17"
+  "min": 46,
+  "minAt": "2026-12-14"
  },
  "paris 17e arrondissement|75017|75": {
   "dept": "75",
-  "km": 13.3,
+  "from": "48.894275,2.479501",
+  "km": 12.8,
   "label": "Paris 17e Arrondissement",
   "lat": 48.8877,
   "lon": 2.30484,
-  "min": 60,
-  "minAt": "2026-11-14"
+  "min": 60
  },
  "paris 18e arrondissement|75018|75": {
   "dept": "75",
-  "km": 10.1,
+  "from": "48.894275,2.479501",
+  "km": 9.6,
   "label": "Paris 18e Arrondissement",
   "lat": 48.89205,
   "lon": 2.34873,
-  "min": 49,
-  "minAt": "2026-12-03"
+  "min": 30,
+  "minAt": "2026-12-14"
  },
  "paris 19e arrondissement|75019|75": {
   "dept": "75",
-  "km": 7.4,
+  "from": "48.894275,2.479501",
+  "km": 6.8,
   "label": "Paris 19e Arrondissement",
   "lat": 48.88725,
   "lon": 2.38771,
-  "min": 44,
-  "minAt": "2026-11-14"
+  "min": 29,
+  "minAt": "2026-12-14"
  },
  "paris 1er arrondissement|75001|75": {
   "dept": "75",
-  "km": 11.8,
+  "from": "48.894275,2.479501",
+  "km": 11.1,
   "label": "Paris 1er Arrondissement",
   "lat": 48.86235,
   "lon": 2.33599,
-  "min": 53,
-  "minAt": "2026-12-13"
+  "min": 35,
+  "minAt": "2026-12-14"
  },
  "paris 2e arrondissement|75002|75": {
   "dept": "75",
-  "km": 11.3,
+  "from": "48.894275,2.479501",
+  "km": 10.5,
   "label": "Paris 2e Arrondissement",
   "lat": 48.86767,
   "lon": 2.34116,
-  "min": 51,
-  "minAt": "2026-11-16"
+  "min": 32,
+  "minAt": "2026-12-14"
  },
  "paris 3e arrondissement|75003|75": {
   "dept": "75",
-  "km": 10.3,
+  "from": "48.894275,2.479501",
+  "km": 9.5,
   "label": "Paris 3e Arrondissement",
   "lat": 48.86249,
   "lon": 2.35932,
-  "min": 59,
-  "minAt": "2026-11-14"
+  "min": 39,
+  "minAt": "2026-12-14"
  },
  "paris 4e arrondissement|75004|75": {
   "dept": "75",
-  "km": 10.9,
+  "from": "48.894275,2.479501",
+  "km": 10.0,
   "label": "Paris 4e Arrondissement",
   "lat": 48.85404,
   "lon": 2.35684,
-  "min": 58,
-  "minAt": "2026-11-15"
+  "min": 58
  },
  "paris 5e arrondissement|75005|75": {
   "dept": "75",
-  "km": 11.8,
+  "from": "48.894275,2.479501",
+  "km": 10.9,
   "label": "Paris 5e Arrondissement",
   "lat": 48.84528,
   "lon": 2.35055,
-  "min": 60,
-  "minAt": "2026-12-14"
+  "min": 60
  },
  "paris 6e arrondissement|75006|75": {
   "dept": "75",
-  "km": 12.8,
+  "from": "48.894275,2.479501",
+  "km": 12.0,
   "label": "Paris 6e Arrondissement",
   "lat": 48.84927,
   "lon": 2.33088,
-  "min": 60,
-  "minAt": "2026-11-14"
+  "min": 41,
+  "minAt": "2026-12-14"
  },
  "paris 7e arrondissement|75007|75": {
   "dept": "75",
-  "km": 13.8,
+  "from": "48.894275,2.479501",
+  "km": 13.0,
   "label": "Paris 7e Arrondissement",
   "lat": 48.85395,
   "lon": 2.31286,
-  "min": 60,
-  "minAt": "2026-12-04"
+  "min": 60
  },
  "paris 8e arrondissement|75008|75": {
   "dept": "75",
-  "km": 13.1,
+  "from": "48.894275,2.479501",
+  "km": 12.5,
   "label": "Paris 8e Arrondissement",
   "lat": 48.87371,
   "lon": 2.3116,
-  "min": 53,
-  "minAt": "2026-12-13"
+  "min": 34,
+  "minAt": "2026-12-14"
  },
  "paris 9e arrondissement|75009|75": {
   "dept": "75",
-  "km": 11.2,
+  "from": "48.894275,2.479501",
+  "km": 10.5,
   "label": "Paris 9e Arrondissement",
   "lat": 48.87701,
   "lon": 2.33789,
-  "min": 50,
-  "minAt": "2026-12-13"
+  "min": 31,
+  "minAt": "2026-12-14"
  },
  "paris||75": {
-  "km": 11.3,
+  "from": "48.894275,2.479501",
+  "km": 10.5,
   "label": "Paris",
   "lat": 48.859,
   "lon": 2.347,
-  "min": 50,
-  "minAt": "2026-12-13"
+  "min": 30,
+  "minAt": "2026-12-14"
  },
  "pierrelaye||95": {
   "dept": "95",
-  "km": 26.7,
+  "from": "48.894275,2.479501",
+  "km": 26.9,
   "label": "Pierrelaye",
   "lat": 49.01667,
   "lon": 2.16232,
-  "min": 90,
-  "minAt": "2026-12-02"
+  "min": 71,
+  "minAt": "2026-12-14"
  },
  "pontault-combault||77": {
   "dept": "77",
-  "km": 15.2,
+  "from": "48.894275,2.479501",
+  "km": 14.7,
   "label": "Pontault-Combault",
   "lat": 48.79381,
   "lon": 2.6091,
-  "min": 64,
-  "minAt": "2026-11-14"
+  "min": 52,
+  "minAt": "2026-12-14"
  },
  "puteaux||92": {
-  "km": 18.3,
+  "from": "48.894275,2.479501",
+  "km": 17.8,
   "label": "Puteaux",
   "lat": 48.88416,
   "lon": 2.2372,
-  "min": 57,
-  "minAt": "2026-12-13"
+  "min": 37,
+  "minAt": "2026-12-14"
  },
  "roissy-charles-de-gaulle||": {},
  "roissy-en-brie||77": {
-  "km": 17.5,
+  "from": "48.894275,2.479501",
+  "km": 17.1,
   "label": "Roissy-en-Brie",
   "lat": 48.79318,
   "lon": 2.65504,
-  "min": 67,
-  "minAt": "2026-12-13"
+  "min": 47,
+  "minAt": "2026-12-14"
  },
  "roissy-en-france||95": {
-  "km": 10.8,
+  "from": "48.894275,2.479501",
+  "km": 11.9,
   "label": "Roissy-en-France",
   "lat": 48.9989,
   "lon": 2.51116,
-  "min": 56,
-  "minAt": "2026-12-13"
+  "min": 62,
+  "minAt": "2026-12-14"
  },
  "rosny-sous-bois|93110|93": {
-  "km": 3.3,
+  "from": "48.894275,2.479501",
+  "km": 2.3,
   "label": "Rosny-sous-Bois",
   "lat": 48.87386,
   "lon": 2.4874,
-  "min": 45,
-  "minAt": "2026-12-13"
+  "min": 25,
+  "minAt": "2026-12-14"
  },
  "rosny-sous-bois||93": {
   "dept": "93",
-  "km": 3.3,
+  "from": "48.894275,2.479501",
+  "km": 2.3,
   "label": "Rosny-sous-Bois",
   "lat": 48.87386,
   "lon": 2.4874,
-  "min": 45,
-  "minAt": "2026-11-14"
+  "min": 25,
+  "minAt": "2026-12-14"
  },
  "rueil-malmaison||92": {
-  "km": 22.5,
+  "from": "48.894275,2.479501",
+  "km": 22.0,
   "label": "Rueil-Malmaison",
   "lat": 48.87453,
   "lon": 2.18045,
-  "min": 77,
-  "minAt": "2026-12-14"
+  "min": 77
  },
  "rungis||94": {
-  "km": 19.7,
+  "from": "48.894275,2.479501",
+  "km": 18.6,
   "label": "Rungis",
   "lat": 48.74999,
   "lon": 2.35147,
-  "min": 86,
-  "minAt": "2026-12-13"
+  "min": 86
  },
  "république||": {},
  "saint-brice-sous-forêt||95": {
   "dept": "95",
-  "km": 14.7,
+  "from": "48.894275,2.479501",
+  "km": 15.2,
   "label": "Saint-Brice-sous-Forêt",
   "lat": 49.00169,
   "lon": 2.35117,
-  "min": 87,
-  "minAt": "2026-12-11"
+  "min": 64,
+  "minAt": "2026-12-14"
  },
  "saint-cloud||92": {
   "dept": "92",
-  "km": 20.9,
+  "from": "48.894275,2.479501",
+  "km": 20.2,
   "label": "Saint-Cloud",
   "lat": 48.85059,
   "lon": 2.21125,
-  "min": 74,
-  "minAt": "2026-12-08"
- },
- "saint-denis-sud||93": {},
- "saint-denis||93": {
-  "km": 9.8,
-  "label": "Saint-Denis",
-  "lat": 48.93748,
-  "lon": 2.3615,
-  "min": 57,
-  "minAt": "2026-12-13"
- },
- "saint-mandé||94": {
-  "dept": "94",
-  "km": 8.4,
-  "label": "Saint-Mandé",
-  "lat": 48.84153,
-  "lon": 2.41944,
-  "min": 66,
-  "minAt": "2026-12-06"
- },
- "saint-maur-des-fossés||94": {
-  "dept": "94",
-  "km": 11.5,
-  "label": "Saint-Maur-des-Fossés",
-  "lat": 48.79994,
-  "lon": 2.4918,
-  "min": 81,
-  "minAt": "2026-12-11"
- },
- "saint-ouen-sur-seine||93": {
-  "dept": "93",
-  "km": 11.1,
-  "label": "Saint-Ouen-sur-Seine",
-  "lat": 48.9117,
-  "lon": 2.3334,
-  "min": 56,
-  "minAt": "2026-11-16"
- },
- "saint-ouen||93": {
-  "dept": "93",
-  "km": 11.1,
-  "label": "Saint-Ouen-sur-Seine",
-  "lat": 48.9117,
-  "lon": 2.3334,
   "min": 54,
   "minAt": "2026-12-14"
  },
+ "saint-denis-sud||93": {},
+ "saint-denis||93": {
+  "from": "48.894275,2.479501",
+  "km": 9.9,
+  "label": "Saint-Denis",
+  "lat": 48.93748,
+  "lon": 2.3615,
+  "min": 49,
+  "minAt": "2026-12-14"
+ },
+ "saint-mandé||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 7.3,
+  "label": "Saint-Mandé",
+  "lat": 48.84153,
+  "lon": 2.41944,
+  "min": 66
+ },
+ "saint-maur-des-fossés||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 10.5,
+  "label": "Saint-Maur-des-Fossés",
+  "lat": 48.79994,
+  "lon": 2.4918,
+  "min": 58,
+  "minAt": "2026-12-14"
+ },
+ "saint-ouen-sur-seine||93": {
+  "dept": "93",
+  "from": "48.894275,2.479501",
+  "km": 10.9,
+  "label": "Saint-Ouen-sur-Seine",
+  "lat": 48.9117,
+  "lon": 2.3334,
+  "min": 56
+ },
+ "saint-ouen||93": {
+  "dept": "93",
+  "from": "48.894275,2.479501",
+  "km": 10.9,
+  "label": "Saint-Ouen-sur-Seine",
+  "lat": 48.9117,
+  "lon": 2.3334,
+  "min": 54
+ },
  "saint-thibault-des-vignes|77400|77": {
   "dept": "77",
-  "km": 14.8,
+  "from": "48.894275,2.479501",
+  "km": 14.9,
   "label": "Saint-Thibault-des-Vignes",
   "lat": 48.86172,
   "lon": 2.67667,
-  "min": 83,
-  "minAt": "2026-12-09"
+  "min": 64,
+  "minAt": "2026-12-14"
  },
  "sannois||95": {
   "dept": "95",
-  "km": 18.6,
+  "from": "48.894275,2.479501",
+  "km": 18.7,
   "label": "Sannois",
   "lat": 48.97352,
   "lon": 2.25369,
-  "min": 80,
-  "minAt": "2026-12-05"
+  "min": 80
  },
  "santeny|94440|94": {
   "dept": "94",
-  "km": 20.8,
+  "from": "48.894275,2.479501",
+  "km": 20.0,
   "label": "Santeny",
   "lat": 48.72565,
   "lon": 2.57267,
-  "min": 126,
-  "minAt": "2026-12-13"
+  "min": 99,
+  "minAt": "2026-12-14"
  },
  "sarcelles||95": {
   "dept": "95",
-  "km": 12.3,
+  "from": "48.894275,2.479501",
+  "km": 12.9,
   "label": "Sarcelles",
   "lat": 48.99132,
   "lon": 2.38241,
-  "min": 81,
-  "minAt": "2026-11-17"
+  "min": 62,
+  "minAt": "2026-12-14"
  },
  "serris||77": {
-  "km": 22.8,
+  "from": "48.894275,2.479501",
+  "km": 22.9,
   "label": "Serris",
   "lat": 48.84696,
   "lon": 2.78475,
-  "min": 102,
+  "min": 77,
   "minAt": "2026-12-14"
  },
  "sevran||93": {
   "dept": "93",
-  "km": 5.1,
+  "from": "48.894275,2.479501",
+  "km": 6.2,
   "label": "Sevran",
   "lat": 48.93797,
   "lon": 2.53129,
-  "min": 42,
-  "minAt": "2026-12-08"
+  "min": 40,
+  "minAt": "2026-12-14"
  },
  "stains||93": {
   "dept": "93",
-  "km": 9.7,
+  "from": "48.894275,2.479501",
+  "km": 10.0,
   "label": "Stains",
   "lat": 48.9582,
   "lon": 2.38247,
-  "min": 70,
-  "minAt": "2026-12-08"
+  "min": 70
  },
  "sucy-en-brie||94": {
   "dept": "94",
-  "km": 15.1,
+  "from": "48.894275,2.479501",
+  "km": 14.2,
   "label": "Sucy-en-Brie",
   "lat": 48.77067,
   "lon": 2.5284,
-  "min": 77,
-  "minAt": "2026-12-02"
+  "min": 77
  },
  "suresnes||92": {
-  "km": 19.9,
+  "from": "48.894275,2.479501",
+  "km": 19.3,
   "label": "Suresnes",
   "lat": 48.87098,
   "lon": 2.21809,
-  "min": 65,
-  "minAt": "2026-12-13"
+  "min": 45,
+  "minAt": "2026-12-14"
  },
  "taverny||95": {
   "dept": "95",
-  "km": 24.0,
+  "from": "48.894275,2.479501",
+  "km": 24.3,
   "label": "Taverny",
   "lat": 49.02419,
   "lon": 2.21263,
-  "min": 92,
-  "minAt": "2026-11-23"
+  "min": 92
  },
  "thiais||94": {
-  "km": 17.5,
+  "from": "48.894275,2.479501",
+  "km": 16.3,
   "label": "Thiais",
   "lat": 48.76047,
   "lon": 2.38699,
-  "min": 90,
-  "minAt": "2026-12-13"
+  "min": 71,
+  "minAt": "2026-12-14"
  },
  "torcy|71210|77": {
   "dept": "77",
-  "km": 13.3,
+  "from": "48.894275,2.479501",
+  "km": 13.2,
   "label": "Torcy",
   "lat": 48.84628,
   "lon": 2.64446,
-  "min": 86,
-  "minAt": "2026-12-11"
+  "min": 69,
+  "minAt": "2026-12-14"
  },
  "torcy||77": {
   "dept": "77",
-  "km": 13.3,
+  "from": "48.894275,2.479501",
+  "km": 13.2,
   "label": "Torcy",
   "lat": 48.84628,
   "lon": 2.64446,
-  "min": 77,
-  "minAt": "2026-12-04"
+  "min": 69,
+  "minAt": "2026-12-14"
  },
  "tremblay-en-france||93": {
   "dept": "93",
-  "km": 9.6,
+  "from": "48.894275,2.479501",
+  "km": 10.8,
   "label": "Tremblay-en-France",
   "lat": 48.97728,
   "lon": 2.55497,
-  "min": 70,
-  "minAt": "2026-12-13"
+  "min": 64,
+  "minAt": "2026-12-14"
  },
  "valenton||94": {
   "dept": "94",
-  "km": 17.3,
+  "from": "48.894275,2.479501",
+  "km": 16.2,
   "label": "Valenton",
   "lat": 48.74932,
   "lon": 2.45916,
-  "min": 88,
-  "minAt": "2026-12-06"
+  "min": 88
  },
  "vanves||92": {
   "dept": "92",
-  "km": 17.2,
+  "from": "48.894275,2.479501",
+  "km": 16.3,
   "label": "Vanves",
   "lat": 48.82097,
   "lon": 2.28637,
-  "min": 83,
-  "minAt": "2026-11-19"
+  "min": 83
  },
  "villejuif||94": {
   "dept": "94",
-  "km": 15.3,
+  "from": "48.894275,2.479501",
+  "km": 14.2,
   "label": "Villejuif",
   "lat": 48.79347,
   "lon": 2.361,
-  "min": 78,
-  "minAt": "2026-11-28"
+  "min": 61,
+  "minAt": "2026-12-14"
  },
  "villemomble||93": {
   "dept": "93",
-  "km": 2.6,
+  "from": "48.894275,2.479501",
+  "km": 2.3,
   "label": "Villemomble",
   "lat": 48.88666,
   "lon": 2.50872,
-  "min": 30,
-  "minAt": "2026-11-17"
+  "min": 30
  },
  "villeneuve-la-garenne||92": {
   "dept": "92",
-  "km": 12.3,
+  "from": "48.894275,2.479501",
+  "km": 12.2,
   "label": "Villeneuve-la-Garenne",
   "lat": 48.93566,
   "lon": 2.32465,
-  "min": 66,
-  "minAt": "2026-12-13"
+  "min": 47,
+  "minAt": "2026-12-14"
  },
  "villeneuve-le-roi||94": {
   "dept": "94",
-  "km": 19.4,
+  "from": "48.894275,2.479501",
+  "km": 18.3,
   "label": "Villeneuve-le-Roi",
   "lat": 48.7348,
   "lon": 2.42011,
-  "min": 89,
-  "minAt": "2026-12-14"
+  "min": 89
  },
  "villeneuve-saint-georges||94": {
   "dept": "94",
-  "km": 18.5,
+  "from": "48.894275,2.479501",
+  "km": 17.4,
   "label": "Villeneuve-Saint-Georges",
   "lat": 48.73878,
   "lon": 2.4497,
-  "min": 87,
-  "minAt": "2026-12-06"
+  "min": 87
  },
  "villepinte||93": {
   "dept": "93",
-  "km": 6.8,
+  "from": "48.894275,2.479501",
+  "km": 7.9,
   "label": "Villepinte",
   "lat": 48.95651,
   "lon": 2.53243,
-  "min": 61,
-  "minAt": "2026-12-08"
+  "min": 61
  },
  "vincennes||94": {
-  "km": 7.2,
+  "from": "48.894275,2.479501",
+  "km": 6.1,
   "label": "Vincennes",
   "lat": 48.84728,
   "lon": 2.43778,
-  "min": 57,
+  "min": 37,
   "minAt": "2026-12-14"
  },
  "vitry-sur-seine||94": {
   "dept": "94",
-  "km": 14.3,
+  "from": "48.894275,2.479501",
+  "km": 13.2,
   "label": "Vitry-sur-Seine",
   "lat": 48.78946,
   "lon": 2.39568,
-  "min": 88,
-  "minAt": "2026-12-13"
+  "min": 70,
+  "minAt": "2026-12-14"
  },
  "vémars|95470|95": {
   "dept": "95",
-  "km": 19.4,
+  "from": "48.894275,2.479501",
+  "km": 20.5,
   "label": "Vémars",
   "lat": 49.06907,
   "lon": 2.57029,
-  "min": 88,
-  "minAt": "2026-12-13"
+  "min": 89,
+  "minAt": "2026-12-14"
  }
 }
