@@ -997,7 +997,7 @@ tbody tr:hover { background: var(--hover); }
   html[data-view="home"] .q-hero-cta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
   html[data-view="home"] .q-hgoal, html[data-view="home"] .q-launch.wide { grid-column: 1 / -1; }
   html[data-view="home"] #dashboard { display: none; }
-  html[data-view="home"] .q-hero-chips { display: flex; gap: 6px 14px; margin-top: 16px; }
+  html[data-view="home"] .q-hero-chips { display: none; } /* Ryan, 14/12 : pas de petits widgets en bas de l'accueil */
   html[data-view="home"] .q-hchip { font-size: 12.5px; }
   html[data-view="home"] .q-hchip.call { display: none; }
   html[data-view="home"] .q-hero-art { display: block; top: 34px; right: -46px; width: 320px; height: 280px; }
