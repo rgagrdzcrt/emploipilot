@@ -486,6 +486,24 @@ class Trajets(unittest.TestCase):
         self.assertEqual(offers[2]["trajetMin"], 40)
 
 
+    def test_depart_deplace_distance_refaite_temps_recalcule(self):
+        """Départ déplacé (gare de Bondy, 14/12/2026) : distance refaite, temps recalculé, l'ancien sert d'ici là."""
+        import tempfile, json
+        from datetime import date
+        with tempfile.TemporaryDirectory() as tmp:
+            places = pathlib.Path(tmp) / "lieux.json"
+            old = {"lat": 48.968, "lon": 2.545, "km": 99, "min": 70, "minAt": date.today().isoformat(), "dept": "93"}
+            places.write_text(json.dumps({"tremblay-en-france||93": old}), encoding="utf-8")
+            offers = [{"location": "Tremblay-en-France", "dept": "93"}]
+            with mock.patch.object(collect, "PLACES_FILE", places), mock.patch.dict("os.environ", {"PRIM_API_KEY": ""}), \
+                    mock.patch.object(collect, "place_query", lambda loc, dept: ("Tremblay-en-France", "")):
+                collect.add_travel_info(offers, {"origine": {"lat": 48.894275, "lon": 2.479501}})
+            saved = json.loads(places.read_text(encoding="utf-8"))["tremblay-en-france||93"]
+            self.assertLess(saved["km"], 15)               # distance refaite depuis la gare
+            self.assertNotIn("minAt", saved)               # temps à recalculer à la prochaine collecte avec la clé
+            self.assertEqual(saved["from"], "48.894275,2.479501")
+            self.assertEqual(offers[0]["trajetMin"], 70)   # l'ancien temps sert d'ici là
+
 class Http(unittest.TestCase):
     def test_reponse_vide(self):
         from unittest import mock
@@ -768,3 +786,37 @@ class AutresAlertes(unittest.TestCase):
                          [("Magasinier (H/F)", "HOPITAL SAINT-LOUIS", "75 - PARIS 10")])
         # Même adresse que l'offre lue par EURES (FT_DETAIL_URL) : les deux sont fusionnées par la collecte.
         self.assertEqual(found[0]["url"], collect.FT_DETAIL_URL.format("198KZQW"))
+
+
+class AlerteCoeurProche(unittest.TestCase):
+    """Alerte « cœur de cible proche » (14/12/2026), envoyée même quand l'alerte générale est en pause."""
+
+    def test_meme_expression_que_le_site(self):
+        src = (pathlib.Path(__file__).resolve().parents[1] / "profiles.js").read_text(encoding="utf-8")
+        js = src.split("coeur: /", 1)[1].split("/i,", 1)[0]
+        self.assertEqual(collect.COEUR_RE.pattern, js)
+
+    def test_coeur_et_proche(self):
+        base = {"category": "stock", "dept": "93", "company": "X"}
+        self.assertTrue(collect.coeur_proche({**base, "title": "Gestionnaire de stock H/F", "trajetMin": 25, "km": 8}))
+        self.assertTrue(collect.coeur_proche({**base, "title": "Stockiste", "trajetMin": 45, "km": 3}))  # Rosny
+        self.assertFalse(collect.coeur_proche({**base, "title": "Stockiste", "trajetMin": 50, "km": 11}))  # Paris
+        self.assertFalse(collect.coeur_proche({**base, "title": "Préparateur de commandes", "trajetMin": 20, "km": 4}))
+        self.assertFalse(collect.coeur_proche({**base, "title": "Stockiste", "category": "vente", "trajetMin": 20, "km": 4}))
+
+    def test_alerte_generale_en_pause_garde_le_coeur_proche(self):
+        import tempfile, json
+        with tempfile.TemporaryDirectory() as tmp:
+            target = pathlib.Path(tmp) / ".alerte.json"
+            items = [
+                {"title": "Stockiste H/F", "company": "A", "location": "Bobigny", "dept": "93", "category": "stock", "trajetMin": 22, "km": 3},
+                {"title": "Magasinier", "company": "B", "location": "Bobigny", "dept": "93", "category": "stock", "trajetMin": 22, "km": 3},
+            ]
+            with mock.patch.object(collect, "ALERT_FILE", target), mock.patch.object(collect, "alert_enabled", return_value=False), \
+                    mock.patch.object(collect, "coeur_alert_max_min", return_value=30):
+                collect.save_pending_alert(items)
+                data = json.loads(target.read_text(encoding="utf-8"))
+                self.assertEqual((data["kind"], data["count"], data["offers"][0]["title"]), ("coeur", 1, "Stockiste H/F"))
+                with mock.patch.object(collect, "coeur_alert_max_min", return_value=None):
+                    collect.save_pending_alert(items)
+                self.assertFalse(target.exists())

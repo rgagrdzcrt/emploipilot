@@ -3037,6 +3037,7 @@ GEOCODE_URL = "https://data.geopf.fr/geocodage/search"
 PRIM_JOURNEYS_URL = "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/journeys"
 TRAVEL_REFRESH_DAYS = 30
 TRAVEL_MAX_PER_RUN = 60  # le reste est calculé aux collectes suivantes
+TRAVEL_MOVED_PER_RUN = 100  # départ déplacé (sources.json, trajets.origine) : rattrapage plus rapide
 TRAVEL_PAUSE = 4.5  # PRIM accepte environ 15 calculs par minute
 ARROND_RE = re.compile(r"\b(\d{1,2})\s*(?:e|er|ème|eme)\b", re.I)
 
@@ -3148,7 +3149,11 @@ def add_travel_info(offers, cfg):
     PRIM_API_KEY est configuré, le temps de trajet en transports (min)."""
     if not cfg.get("enabled", True):
         return
-    origin = cfg.get("origine") or {"lat": 48.903653, "lon": 2.48526}
+    origin = cfg.get("origine") or {"lat": 48.894275, "lon": 2.479501}
+    # Départ des trajets (14/12/2026 : gare de Bondy, au lieu d'un point du nord de Bondy loin de la gare qui
+    # gonflait les petits trajets). Chaque lieu garde le départ de son calcul (« from ») : si le départ change,
+    # la distance est refaite tout de suite et le temps aux collectes suivantes (l'ancien sert d'ici là).
+    origin_key = f"{origin['lat']:.6f},{origin['lon']:.6f}"
     try:
         cache = json.loads(PLACES_FILE.read_text(encoding="utf-8")) if PLACES_FILE.exists() else {}
     except (json.JSONDecodeError, OSError):
@@ -3157,6 +3162,8 @@ def add_travel_info(offers, cfg):
     today = datetime.now(timezone.utc).date()
     geocoded = timed = no_route = 0
     used = set()
+    moved = any(p and p.get("from") != origin_key for p in cache.values())
+    max_timed = TRAVEL_MOVED_PER_RUN if moved else TRAVEL_MAX_PER_RUN
     for offer in offers:
         query = place_query(offer.get("location"), offer.get("dept") or "")
         if not query:
@@ -3176,8 +3183,12 @@ def add_travel_info(offers, cfg):
             time.sleep(0.05)
         if not place:
             continue
+        if place.get("from") != origin_key:
+            place["km"] = distance_km(origin, place)
+            place.pop("minAt", None)
+            place["from"] = origin_key
         stale = not place.get("minAt") or (today - datetime.fromisoformat(place["minAt"]).date()).days > TRAVEL_REFRESH_DAYS
-        if api_key and stale and timed < TRAVEL_MAX_PER_RUN:
+        if api_key and stale and timed < max_timed:
             try:
                 minutes = transit_minutes_retry(origin, place, api_key)
                 place["min"], place["minAt"] = minutes, today.isoformat()
@@ -3275,21 +3286,56 @@ def alert_enabled():
     return (config.get("alerteNouvellesOffres") or {}).get("enabled", True)
 
 
+# Alerte « cœur de cible proche » (14/12/2026) : même quand l'alerte générale est en pause, une notification
+# pour chaque nouvelle offre cœur de cible (même expression que tiers.coeur dans profiles.js, vérifiée par
+# test_collect.py) à 30 min ou moins en transports, ou à 6 km ou moins de Bondy. « alerteCoeurProche » dans
+# sources.json : {"enabled": false} la met en pause, "maxMin" change la durée.
+COEUR_RE = re.compile(
+    r"stockist|stockman|r[eé]assort|(?:gestionnaire|coordinat|responsable|charg[eé]|contr[oô]l|adjoint|assistant|technicien|agent|employ[eé])\S*(?:\s+\S+){0,3}?\s+(?:de\s+|des\s+|du\s+|en\s+|aux\s+)?stocks?\b|stock\s+(?:manager|controller|associate)|logisticien",
+    re.I,
+)
+ALERT_COEUR_MIN = 30
+ALERT_COEUR_KM = 6
+
+
+def coeur_alert_max_min():
+    """Durée maximale de l'alerte cœur de cible, ou None si elle est en pause (sources.json)."""
+    try:
+        config = json.loads(CONFIG.read_text(encoding="utf-8")) if CONFIG.exists() else {}
+    except (json.JSONDecodeError, OSError):
+        config = {}
+    cfg = config.get("alerteCoeurProche") or {}
+    return cfg.get("maxMin", ALERT_COEUR_MIN) if cfg.get("enabled", True) else None
+
+
+def coeur_proche(offer, max_min=ALERT_COEUR_MIN):
+    """Nouvelle offre cœur de cible, visible sur le site et proche de Bondy."""
+    if not alert_visible(offer) or not COEUR_RE.search(offer.get("title") or ""):
+        return False
+    minutes, km = offer.get("trajetMin"), offer.get("km")
+    near_km = isinstance(km, (int, float)) and km <= ALERT_COEUR_KM
+    return near_km or (isinstance(minutes, (int, float)) and minutes <= max_min)
+
+
 def save_pending_alert(new_items):
     """Prépare l'alerte des meilleures nouvelles offres ; elle est envoyée par
-    `python collect.py --alerte` une fois le site mis à jour."""
+    `python collect.py --alerte` une fois le site mis à jour. Alerte générale en pause : seulement
+    les offres cœur de cible proches (coeur_proche)."""
+    visible = [o for o in new_items if alert_visible(o)]
+    kind = "nouvelles"
     if not alert_enabled():
+        max_min = coeur_alert_max_min()
+        visible = [o for o in visible if max_min is not None and coeur_proche(o, max_min)]
+        kind = "coeur"
+    if not visible:
         ALERT_FILE.unlink(missing_ok=True)
         return
-    new_items = [o for o in new_items if alert_visible(o)]
-    if not new_items:
-        ALERT_FILE.unlink(missing_ok=True)
-        return
-    best = sorted(new_items, key=alert_priority, reverse=True)[:ALERT_MAX]
+    best = sorted(visible, key=lambda o: (o.get("trajetMin") or 999) if kind == "coeur" else -alert_priority(o))[:ALERT_MAX]
     ALERT_FILE.write_text(json.dumps({
-        "count": len(new_items),
+        "kind": kind,
+        "count": len(visible),
         "offers": [
-            {k: o.get(k, "") for k in ("title", "company", "location", "contract")}
+            {k: o.get(k, "") for k in ("title", "company", "location", "contract", "trajetMin")}
             for o in best
         ],
     }, ensure_ascii=False), encoding="utf-8")
@@ -3298,15 +3344,16 @@ def save_pending_alert(new_items):
 def send_alert():
     """Notification ntfy (appli gratuite) : sujet lu dans le secret NTFY_TOPIC.
     Une alerte qui échoue ne fait jamais échouer la collecte."""
-    if not alert_enabled():
-        ALERT_FILE.unlink(missing_ok=True)
-        print("Alerte des nouvelles offres en pause (sources.json).")
-        return
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not topic or not ALERT_FILE.exists():
         print("Alerte : rien à envoyer." if topic else "Alerte ignorée : secret NTFY_TOPIC absent.")
         return
     data = json.loads(ALERT_FILE.read_text(encoding="utf-8"))
+    coeur = data.get("kind") == "coeur"
+    if not coeur and not alert_enabled():
+        ALERT_FILE.unlink(missing_ok=True)
+        print("Alerte des nouvelles offres en pause (sources.json).")
+        return
     count = data.get("count", 0)
     lines = []
     for o in data.get("offers", []):
@@ -3315,7 +3362,8 @@ def send_alert():
         company = "" if o.get("company") == PLACEHOLDER_COMPANY else o.get("company")
         contract = "" if o.get("contract") == "À vérifier" else o.get("contract")
         place = "" if place == PLACEHOLDER_LOCATION else place
-        details = " · ".join(x for x in (company, place, contract) if x)
+        minutes = f"≈ {o['trajetMin']} min" if coeur and o.get("trajetMin") else ""
+        details = " · ".join(x for x in (company, place, contract, minutes) if x)
         lines.append(f"• {o.get('title')} — {details}")
     if count > len(lines):
         lines.append(f"… et {count - len(lines)} autre(s).")
@@ -3323,9 +3371,11 @@ def send_alert():
     owner, _, name = repo.partition("/")
     payload = {
         "topic": topic,
-        "title": f"ZCRT : {count} nouvelle(s) offre(s)",
-        "message": "\n".join(lines),
-        "tags": ["briefcase"],
+        "title": (f"★ {count} offre{'s' if count > 1 else ''} cœur de cible près de chez toi" if coeur
+                  else f"ZCRT : {count} nouvelle(s) offre(s)"),
+        "message": "\n".join(lines) + ("\nPostule vite, avant les autres." if coeur else ""),
+        "tags": ["star"] if coeur else ["briefcase"],
+        "priority": 4 if coeur else 3,
     }
     if owner and name:
         payload["click"] = f"https://{owner}.github.io/{name}/#trier"

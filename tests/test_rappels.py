@@ -198,5 +198,46 @@ class Passage(unittest.TestCase):
         self.assertNotIn("milestone", json.loads(ecritures[0]))
 
 
+class Entretiens(unittest.TestCase):
+    """Rappels d'entretien (14/12/2026) et bilan du dimanche."""
+    ENTREE = {"x": {"id": "x", "status": "Entretien", "interviewAt": "2026-12-13T14:00", "company": "Randstad",
+                    "title": "Magasinier", "location": "Tremblay-en-France", "trajetMin": 40}}
+
+    def paris(self, d, hour, minute=0):
+        return datetime(2026, 12, d, hour, minute, tzinfo=HEURE_DE_PARIS)
+
+    def test_veille_a_partir_de_18h_puis_2h_avant(self):
+        self.assertEqual(rappels.interview_rappels(self.ENTREE, self.paris(12, 17, 37), {}), [])
+        veille = rappels.interview_rappels(self.ENTREE, self.paris(12, 18, 7), {})
+        self.assertEqual([k for k, _ in veille], ["x|2026-12-13T14:00|veille"])
+        self.assertIn("demain à 14 h", veille[0][1].title)
+        self.assertEqual(rappels.interview_rappels(self.ENTREE, self.paris(12, 18, 37), {veille[0][0]: 1}), [])
+        self.assertEqual(rappels.interview_rappels(self.ENTREE, self.paris(13, 11, 37), {veille[0][0]: 1}), [])
+        jour = rappels.interview_rappels(self.ENTREE, self.paris(13, 12, 7), {veille[0][0]: 1})
+        self.assertEqual([k for k, _ in jour], ["x|2026-12-13T14:00|jour"])
+        self.assertIn("Entretien à 14 h chez Randstad", jour[0][1].title)
+        self.assertIn("40 min", jour[0][1].message)
+        self.assertTrue(jour[0][1].urgent)
+        self.assertEqual(rappels.interview_rappels(self.ENTREE, self.paris(13, 14, 7), {}), [])  # passé
+
+    def test_sans_date_ou_autre_statut_rien(self):
+        sans = {"y": {"id": "y", "status": "Entretien"}}
+        refus = {"z": {**self.ENTREE["x"], "id": "z", "status": "Refus"}}
+        self.assertEqual(rappels.interview_rappels(sans, self.paris(12, 20), {}), [])
+        self.assertEqual(rappels.interview_rappels(refus, self.paris(13, 13), {}), [])
+
+    def test_bilan_de_la_semaine(self):
+        entries = {f"a{k}": {"appliedDate": "2026-12-08"} for k in range(30)}
+        entries.update({f"b{k}": {"appliedDate": "2026-12-01"} for k in range(10)})
+        dimanche = self.paris(13, 19, 7)
+        entries["iv"] = {"status": "Entretien", "company": "Randstad", "trackedAt": dimanche.timestamp() * 1000 - 3600e3}
+        bilan = rappels.week_summary(entries, dimanche)
+        self.assertEqual(bilan.title, "Bilan de ta semaine")
+        self.assertIn("30 candidatures cette semaine, soit 4 par jour (contre 10 la semaine d'avant).", bilan.message)
+        self.assertIn("Meilleur jour : mardi (30).", bilan.message)
+        self.assertIn("Entretien : Randstad", bilan.message)
+        self.assertEqual(rappels.week_key(dimanche.date()), "2026-W50")
+
+
 if __name__ == "__main__":
     unittest.main()

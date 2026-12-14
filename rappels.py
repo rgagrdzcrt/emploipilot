@@ -7,8 +7,11 @@ de 25 candidatures par jour, à l'heure de Paris. Envoie :
 - une invitation chaque jour, au premier passage après 9 h ;
 - un rappel toutes les 30 min entre 9 h et 21 h 59 tant que la journée n'est pas bouclée, sur un ton de coach
   qui insiste (et plus fort le soir) : messages variés selon l'heure, l'avancement et la série de jours ;
-- un message à la fin de la session 1 (25) et à la fin de la journée (50).
-Ce qui a déjà été envoyé est gardé dans zcrt-rappels.json, dans le même gist.
+- un message à la fin de la session 1 (25) et à la fin de la journée (50) ;
+- pour chaque entretien daté sur le site (interviewAt, heure de Paris) : un rappel la veille à partir de 18 h,
+  puis un autre dans les 2 h qui précèdent (14/12/2026) ;
+- le bilan de la semaine, le dimanche au premier passage après 19 h (14/12/2026).
+Ce qui a déjà été envoyé est gardé dans zcrt-rappels.json, dans le même gist (« iv » et « week » d'un jour à l'autre).
 
 SESSION_GOAL et SESSIONS reprennent le réglage du site (pilot.js : objectif d'une session, GOAL_SESSIONS).
 Si l'objectif d'une session change dans « Mes infos », le site change mais ce script garde 25 : à aligner à la main.
@@ -189,6 +192,85 @@ def plan(sent, now, state, streak=0):
     return []
 
 
+IV_EVE_HOUR = 18           # rappel de la veille, à partir de 18 h
+IV_BEFORE = timedelta(hours=2, minutes=15)  # rappel du jour : dans les 2 h qui précèdent (passages toutes les 30 min)
+WEEK_HOUR = 19             # bilan du dimanche, à partir de 19 h
+JOURS = ("lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche")
+
+
+def interview_time(entry, tz):
+    """Date et heure de l'entretien (champ interviewAt du site, « 2026-12-16T14:00 », heure de Paris), ou None.
+    tz : fuseau de Paris (celui de paris_now)."""
+    if entry.get("status") != "Entretien" or not entry.get("interviewAt"):
+        return None
+    try:
+        return datetime.fromisoformat(str(entry["interviewAt"])[:16]).replace(tzinfo=tz)
+    except ValueError:
+        return None
+
+
+def heure(moment):
+    return f"{moment.hour} h" + (f" {moment.minute:02d}" if moment.minute else "")
+
+
+def interview_rappels(entries, now, sent):
+    """Rappels d'entretien à envoyer maintenant : la veille dès 18 h, puis dans les 2 h qui précèdent.
+    sent : clés déjà envoyées (« id|interviewAt|veille ») ; un entretien déplacé repart de zéro."""
+    out = []
+    for entry in (entries or {}).values():
+        when = interview_time(entry, now.tzinfo)
+        if not when or when <= now:
+            continue
+        who = entry.get("company") or "l'entreprise"
+        poste = entry.get("title") or "le poste"
+        lieu = (entry.get("interviewInfo") or entry.get("location") or "").strip()
+        base = f"{entry.get('id')}|{entry.get('interviewAt')}"
+        if when - now <= IV_BEFORE:
+            if base + "|jour" not in sent:
+                trajet = f" Trajet ≈ {entry['trajetMin']} min depuis Bondy." if entry.get("trajetMin") else ""
+                out.append((base + "|jour", Rappel("iv", "briefcase", f"Entretien à {heure(when)} chez {who}",
+                                                   f"{poste}{' · ' + lieu if lieu else ''}.{trajet} Pars à l'heure, tu vas assurer 💪",
+                                                   urgent=True)))
+        elif when.date() - now.date() == timedelta(days=1) and now.hour >= IV_EVE_HOUR:
+            if base + "|veille" not in sent and base + "|jour" not in sent:
+                out.append((base + "|veille", Rappel("iv", "calendar", f"Entretien demain à {heure(when)}",
+                                                     f"{who} · {poste}{' · ' + lieu if lieu else ''}. Relis l'annonce ce soir "
+                                                     "et prépare tes questions.")))
+    return out
+
+
+def week_key(day):
+    year, week, _ = day.isocalendar()
+    return f"{year}-W{week:02d}"
+
+
+def week_summary(entries, now):
+    """Bilan de la semaine (lundi à dimanche) : candidatures, meilleur jour, entretiens et refus de la semaine."""
+    monday = now.date() - timedelta(days=now.weekday())
+    days = [(monday + timedelta(days=k)).isoformat() for k in range(7)]
+    before = [(monday - timedelta(days=7 - k)).isoformat() for k in range(7)]
+    values = list((entries or {}).values())
+    per_day = [sum(1 for e in values if e.get("appliedDate") == d) for d in days]
+    total, previous = sum(per_day), sum(1 for e in values if e.get("appliedDate") in before)
+    start = datetime.combine(monday, datetime.min.time(), now.tzinfo).timestamp() * 1000
+    moved = [e for e in values if (e.get("trackedAt") or 0) >= start]
+    talks = sorted({e.get("company") or "?" for e in moved if e.get("status") == "Entretien"})
+    refus = sum(1 for e in moved if e.get("status") == "Refus")
+    best = max(range(7), key=lambda k: per_day[k])
+    lines = [f"{total} candidature{'s' if total > 1 else ''} cette semaine, soit {round(total / 7)} par jour"
+             + (f" (contre {previous} la semaine d'avant)." if previous else ".")]
+    if per_day[best]:
+        lines.append(f"Meilleur jour : {JOURS[best]} ({per_day[best]}).")
+    if talks:
+        lines.append(f"Entretien{'s' if len(talks) > 1 else ''} : {', '.join(talks)} 💼")
+    if refus:
+        lines.append(f"{refus} refus : ça fait partie du jeu, on continue.")
+    streak = day_streak(entries, now.date().isoformat())
+    if streak >= 2:
+        lines.append(f"Série : {streak} jours d'affilée 🔥")
+    return Rappel("week", "bar_chart", "Bilan de ta semaine", " ".join(lines))
+
+
 def gist_json(gist, name):
     """Contenu JSON d'un fichier du gist, lu en entier même s'il est tronqué."""
     file = (gist.get("files") or {}).get(name)
@@ -224,6 +306,24 @@ def main():
             for name in (["session1", "done"] if rappel.key == "done" else [rappel.key]):
                 if name not in state["done"]:
                     state["done"].append(name)
+    # Entretiens et bilan du dimanche : clés gardées d'un jour à l'autre (new_day ne les garde pas).
+    iv_sent = dict(before.get("iv") or {})
+    for key, rappel in interview_rappels(entries, now, iv_sent):
+        if mail.send_ntfy(rappel.title, rappel.message, urgent=rappel.urgent, tags=(rappel.tag,)):
+            iv_sent[key] = now.timestamp()
+            envoyes += 1
+    # Clés de plus de 30 jours retirées : le fichier ne grossit pas.
+    state["iv"] = {k: t for k, t in iv_sent.items() if now.timestamp() - t < 30 * 86400}
+    state["week"] = before.get("week")
+    if now.weekday() == 6 and now.hour >= WEEK_HOUR and state["week"] != week_key(now.date()):
+        bilan = week_summary(entries, now)
+        if mail.send_ntfy(bilan.title, bilan.message, tags=(bilan.tag,)):
+            state["week"] = week_key(now.date())
+            envoyes += 1
+    if not state["iv"]:
+        del state["iv"]
+    if not state["week"]:
+        del state["week"]
     print(f"{sent} candidatures aujourd'hui (Paris), {envoyes} notification(s) envoyée(s).")
     if state != before:
         mail.gist_call("/gists/" + gist_id,

@@ -1569,9 +1569,9 @@
   "trajets": {
     "enabled": true,
     "origine": {
-      "label": "Bondy",
-      "lat": 48.903653,
-      "lon": 2.48526
+      "label": "Gare de Bondy",
+      "lat": 48.894275,
+      "lon": 2.479501
     },
     "distanceMaxKm": 30
   },
