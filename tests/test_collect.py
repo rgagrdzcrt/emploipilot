@@ -486,6 +486,43 @@ class Trajets(unittest.TestCase):
         self.assertEqual(offers[2]["trajetMin"], 40)
 
 
+    def test_lignes_du_trajet(self):
+        """Lignes du trajet le plus rapide, dans l'ordre, avec leurs couleurs (« RER E › RER A › M14 », 14/12/2026)."""
+        def pt(mode, code, color="", text=""):
+            return {"type": "public_transport",
+                    "display_informations": {"commercial_mode": mode, "code": code, "color": color, "text_color": text}}
+        journey = {"duration": 3120, "sections": [
+            {"type": "street_network"}, pt("RER", "E", "C04191", "FFFFFF"), {"type": "transfer"},
+            pt("RER", "A", "E3051C", "FFFFFF"), pt("Métro", "14", "62259D", "FFFFFF"), pt("Tramway", "3a"),
+            pt("Bus", "147", "zz"), pt("Transilien", "P"), {"type": "street_network"}]}
+        lines = collect.journey_lines(journey)
+        self.assertEqual([l["n"] for l in lines], ["RER E", "RER A", "M14", "T3a", "Bus 147", "Ligne P"])
+        self.assertEqual(lines[0], {"n": "RER E", "bg": "#C04191", "fg": "#FFFFFF"})
+        self.assertNotIn("bg", lines[4])                 # couleur invalide ignorée
+        self.assertEqual(collect.journey_lines({"sections": [{"type": "street_network"}]}), [])  # à pied
+
+    def test_lignes_calculees_et_recopiees_sur_l_offre(self):
+        """Un lieu déjà chronométré mais sans lignes est recalculé ; l'offre reçoit trajetMin et trajetLignes."""
+        import tempfile, json
+        from datetime import date
+        with tempfile.TemporaryDirectory() as tmp:
+            places = pathlib.Path(tmp) / "lieux.json"
+            origin = {"lat": 48.894275, "lon": 2.479501}
+            old = {"lat": 48.8, "lon": 2.3, "km": 12, "min": 50, "minAt": date.today().isoformat(), "dept": "92",
+                   "from": "48.894275,2.479501"}
+            places.write_text(json.dumps({"antony||92": old}), encoding="utf-8")
+            offers = [{"location": "Antony", "dept": "92"}]
+            route = [{"n": "RER B", "bg": "#5291CE", "fg": "#FFFFFF"}]
+            with mock.patch.object(collect, "PLACES_FILE", places), \
+                    mock.patch.dict("os.environ", {"PRIM_API_KEY": "cle-de-test"}), \
+                    mock.patch.object(collect, "place_query", lambda loc, dept: ("Antony", "")), \
+                    mock.patch.object(collect, "transit_minutes_retry", lambda o, p, k: (48, route)), \
+                    mock.patch.object(collect.time, "sleep", lambda s: None):
+                collect.add_travel_info(offers, {"origine": origin})
+            self.assertEqual(offers[0]["trajetMin"], 48)
+            self.assertEqual(offers[0]["trajetLignes"], route)
+            self.assertEqual(json.loads(places.read_text(encoding="utf-8"))["antony||92"]["lignes"], route)
+
     def test_depart_deplace_distance_refaite_temps_recalcule(self):
         """Départ déplacé (gare de Bondy, 14/12/2026) : distance refaite, temps recalculé, l'ancien sert d'ici là."""
         import tempfile, json

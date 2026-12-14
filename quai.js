@@ -157,13 +157,28 @@ function quaiCard(o) {
     + `<div class="q-co">${uiLogo(o.company)}<div class="q-co-t"><b>${esc(o.company)}</b>`
     + (sec ? `<span class="q-sector${key ? ' key' : ''}">${key ? ic(sec === 'sante' ? 'health' : 'warehouse') : ''}${esc(sectorLabel(sec))}</span>` : '')
     + `</div></div><div class="job-meta"><span>${ic('pin')}${esc(o.location || 'Lieu non précisé')}</span>`
-    + (travelLabel(o) ? `<span class="travel">${ic('route')}${esc(uiTravel(o))}</span>` : '')
+    + quaiTravel(o)
     + quaiVagueBadge(o) + uiContract(o.contract) + repeatBadge(o) + quaiSentBadge(o)
     + (why ? `<span class="hidden-why">${ic('eyeoff')}Masquée : ${esc(why)}</span>` : '')
     + `</div>${quaiDesc(o)}`
     + (adzuna ? '<div class="job-tags"><a class="source-credit" href="https://www.adzuna.fr/" target="_blank" rel="noopener">Adzuna</a></div>' : '')
     + `</div><div class="job-side">${quaiFit(score(o))}${uiStatusSelect(o)}`
     + `<button class="prep-main" onclick="prep('${o.id}')">Préparer${ic('arrow')}</button></div></article>`;
+}
+
+/** Trajet : les lignes à prendre (« RER E › RER A › M14 ») aux couleurs des lignes, le temps au survol ;
+ * le temps seul tant que les lignes ne sont pas encore calculées (14/12/2026). */
+function quaiTravel(o) {
+  const lines = Array.isArray(o.trajetLignes) ? o.trajetLignes.filter(l => l && l.n) : null;
+  if (!lines || typeof o.trajetMin !== 'number') return travelLabel(o) ? `<span class="travel">${ic('route')}${esc(uiTravel(o))}</span>` : '';
+  const title = `≈ ${o.trajetMin} min en transports`;
+  if (!lines.length) return `<span class="travel q-route" title="${esc(title)}">${ic('route')}À pied</span>`;
+  const color = v => (/^#[0-9A-F]{6}$/i.test(v || '') ? v : '');
+  const kind = n => (/^M\d/.test(n) ? 'metro' : /^RER /.test(n) ? 'rer' : /^T\d/.test(n) ? 'tram' : /^Bus /.test(n) ? 'bus' : 'train');
+  return `<span class="travel q-route" title="${esc(title)}">` + lines.map(l => {
+    const bg = color(l.bg), fg = color(l.fg);
+    return `<i class="q-line q-line-${kind(l.n)}"${bg ? ` style="--lb:${bg}${fg ? `;--lf:${fg}` : ''}"` : ''}>${esc(l.n)}</i>`;
+  }).join('<span class="q-route-sep" aria-hidden="true">›</span>') + '</span>';
 }
 
 /** Tri et file : fermer, rang, métier parcouru, avancement, puis l'offre. */
@@ -173,7 +188,7 @@ function quaiPilotHead(o, cat, total) {
     + `<span class="q-count">${label}${pilot.single ? '' : ` · ${n} / ${total}`}</span>${pilotCatPill(cat)}</div>`
     + (pilot.single ? '' : `<div class="q-progress" role="progressbar" aria-label="Avancement" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${n}"><i style="width:${Math.round(n / Math.max(1, total) * 100)}%"></i></div>`)
     + `<div class="q-tags">${tierBadge(o)}${sectorBadge(o)}${repeatBadge(o)}${quaiVagueBadge(o)}${quaiSentBadge(o)}</div>`
-    + `<h2 title="${esc(o.title)}">${esc(quaiTitle(o.title, o.company))}</h2><div class="job-meta">${metaLine(o)}</div>`;
+    + `<h2 title="${esc(o.title)}">${esc(quaiTitle(o.title, o.company))}</h2><div class="job-meta">${metaLine(o).replace(/<span class="travel">[\s\S]*?<\/span>/, () => quaiTravel(o))}</div>`;
 }
 
 /** Tri : Annuler et Ouvrir au-dessus ; Ignorer, Plus tard et À postuler sous le pouce. */

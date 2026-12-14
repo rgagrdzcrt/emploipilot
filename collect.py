@@ -3116,8 +3116,51 @@ def distance_km(a, b):
     return round(2 * 6371 * asin(sqrt(h)), 1)
 
 
+HEX_COLOR_RE = re.compile(r"^[0-9A-Fa-f]{6}$")
+
+
+def line_name(info):
+    """Nom court d'une ligne, comme sur les plans : « RER E », « M14 », « T3a », « Ligne P », « Bus 147 »."""
+    mode = slug(info.get("commercial_mode") or info.get("physical_mode") or "")
+    code = str(info.get("code") or info.get("label") or info.get("name") or "").strip()
+    if mode.startswith("metro"):
+        return "M" + code
+    if mode.startswith("tram"):
+        return code if code[:1].upper() == "T" else "T" + code
+    if mode.startswith("rer"):
+        return "RER " + code
+    if "noctilien" in mode:
+        return code if code[:1].upper() == "N" else "N" + code
+    if "transilien" in mode or mode.startswith("train"):
+        return "Ligne " + code if len(code) <= 2 else code
+    if mode.startswith("bus") or mode.startswith("autocar"):
+        return "Bus " + code
+    return " ".join(x for x in (info.get("commercial_mode") or "", code) if x).strip()
+
+
+def journey_lines(journey):
+    """Lignes empruntées d'un trajet, dans l'ordre, avec leurs couleurs (14/12/2026 : Ryan préfère
+    « RER E › RER A › M14 » au seul temps). Liste vide : trajet à pied."""
+    lines = []
+    for section in journey.get("sections") or []:
+        if section.get("type") != "public_transport":
+            continue
+        info = section.get("display_informations") or {}
+        name = line_name(info)
+        if not name or (lines and lines[-1]["n"] == name):
+            continue
+        line = {"n": name}
+        if HEX_COLOR_RE.match(str(info.get("color") or "")):
+            line["bg"] = "#" + info["color"].upper()
+        if HEX_COLOR_RE.match(str(info.get("text_color") or "")):
+            line["fg"] = "#" + info["text_color"].upper()
+        lines.append(line)
+    return lines
+
+
 def transit_minutes(origin, place, api_key):
-    """Durée en transports (calculateur Île-de-France Mobilités), un mardi à 8 h 30."""
+    """Durée en transports (calculateur Île-de-France Mobilités), un mardi à 8 h 30,
+    et lignes du trajet le plus rapide : (minutes, lignes)."""
     from datetime import timedelta
     day = datetime.now(timezone.utc).date()
     day += timedelta(days=(1 - day.weekday()) % 7 or 7)  # prochain mardi
@@ -3129,8 +3172,11 @@ def transit_minutes(origin, place, api_key):
     data = http_json(Request(f"{PRIM_JOURNEYS_URL}?{params}",
                              headers={"User-Agent": UA, "apikey": api_key, "Accept": "application/json"}),
                      timeout=20)
-    durations = [j.get("duration") for j in data.get("journeys", []) if j.get("duration")]
-    return round(min(durations) / 60) if durations else None
+    journeys = [j for j in data.get("journeys", []) if j.get("duration")]
+    if not journeys:
+        return None, None
+    best = min(journeys, key=lambda j: j["duration"])
+    return round(best["duration"] / 60), journey_lines(best)
 
 
 def transit_minutes_retry(origin, place, api_key):
@@ -3188,10 +3234,16 @@ def add_travel_info(offers, cfg):
             place.pop("minAt", None)
             place["from"] = origin_key
         stale = not place.get("minAt") or (today - datetime.fromisoformat(place["minAt"]).date()).days > TRAVEL_REFRESH_DAYS
+        stale = stale or (place.get("min") is not None and "lignes" not in place)  # lignes ajoutées le 14/12/2026
         if api_key and stale and timed < max_timed:
             try:
-                minutes = transit_minutes_retry(origin, place, api_key)
+                found = transit_minutes_retry(origin, place, api_key)
+                minutes, lines = found if isinstance(found, tuple) else (found, None)
                 place["min"], place["minAt"] = minutes, today.isoformat()
+                if lines is not None:
+                    place["lignes"] = lines
+                else:
+                    place.pop("lignes", None)
                 timed += 1
                 time.sleep(TRAVEL_PAUSE)
             except (HTTPError, URLError, TimeoutError, ValueError) as exc:
@@ -3214,6 +3266,10 @@ def add_travel_info(offers, cfg):
             offer["trajetMin"] = place["min"]
         else:
             offer.pop("trajetMin", None)  # ancienne valeur d'un lieu mal situé
+        if place.get("min") is not None and isinstance(place.get("lignes"), list):
+            offer["trajetLignes"] = place["lignes"]
+        else:
+            offer.pop("trajetLignes", None)
     # Seuls les lieux des offres actuelles sont gardés : le cache ne grossit pas indéfiniment.
     cache = {k: v for k, v in cache.items() if k in used}
     PLACES_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")

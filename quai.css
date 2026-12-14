@@ -465,6 +465,7 @@ button.ok kbd, button.q-go kbd { background: color-mix(in srgb, var(--surface) 2
 .q-vague .ic, .q-sent .ic { flex: none; width: 13px; height: 13px; }
 /* Mentions longues (« Poste proche postulé le… (Paris) ») : retour à la ligne plutôt que débordement. */
 .q-sent, .q-vague { max-width: 100%; height: auto; min-height: 22px; padding-block: 4px; line-height: 1.25; white-space: normal; }
+.job-meta > .q-sent, .job-meta > .q-vague, .q-tags > .q-sent, .q-tags > .q-vague { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
 .source-credit { padding: 0; border: 0; color: var(--muted); font-size: 12.5px; }
 
 /* Logo de l'entreprise : initiales sur une teinte propre à l'entreprise (--h, ui.js), ou logo réel. */
@@ -509,6 +510,13 @@ button.ok kbd, button.q-go kbd { background: color-mix(in srgb, var(--surface) 2
   display: inline-flex; align-items: center; gap: 5px; max-width: 100%; min-height: 22px; padding: 0; border-radius: 0; background: none; box-shadow: none; color: var(--ink-2); font-weight: 500; line-height: 1.25;
 }
 .q-card .job-meta .travel { color: var(--ink); font-weight: 600; }
+/* Trajet en lignes (RER E › RER A › M14), aux couleurs Île-de-France Mobilités. */
+.job-meta .q-route { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.q-line { display: inline-grid; place-items: center; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 5px; background: var(--lb, var(--ink));
+  color: var(--lf, var(--surface)); font: 700 11.5px/1 var(--sans); font-style: normal; letter-spacing: 0; white-space: nowrap; }
+.q-line-metro { border-radius: 999px; }
+.q-line-bus { border-radius: 3px; }
+.q-route-sep { color: var(--faint); font-weight: 500; }
 .q-card .job-meta .travel .ic { color: var(--muted); }
 .q-card .job-main > p { position: relative; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; margin: 0; padding: 34px 14px 0 16px; border-bottom: 12px solid transparent; overflow: hidden;
   border-radius: 14px; background: var(--surface-2); outline: 1px solid var(--line); outline-offset: -1px; color: var(--ink-2); font-size: 14px; line-height: 1.6; cursor: pointer; transition: background-color .15s ease; }
