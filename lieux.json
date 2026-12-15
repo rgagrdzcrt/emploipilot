@@ -135,6 +135,38 @@
   "min": 41,
   "minAt": "2026-12-14"
  },
+ "bagneux||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 16.4,
+  "label": "Bagneux",
+  "lat": 48.79774,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#3C91DC",
+    "fg": "#FFFFFF",
+    "n": "RER B"
+   },
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "M4"
+   },
+   {
+    "bg": "#6E491E",
+    "fg": "#FFFFFF",
+    "n": "Bus 128"
+   }
+  ],
+  "lon": 2.31012,
+  "min": 60,
+  "minAt": "2026-12-15"
+ },
  "bagnolet||93": {
   "dept": "93",
   "from": "48.894275,2.479501",
@@ -374,6 +406,33 @@
   "lon": 2.52127,
   "min": 53,
   "minAt": "2026-12-14"
+ },
+ "charenton-le-pont||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 9.4,
+  "label": "Charenton-le-Pont",
+  "lat": 48.82395,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#FF5A00",
+    "fg": "#000000",
+    "n": "M5"
+   },
+   {
+    "bg": "#D282BE",
+    "fg": "#000000",
+    "n": "M8"
+   }
+  ],
+  "lon": 2.40713,
+  "min": 55,
+  "minAt": "2026-12-15"
  },
  "charles-de-gaulles aéroport||95": {
   "dept": "95",
@@ -985,6 +1044,33 @@
   "lon": 2.40086,
   "min": 55,
   "minAt": "2026-12-14"
+ },
+ "garges-lès-gonesse||95": {
+  "dept": "95",
+  "from": "48.894275,2.479501",
+  "km": 10.2,
+  "label": "Garges-lès-Gonesse",
+  "lat": 48.96975,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#00643C",
+    "fg": "#FFFFFF",
+    "n": "RER D"
+   },
+   {
+    "bg": "#82DC73",
+    "fg": "#000000",
+    "n": "Bus 133"
+   }
+  ],
+  "lon": 2.40086,
+  "min": 57,
+  "minAt": "2026-12-15"
  },
  "gennevilliers||92": {
   "from": "48.894275,2.479501",
