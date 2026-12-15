@@ -48,6 +48,18 @@ jobs:
           ZCRT_GIST_ID: ${{ secrets.ZCRT_GIST_ID }}
         run: python collect.py
 
+      # Candidatures envoyées directement sur Indeed : retrouvées dans les e-mails de confirmation et
+      # ajoutées au suivi (gist). Sans effet sur le dépôt ; une erreur ne bloque pas la collecte.
+      - name: Retrouver les candidatures Indeed
+        continue-on-error: true
+        env:
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+          ZCRT_GIST_TOKEN: ${{ secrets.ZCRT_GIST_TOKEN }}
+          ZCRT_GIST_ID: ${{ secrets.ZCRT_GIST_ID }}
+        run: python indeed_candidatures.py
+
       - name: Enregistrer les changements
         run: |
           git config user.name "github-actions[bot]"
