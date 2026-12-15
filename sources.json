@@ -121,8 +121,8 @@
     ]
   },
   "careerjet": {
-    "enabled": true,
-    "_note": "Careerjet / Optioncarrière, API v4 (13/12/2026) : inactif tant que le secret CAREERJET_API_KEY n'est pas ajouté dans GitHub (compte éditeur gratuit sur careerjet.fr/partners). Offres des 100 plus récentes par recherche, rayon de 20 km.",
+    "enabled": false,
+    "_note": "Désactivé le 15/12/2026 (choix de Ryan) : Careerjet n'accepte que des adresses IP déclarées, et celles de GitHub Actions changent à chaque collecte. Clé valide (secret CAREERJET_API_KEY) ; refus 403 « Unauthorized access from IP ».",
     "radius": 20,
     "pageSize": 100,
     "queries": [
