@@ -21,28 +21,6 @@
   "min": 52,
   "minAt": "2026-12-14"
  },
- "arcueil||94": {
-  "dept": "94",
-  "from": "48.894275,2.479501",
-  "km": 14.6,
-  "label": "Arcueil",
-  "lat": 48.80518,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#3C91DC",
-    "fg": "#FFFFFF",
-    "n": "RER B"
-   }
-  ],
-  "lon": 2.33347,
-  "min": 48,
-  "minAt": "2026-12-14"
- },
  "argenteuil||95": {
   "dept": "95",
   "from": "48.894275,2.479501",
@@ -557,37 +535,6 @@
   ],
   "lon": 2.35088,
   "min": 69,
-  "minAt": "2026-12-14"
- },
- "clamart||92": {
-  "from": "48.894275,2.479501",
-  "km": 19.7,
-  "label": "Clamart",
-  "lat": 48.7961,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#82C8E6",
-    "fg": "#000000",
-    "n": "M13"
-   },
-   {
-    "bg": "#FF1400",
-    "fg": "#FFFFFF",
-    "n": "T6"
-   },
-   {
-    "bg": "#FFBE00",
-    "fg": "#000000",
-    "n": "Bus CLAM"
-   }
-  ],
-  "lon": 2.25475,
-  "min": 81,
   "minAt": "2026-12-14"
  },
  "claye-souilly||77": {
@@ -1817,50 +1764,6 @@
   "min": 95,
   "minAt": "2026-12-14"
  },
- "neuilly-plaisance||93": {
-  "dept": "93",
-  "from": "48.894275,2.479501",
-  "km": 4.0,
-  "label": "Neuilly-Plaisance",
-  "lat": 48.86467,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#82DC73",
-    "fg": "#000000",
-    "n": "Bus 114"
-   }
-  ],
-  "lon": 2.50964,
-  "min": 36,
-  "minAt": "2026-12-14"
- },
- "neuilly-sur-marne||93": {
-  "dept": "93",
-  "from": "48.894275,2.479501",
-  "km": 5.3,
-  "label": "Neuilly-sur-Marne",
-  "lat": 48.8649,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#6E6E00",
-    "fg": "#FFFFFF",
-    "n": "Bus 303"
-   }
-  ],
-  "lon": 2.53737,
-  "min": 37,
-  "minAt": "2026-12-14"
- },
  "neuilly-sur-seine||92": {
   "from": "48.894275,2.479501",
   "km": 15.6,
@@ -2616,33 +2519,6 @@
   "min": 49,
   "minAt": "2026-12-14"
  },
- "saint-mandé||94": {
-  "dept": "94",
-  "from": "48.894275,2.479501",
-  "km": 7.3,
-  "label": "Saint-Mandé",
-  "lat": 48.84153,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#00643C",
-    "fg": "#FFFFFF",
-    "n": "RER D"
-   },
-   {
-    "bg": "#FFBE00",
-    "fg": "#000000",
-    "n": "M1"
-   }
-  ],
-  "lon": 2.41944,
-  "min": 55,
-  "minAt": "2026-12-14"
- },
  "saint-maur-des-fossés||94": {
   "dept": "94",
   "from": "48.894275,2.479501",
@@ -3062,60 +2938,6 @@
   ],
   "lon": 2.55497,
   "min": 64,
-  "minAt": "2026-12-14"
- },
- "valenton||94": {
-  "dept": "94",
-  "from": "48.894275,2.479501",
-  "km": 16.2,
-  "label": "Valenton",
-  "lat": 48.74932,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#00643C",
-    "fg": "#FFFFFF",
-    "n": "RER D"
-   },
-   {
-    "bg": "#A50034",
-    "fg": "#FFFFFF",
-    "n": "Bus 430"
-   }
-  ],
-  "lon": 2.45916,
-  "min": 73,
-  "minAt": "2026-12-14"
- },
- "vanves||92": {
-  "dept": "92",
-  "from": "48.894275,2.479501",
-  "km": 16.3,
-  "label": "Vanves",
-  "lat": 48.82097,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#82C8E6",
-    "fg": "#000000",
-    "n": "M13"
-   },
-   {
-    "bg": "#00A092",
-    "fg": "#FFFFFF",
-    "n": "Ligne N"
-   }
-  ],
-  "lon": 2.28637,
-  "min": 57,
   "minAt": "2026-12-14"
  },
  "villejuif||94": {
