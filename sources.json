@@ -113,6 +113,10 @@
       {
         "q": "magasinier Val-de-Marne",
         "category": "stock"
+      },
+      {
+        "q": "équipier logistique Paris",
+        "category": "stock"
       }
     ]
   },
@@ -180,6 +184,11 @@
       {
         "keywords": "magasinier",
         "location": "Val-de-Marne",
+        "category": "stock"
+      },
+      {
+        "keywords": "équipier logistique",
+        "location": "Paris",
         "category": "stock"
       }
     ]
@@ -328,6 +337,11 @@
         "lieuxEnPlus": [
           "Saint-Denis"
         ]
+      },
+      {
+        "keywords": "équipier logistique",
+        "maxPages": 2,
+        "_note": "Ajouté le 13/12/2026 : intitulé courant en magasin (Castorama, Leroy Merlin, Decathlon…), vu dans une recommandation Indeed."
       },
       {
         "keywords": "employé logistique",
@@ -1369,6 +1383,14 @@
         "titleOnly": true,
         "location": "Montreuil",
         "distance": 8
+      },
+      {
+        "name": "équipier logistique · Bondy",
+        "enabled": true,
+        "category": "stock",
+        "keywords": "équipier logistique",
+        "titleOnly": true,
+        "location": "Bondy"
       },
       {
         "name": "employé logistique · Bondy",
