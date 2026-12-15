@@ -1,7 +1,7 @@
 {
- "collecte": "2026-12-15T11:07:31.824496+00:00",
- "offres_finales": 1078,
- "nouvelles": 43,
+ "collecte": "2026-12-15T11:57:54.756143+00:00",
+ "offres_finales": 1081,
+ "nouvelles": 45,
  "offres_finales_par_source": {
   "Adzuna": 401,
   "EURES": 322,
@@ -11,15 +11,16 @@
   "Meteojob": 17,
   "SmartRecruiters": 15,
   "Indeed": 8,
+  "Google Jobs": 3,
   "Lever": 2
  },
  "retirees": {
   "à plus de 30 km": 2,
-  "publiées il y a plus de 7 jours (15 pour les stockistes)": 41
+  "publiées il y a plus de 7 jours (15 pour les stockistes)": 40
  },
  "rejets": {
   "aucun métier recherché dans le titre": {
-   "nombre": 166,
+   "nombre": 167,
    "exemples": [
     "Conseiller / Conseillère en économie sociale et familiale (CESF) (×5)",
     "Coordinateur Retail (×5)",
@@ -42,7 +43,7 @@
     "Magasinier / Magasinière cariste (×8)",
     "Magasinier cariste (×6)",
     "Magasinier (×4)",
-    "MAGASINIER CARISTE (×4)",
+    "MAGASINIER CARISTE (×3)",
     "Cariste en préparation logistique (×3)",
     "Magasinier Cariste 1-3-5 (×2)",
     "Magasinier Cariste C1.3 (×2)",
@@ -192,7 +193,7 @@
   {
    "source": "EURES",
    "recherche": "stock et réserve",
-   "annoncees": 514,
+   "annoncees": 509,
    "recues": 400,
    "retenues": 80,
    "pages": 8
@@ -276,6 +277,14 @@
    "recues": 2,
    "retenues": 2,
    "pages": 0
+  },
+  {
+   "source": "Google Jobs",
+   "recherche": "stockiste Seine-Saint-Denis",
+   "annoncees": 4,
+   "recues": 4,
+   "retenues": 3,
+   "pages": 1
   }
  ],
  "joobleSuite": "magasinier · Aulnay-sous-Bois",
@@ -1126,7 +1135,7 @@
   "depart": 1
  },
  "googleJobs": {
-  "vu": "2026-12-13T13:15:19.026753+00:00",
-  "suite": 5
+  "vu": "2026-12-15T12:00:35.567205+00:00",
+  "suite": 6
  }
 }
