@@ -1,5 +1,41 @@
 [
   {
+    "id": "jooble_f369c7e45cf596b3",
+    "title": "Agent logistique (h/f)",
+    "company": "Clichy-la-Garenne",
+    "location": "Clichy, Hauts-de-Seine",
+    "dept": "92",
+    "contract": "À vérifier",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/2605174715056157132?ckey=agent+logistique&rgn=23044&pos=28&groupId=26004&elckey=1473929823866134856&p=1&aq=8887876479689291110&cid=843&jobAge=25&brelb=100&bscr=39.805614&scr=39.805614",
+    "notes": "...métiers\nArchitecture, bâtiment et logistique ... ...Management\nNon\nDescriptif de l' emploi\nSous l’autorité du responsable...",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-14T20:03:33.797000",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-15",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 12.8,
+    "trajetMin": 37,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#82C8E6",
+        "fg": "#000000",
+        "n": "M13"
+      }
+    ]
+  },
+  {
     "id": "service-public_68583da59e0d6853",
     "title": "PP-DIE-SDE-Bureau de la Logistique et des Prestations de Services -Chef(fe) du bureau H/F",
     "company": "Ministère de l'Intérieur",
@@ -70,6 +106,154 @@
     ]
   },
   {
+    "id": "jooble_b07209e6414095ad",
+    "title": "MAGASINIER-GESTIONNAIRE DE STOCKS (F/H)",
+    "company": "Entreprise à vérifier",
+    "location": "Saint-Ouen, Seine-Saint-Denis",
+    "dept": "93",
+    "contract": "Intérim",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/-3534425503708397035?ckey=magasinier&rgn=23057&pos=35&groupId=3516&elckey=8386103831335960728&p=1&aq=-913812780251255315&cid=843&jobAge=25&brelb=110&bscr=44.65077&scr=44.65077",
+    "notes": "...(e) Magasinier Automobile (F/H) pour rejoindre notre équipe et gérer le stock de pièces détachées pour notre flotte de près de 1 500 véhicules.\nVos...",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-14T18:51:03.100000",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-15",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 10.9,
+    "trajetMin": 35,
+    "trajetLignes": [
+      {
+        "n": "RER E",
+        "bg": "#A0006E",
+        "fg": "#FFFFFF"
+      },
+      {
+        "n": "M14",
+        "bg": "#640082",
+        "fg": "#FFFFFF"
+      }
+    ]
+  },
+  {
+    "id": "jooble_8b288e043057148e",
+    "title": "Agent logistique (H/F)",
+    "company": "Partnaire",
+    "location": "Noisy-le-Grand, Seine-Saint-Denis",
+    "dept": "93",
+    "contract": "À vérifier",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/-8454657909536477295?ckey=agent+logistique&rgn=23044&pos=8&groupId=26004&elckey=1473929823866134856&p=1&aq=8887876479689291110&cid=843&jobAge=6&brelb=110&bscr=78.430984&scr=78.430984",
+    "notes": "Description de l'offre\nPartnaire recherche des Agents de tri H/F motivés pour le spécialiste du e-commerce à NOISY-LE-GRAND.\nIntéressé(e) ? Je ...\nType indiqué : Intérimaire | Salaire indiqué : 13.5 €/heure",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-14T18:37:27.140000",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-15",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 8.0,
+    "trajetMin": 40,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#FF1400",
+        "fg": "#FFFFFF",
+        "n": "RER A"
+      }
+    ]
+  },
+  {
+    "id": "adz_6003913634",
+    "title": "Agent de prestation hôtelière et logistique H/F",
+    "company": "Choisir le Service Public",
+    "location": "Levallois-Perret, Nanterre",
+    "dept": "92",
+    "contract": "CDD",
+    "category": "stock",
+    "date": "2026-12-14T18:04:20+00:00",
+    "url": "https://www.adzuna.fr/details/6003913634?utm_medium=api&utm_source=9d94d17b",
+    "notes": "Informations générales Organisme de rattachement Direction générale de la sécurité intérieure Référence MINT_BS092PNC-118131 Date de début de diffusion 23/03/2026 Date de parution 13/12/2026 Date de fin de diffusion 31/12/2026 Date limite de candidature 31/12/2026 Versant Fonction Publique de l'Etat Catégorie Catégorie C (employé) Nature de l'emploi Emploi ouvert aux titulaires et aux contractuels Domaine / Métier Relation à l'usager - Chargée / Chargé d'accueil, de relation et de service à l'u…\nContrat indiqué : CDD ou mission",
+    "status": "À examiner",
+    "source": "Adzuna",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-15",
+    "sources": [
+      "Adzuna"
+    ],
+    "km": 14.1,
+    "trajetMin": 41,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#6E6E00",
+        "fg": "#FFFFFF",
+        "n": "M3"
+      }
+    ]
+  },
+  {
+    "id": "jooble_d00499aa49ba0acf",
+    "title": "Agent logistique (h/f)",
+    "company": "ADECCO Groupe France",
+    "location": "Marolles-en-Brie, 94440",
+    "dept": "94",
+    "contract": "Intérim",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/8840718977512563851?ckey=agent+logistique&rgn=23044&pos=17&groupId=26004&elckey=-5583484336266439949&p=1&aq=-4886991164171790891&cid=843&jobAge=6&brelb=110&bscr=39.666515&scr=39.666515",
+    "notes": "...sur tous vos projets professionnels intérim\nNous recherchons un Agent logistique H/F\nVos missions sont les suivantes :\n- P articiper à la...\nType indiqué : Intérimaire",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-14T17:40:39.527000",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-14",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 18.5,
+    "trajetMin": 94,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#FF1400",
+        "fg": "#FFFFFF",
+        "n": "RER A"
+      },
+      {
+        "bg": "#82C8E6",
+        "fg": "#000000",
+        "n": "Bus 451"
+      }
+    ]
+  },
+  {
     "id": "adz_6003393036",
     "title": "Magasinier (H/F)",
     "company": "Elior Santé",
@@ -82,9 +266,9 @@
     "notes": "Rejoignez un projet de restauration ambitieux Dans le cadre du déploiement de son nouveau contrat de restauration au sein de Gustave Roussy Cancer Campus, premier centre de lutte contre le cancer en Europe, Elior Santé recherche un Magasinier (H/F). Véritable garant de la bonne gestion des approvisionnements, vous assurez la réception, le contrôle, le stockage et la distribution des marchandises nécessaires aux activités de restauration et aux prestations hôtelières de l'établissement. Vos resp…\nContrat indiqué : CDI",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-14",
     "sources": [
       "Adzuna"
@@ -117,9 +301,9 @@
     "notes": "CDI — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-14",
     "sources": [
       "HelloWork"
@@ -152,9 +336,9 @@
     "notes": "CDD — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-14",
     "sources": [
       "HelloWork"
@@ -222,9 +406,9 @@
     "notes": "Intérim · 16 - 17 € / heure — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-14",
     "sources": [
       "HelloWork"
@@ -257,9 +441,9 @@
     "notes": "Intérim · 12,51 € / heure — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-14",
     "sources": [
       "HelloWork"
@@ -292,9 +476,9 @@
     "notes": "CDD — offre reçue par alerte Indeed.",
     "status": "À examiner",
     "source": "Indeed",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-14",
     "sources": [
       "Indeed"
@@ -327,9 +511,9 @@
     "notes": "CDD — offre reçue par alerte Indeed.",
     "status": "À examiner",
     "source": "Indeed",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-14",
     "sources": [
       "Indeed"
@@ -398,9 +582,9 @@
     "notes": "CDD — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-14",
     "sources": [
       "HelloWork"
@@ -417,47 +601,6 @@
         "bg": "#3C91DC",
         "fg": "#FFFFFF",
         "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_d00499aa49ba0acf",
-    "title": "Agent logistique (h/f)",
-    "company": "ADECCO Groupe France",
-    "location": "Marolles-en-Brie, 94440",
-    "dept": "94",
-    "contract": "Intérim",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/8840718977512563851?ckey=agent+logistique&rgn=23044&pos=17&groupId=26004&elckey=-5583484336266439949&p=1&aq=-4886991164171790891&cid=843&jobAge=6&brelb=110&bscr=39.666515&scr=39.666515",
-    "notes": "...tous vos projets professionnels intérim\nNous recherchons un Agent logistique H/F\nVos missions sont les suivantes :\n- P articiper à la gestion...\nType indiqué : Intérimaire",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-14T05:40:35.667000",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-14",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 18.5,
-    "trajetMin": 94,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#FF1400",
-        "fg": "#FFFFFF",
-        "n": "RER A"
-      },
-      {
-        "bg": "#82C8E6",
-        "fg": "#000000",
-        "n": "Bus 451"
       }
     ]
   },
@@ -509,10 +652,10 @@
     "notes": "...L’ Association Nationale des Restaurants du Cur , reconnue d’utilité publique... ...ainsi que celle des gestionnaires de stock centres.\nAu sein du Pôle...\nType indiqué : Intérimaire",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-14T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-11-21",
     "sources": [
       "Jooble"
@@ -545,10 +688,10 @@
     "notes": "...traitant d’une partie de leur chaine logistique et possède son propre entrepôt... ...pour embauche immédiate son Responsable d’Exploitation H/.F...\nType indiqué : Temps plein | Salaire indiqué : 3 166 €",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-14T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble"
@@ -581,11 +724,47 @@
     "notes": "Assurer la gestion et le suivi des stocks de produits finis.\nSuperviser les mouvements de stock : réceptions, entrées, sorties et transferts.\nGarantir...\nType indiqué : Intérimaire | Salaire indiqué : 30k € a 35k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-14T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-03",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 10.5,
+    "trajetMin": 30,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#3C91DC",
+        "fg": "#FFFFFF",
+        "n": "RER B"
+      }
+    ]
+  },
+  {
+    "id": "jooble_3905a04ce2065402",
+    "title": "Gestionnaire de Stock Tissus & Composants H/F",
+    "company": "LTd",
+    "location": "Paris",
+    "dept": "75",
+    "contract": "Intérim",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/3847800233534041238?ckey=stockiste&rgn=23044&pos=198&groupId=2177&elckey=-4515347927254684268&p=4&aq=-7915359143878443813&cid=843&jobAge=22&brelb=110&bscr=22.549374&scr=22.549374",
+    "notes": "...composants ;\nGérer les entrées, sorties, mouvements et transferts de stocks ;\nGarantir la fiabilité des stocks physiques et informatiques ;\nPréparer...\nType indiqué : Intérimaire | Salaire indiqué : 30k € a 35k €/an",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-14T00:00:00",
+    "lastSeen": "2026-12-15",
+    "created": "2026-11-27",
     "sources": [
       "Jooble"
     ],
@@ -622,42 +801,6 @@
     "updated": "2026-12-14T00:00:00",
     "lastSeen": "2026-12-14",
     "created": "2026-12-13",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_3905a04ce2065402",
-    "title": "Gestionnaire de Stock Tissus & Composants H/F",
-    "company": "LTd",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "Intérim",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/3847800233534041238?ckey=stockiste&rgn=23044&pos=198&groupId=2177&elckey=-4515347927254684268&p=4&aq=-7915359143878443813&cid=843&jobAge=22&brelb=110&bscr=22.549374&scr=22.549374",
-    "notes": "...composants ;\nGérer les entrées, sorties, mouvements et transferts de stocks ;\nGarantir la fiabilité des stocks physiques et informatiques ;\nPréparer...\nType indiqué : Intérimaire | Salaire indiqué : 30k € a 35k €/an",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-14T00:00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-11-27",
     "sources": [
       "Jooble"
     ],
@@ -725,9 +868,9 @@
     "notes": "Domaine / Métier : Interventions techniques et logistiques/Gestionnaire logistique Nature de l'emploi : Emploi ouvert aux titulaires et aux contractuels Description du poste : Sous l'autorité du chef du DSAS, assurer la coordination opérationnelle des moyens généraux et de la logistique des sites : déménagements, salles de réunion, équipements de confort, déchets, nettoyage et prestations externalisées. Garantir la qualité de service, la traçabilité des interventions et le respect des marchés publics. DESCRIPTION DES MISSIONS : 1. DÉMÉNAGEMENTS, MOBILIER ET ENCOMBRANTS : Recueillir les besoins, visiter les locaux, préparer les inventaires, plans d'implantation, calendriers et informations aux agents. Réceptionner les prestations, constater les dommages et réserves, suivre leur levée, attester le service fait et vérifier les factures. 2. SALLES DE RÉUNION ET APPUI AUX ÉVÉNEMENTS : Effectuer les tournées de contrôle, notamment quotidiennes à Varenne : mobilier, nombre de sièges, affichage, éclairage, audio et visioconférence. Préparer et remettre en état les salles ; coordonner l'installation du mobilier pour séminaires, conférences, cérémonies et visites officielles. 3. ÉQUIPEMENTS DE CONFORT ET D’HYGIÈNE : Contrôler le fonctionnement et le réapprovisionnement des distributeurs de gel, fontaines à eau et machines à café. 4. DÉCHETS ET DESTRUCTION DE DOCUMENTS : Suivre la collecte des déchets (papier, carton, verre, DIB, déchets verts), les bennes et les enlèvements de DEEE, avec justificatifs. Organiser les destructions de documents demandées par les services et conserver les certificats, en lien avec les Archives. 5. CONTRÔLE DES PRESTATIONS DE NETTOYAGE 6. SUIVI DES PRESTATAIRES, MARCHÉS ET DÉPENSES 7. APPUI AU CHEF DU DSAS ET COORDINATION CHAMP RELATIONNEL : Relations internes : directions et services occupants, cabinet, DSS, services financiers, informatique et Archives. Externes : entreprises de déménagement, nettoyage, audiovisuel, équipements de confort, déchets et destruction documentaire. Autonomie : initiative dans son domaine sous les consignes du chef du DSAS ; suivi opérationnel des prestataires, sans encadrement hiérarchique ni délégation financière mentionnée. Réalisation du service fait. Contraintes : déplacements entre sites, tournée quotidienne des salles à Varenne, horaires ponctuellement décalés (événements/déménagements), port de charges légères. Moyens : ordinateur, téléphone, clés et accès à la boîte à clés sécurisée. SAVOIRS : Rigueur, méthode, anticipation, disponibilité, sens des priorités et du service, diplomatie, fermeté adaptée face aux prestataires et discrétion professionnelle. SAVOIR-FAIRE : Planifier et coordonner plusieurs interventions ; contrôler les devis et prestations ; tenir inventaires et tableaux de suivi ; rédiger des constats et comptes rendus ; maîtriser les outils bureautiques. Marchés de prestations logistiques (CCTP, CCAP, BPU), circuit devis, commandes, service fait, gestion du matériel…",
     "status": "À examiner",
     "source": "Service public",
-    "collectedAt": "2026-12-14T02:37:24.944399+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Service public"
@@ -757,12 +900,12 @@
     "category": "stock",
     "date": "2026-12-13T19:04:57",
     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/MINT_BS075PNC-129367/",
-    "notes": "Domaine / Métier : Interventions techniques et logistiques/Gestionnaire logistique Nature de l'emploi : Emploi ouvert aux titulaires et aux contractuels Description du poste : Groupe RIFSEEP : 2 Vos activités principales : Affecté au sein de l’Unité de gestion opérationnelle (UGO) du Commissariat du 20ème arrondissement, l’adjoint technique est chargé des missions suivantes : - Inventaire du matériel et mise à jour du logiciel dédié G2MPN (Gestion des Moyens Matériels de la Police Nationale) ; - Suivi et mise à disposition de matériels et d’équipements en faveur des fonctionnaires de la Police Nationale ; - Mise à jour des états mensuels (matériels, stock papier, plats GAV, parc automobile…) ; - Gestion de l'état du stock du petit matériel de bureau ; - Suivi de l'état du parc des véhicules et demande de remorquage si nécessaire ; - Gestion des visites de maintenance immobilière ; - Demande et suivi des travaux pour le commissariat. - Gestion quotidienne du courrier entre le CP20 et la préfecture de police Cité ; - Déplacements fréquents entre les différents sites du 2ème District (OMP - SAS) ; - Déplacements fréquents vers les différents services judiciaires. - Participation à la gestion des objets trouvés - Aide et soutien à la logistique du bâtiment - Aide au déplacement des autorités - Aide à l'aménagement des bureaux du Commissariat - Aide à l'arrivée des nouveaux agents sur les aspects logistiques Votre environnement professionnel : • Activités du service : L’Unité de Gestion Opérationnelle est composée du pôle Secrétariat, ressources humaines et d’un référent formation et de l’Unité de Logistique et Intendance (ULI). Cette cellule assure la gestion du commissariat et du 2éme district (10ème, 11ème, 12ème, 18ème et 19ème). La cellule en charge de la gestion de la carrière des fonctionnaires du commissariat (corps de conception et de direction, corps de commandement, corps d’encadrement et d’application, des personnels administratifs et techniques), des agents contractuels dont les PA (environ 500 agents) et de leur soutien logistique. Le commissariat du 20ème arrondissement étant le siège du 2ème District, l’UGO assure également le suivi et la collecte des informations relatives au personnel et au matériel pour les autres cinq autres commissariats d’arrondissement (10ème, 11ème, 12ème, 18ème et 19ème). • Composition et effectifs du service: - 1 attaché, chef de l’UGO D2 ; 1 SACS et 1 B/C, adjoints au chef de l’UGO D2 ; - Cellule secrétariat, RH & FORMATION : 8 adjoints administratifs ; - ULl : 1 gardien de la paix, chef de pôle, 2 gardiens de la paix et 2 adjoints techniques. • Liaisons hiérarchiques : L’adjoint technique est placé sous l’autorité du Chef du pôle ULI, le Chef UGO et du Chef de service, Commissaire Divisionnaire et de son adjoint. • Liaisons fonctionnelles : L’adjoint technique échange avec tous les services du commissariat central du 20éme arrondissement ainsi que les sections ULI des cinq autres commissariats du 2éme…",
+    "notes": "Domaine / Métier : Interventions techniques et logistiques/Gestionnaire logistique Nature de l'emploi : Emploi ouvert aux titulaires et aux contractuels Description du poste : Groupe RIFSEEP : 2 Vos activités principales : Affecté au sein de l’Unité de gestion opérationnelle (UGO) du Commissariat du 20ème arrondissement, l’adjoint technique est chargé des missions suivantes : - Inventaire du matériel et mise à jour du logiciel dédié G2MPN (Gestion des Moyens Matériels de la Police Nationale) ; - Suivi et mise à disposition de matériels et d’équipements en faveur des fonctionnaires de la Police Nationale ; - Mise à jour des états mensuels (matériels, stock papier, plats GAV, parc automobile…) ; - Gestion de l'état du stock du petit matériel de bureau ; - Suivi de l'état du parc des véhicules et demande de remorquage si nécessaire ; - Gestion des visites de maintenance immobilière ; - Demande et suivi des travaux pour le commissariat. - Gestion quotidienne du courrier entre le CP20 et la préfecture de police Cité ; - Déplacements fréquents entre les différents sites du 2ème District (OMP - SAS) ; - Déplacements fréquents vers les différents services judiciaires. - Participation à la gestion des objets trouvés - Aide et soutien à la logistique du bâtiment - Aide au déplacement des autorités - Aide à l'aménagement des bureaux du Commissariat - Aide à l'arrivée des nouveaux agents sur les aspects logistiques Votre environnement professionnel : • Activités du service : L’Unité de Gestion Opérationnelle est composée du pôle Secrétariat, ressources humaines et d’un référent formation et de l’Unité de Logistique et Intendance (ULI). Cette cellule assure la gestion du commissariat et du 2éme district (10ème, 11ème, 12ème, 18ème et 19ème). La cellule en charge de la gestion de la carrière des fonctionnaires du commissariat (corps de conception et de direction, corps de commandement, corps d’encadrement et d’application, des personnels administratifs et techniques), des agents contractuels dont les PA (environ 500 agents) et de leur soutien logistique. Le commissariat du 20ème arrondissement étant le siège du 2ème District, l’UGO assure également le suivi et la collecte des informations relatives au personnel et au matériel pour les autres cinq autres commissariats d’arrondissement (10ème, 11ème, 12ème, 18ème et 19ème). • Composition et effectifs du service: - 1 attaché, chef de l’UGO D2 ; 1 SACS et 1 B/C, adjoints au chef de l’UGO D2 ; - Cellule secrétariat, RH & FORMATION : 8 adjoints administratifs ; - ULl : 3 gardiens de la paix, dont 1 chef de pôle, 1 contractuel et 1 adjoint technique. • Liaisons hiérarchiques : L’adjoint technique est placé sous l’autorité du Chef du pôle ULI, du Chef UGO et ses adjoints, du Chef de service, Commissaire Divisionnaire et de son adjoint. • Liaisons fonctionnelles : L’adjoint technique échange avec tous les services du commissariat central du 20éme arrondissement ainsi que les sections ULI des cinq autres commissariats…",
     "status": "À examiner",
     "source": "Service public",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Service public"
@@ -795,9 +938,9 @@
     "notes": "Domaine / Métier : Interventions techniques et logistiques/Gestionnaire logistique Nature de l'emploi : Emploi ouvert aux titulaires et aux contractuels Description du poste : Groupe RIFSEEP : 2 Vos activités principales : Sous l’autorité de la cheffe de section et de son adjointe, vous assurez le soutien logistique et l'organisation protocolaire des manifestations et réunions qui se déroulent à l’Hôtel de Beauvau. Les missions confiées sont les suivantes : 1- Organisation et coordination de la mise en place des manifestations protocolaires et événementielles (réunions, réceptions, cérémonies diverses) passant par l'élaboration et la gestion des invitations, la réalisation des déroulés et des dossiers des cérémonies et manifestations, la gestion des installations et dispositifs protocolaires, la participation à la réalisation des cavaliers et des plans de tables avec le suivi du calendrier ; 2- Gestion des demandes de prestations (devis, commandes, maintenance, habilitations diverses), des relations avec les fournisseurs (suivi des commandes jusqu'à la livraison / réalisation des prestations); 3- Suivi des stocks et des inventaires, des dispositifs protocolaires, veiller à leur entretien ; 4- Suivi et gestion des locaux (aménagement, état des lieux, signalétiques, mise à jour des plans, entretien) ; D'autres missions pourraient selon l'évolution du service être ajoutées ou retranchées. Votre environnement professionnel : Le bureau des cabinets est en charge du soutien du fonctionnement des cabinets du ministre de l’intérieur et de la ministre déléguée : - il est chargé de la logistique, du protocole et de l’événementiel : installation des cabinets, réceptions, cérémonies publiques et privées, grandes rencontres internationales, déplacements des ministres ; - il prépare et assure le suivi budgétaire des cabinets et du bureau des cabinets dans le cadre de la LOLF et assure les fonctions de régisseur d'avances et de recettes des cabinets ; - il assure la sécurité des réseaux pour le compte des cabinets (rôle de RSSI) et assure la maintenance du parc informatique ainsi que celle du suivi des applications spécifiques du cabinet ; - il assure le suivi de l'activité normative du ministère et participe à l'élaboration du programme du Gouvernement en lien avec le SGG ; - il prépare les dossiers dans le cadre des promotions dans l’Ordre national du mérite, la Légion d’honneur et la médaille de la sécurité intérieure ; - il gère l'ensemble des correspondances adressées aux ministres par les élus, les particuliers, les associations et les autres ministres, en liaison avec les directions compétentes du ministère ; - il pilote le courrier central, qui constitue le bureau de poste des services centraux du ministère en liaison avec la Poste ; - il procède à une analyse fine du traitement du courrier avant enregistrement et traitement par les membres des cabinets ou par les sections du service de la correspondance ; - il est chargé de la pré-gestion RH des…",
     "status": "À examiner",
     "source": "Service public",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Service public"
@@ -830,9 +973,9 @@
     "notes": "Domaine / Métier : Interventions techniques et logistiques/Imprimeuse / Imprimeur - reprographe Nature de l'emploi : Emploi ouvert aux titulaires et aux contractuels Description du poste : Groupe RIFSEEP : 1 Vos activités principales : Sous la responsabilité du chef de la section imprimerie et de son adjoint, vos missions principales consistent à réaliser les demandes d’impression et de façonnage de produits imprimés conformément au processus défini au dossier de fabrication. Au sein d’une équipe de 10 personnes (PAO, imprimeur, fabrication des grands format, gestionnaire, logisticien), vous êtes chargé€ de conduire les travaux sur copieurs numériques de reproduction graphique : documents institutionnels, plaquette, affiches, brochures, flyers, cartes de visite… ; - Assurez la réalisation de l’ensemble des travaux de reprographie, d’impression et de façonnage ; - traitez les demandes émanant des différents services de la Préfecture de police et du SGAMI IdF et Savez reconnaître les priorités des demandes de tirages - Préparez les fichiers destinés à l’impression numérique - Assurez la gestion et le suivi des matériels mis à disposition - Assurez l’entretien courant des matériels de reprographie et participez au suivi des opérations de maintenance - Suivez les stocks de consommables associés et passez les commandes nécessaires - Respectez les règles d’hygiène et de sécurité. Votre environnement professionnel : La Direction de l’Innovation, de la Logistique et des Technologies (DILT) exerce des missions de soutien opérationnel et technique en matière de logistique et d’informatique à tous les services de police de police de Paris (PP) et du secrétariat général pour l’administration du ministère de l’intérieur (SGAMI) Île-de-France. La DILT assure l’acquisition, le déploiement, la répartition, le maintien en condition opérationnelle et le renouvellement des équipements : véhicules, l’armement, l’habillement, l’imprimerie et la reprographie, les systèmes d’information et de communication, les systèmes de vidéoconférence, la téléphonie, les moyens de radiocommunication et de télétravail. Activités du service La section de l’imprimerie est rattaché au Bureau de Gestion des Moyens (BGM) qui centralise et coordonne, pour la sous-direction de l’équipement et de la logistique, les missions transverses et les fonctions support de la sous-direction composé de : la section des ressources humaines et de la formation (SRHF), la section logistique et comptable (SLC), la section des systèmes d’information logistique (SIL) et la section imprimerie qui propose, aux services du ressort de la Préfecture de Police, de nombreuses prestations d'impression, de finition et d'expédition ainsi que les prestations de conception associées (PAO). Composition et effectifs du service Le BGM est composé de 20 personnes environ dont la section imprimerie qui est composée de 10 effectifs. Liaisons hiérarchiques Le chef de la section de l’imprimerie ; la cheffe de bureau de gestion…",
     "status": "À examiner",
     "source": "Service public",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Service public"
@@ -921,9 +1064,9 @@
     "notes": "À propos de Consultaas Chez CONSULTAAS, nous transformons les défis informatiques en leviers de croissance et de performance. Fondée en 2024, notre société de consulting informatique s'engage à offrir des conseils stratégiques et des solutions technologiques innovantes pour répondre aux besoins spécifiques de chaque client. Nos services : Stratégie IT : Élaboration de stratégies informatiques alignées sur vos objectifs commerciaux pour maximiser l'efficacité et l'innovation. Transformation dig…\nContrat indiqué : CDD ou mission",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -956,9 +1099,9 @@
     "notes": "Description A propos de l'entité : La vocation d’Hermès Maison est d’accompagner avec élégance la vie quotidienne de ses clients dans leurs intérieurs, en proposant un art de vivre Hermès, incarné par la force et la magie du bel objet. Le Pôle Hermès Maison compte environ 550 collaborateurs répartis au sein de quatre entités : Hermès Maison, à Pantin : comprend les activités de création, développement des collections, opérations et développement commercial ; La Compagnie des Arts de la Table et…\nTemps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -991,10 +1134,10 @@
     "notes": "...recherche pour l'un de ses clients, situé à Saint-Brice-sous-Forêt (95), un Magasinier - Plomberie (H/F).\nVos missions\nRéceptionner, contrôler et...\nType indiqué : Intérimaire | Salaire indiqué : 12.51 €/heure",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-05T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble",
@@ -1122,13 +1265,13 @@
     "category": "stock",
     "date": "2026-12-13T07:09:52+00:00",
     "url": "https://fr.jooble.org/desc/-7362137272629590372?ckey=stockiste&rgn=23044&pos=31&groupId=2177&elckey=-2497068531416856903&p=1&aq=-777098444603188341&cid=843&jobAge=41&brelb=100&bscr=36.92298&scr=36.92298",
-    "notes": "...d'art spécialisée dans les ornementations textiles, un\nGestionnaire de stock Matières Premières et Composants H/F\nVous assurez la gestion quotidienne...\nType indiqué : Temps plein | Salaire indiqué : 34k € a 36k €/an",
+    "notes": "..., Maison d'art spécialisée dans les ornementations textiles, un\nGestionnaire de stock Matières Premières et Composants H/F\nVous assurez la gestion quotidienne...\nType indiqué : Temps plein | Salaire indiqué : 34k € a 36k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-08T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-08",
     "sources": [
       "Jooble",
@@ -1162,9 +1305,9 @@
     "notes": "CDD · 26 000 - 27 000 € / an — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -1197,9 +1340,9 @@
     "notes": "CDI — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -1232,9 +1375,9 @@
     "notes": "CDD · 1 900 - 1 910 € / mois — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -1267,9 +1410,9 @@
     "notes": "CDI · 15 300 € / an — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -1302,9 +1445,9 @@
     "notes": "CDI · 35 000 - 40 000 € / an — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -1337,9 +1480,9 @@
     "notes": "CDI · 2 400 - 2 700 € / mois — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -1372,9 +1515,9 @@
     "notes": "CDD — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -1407,9 +1550,9 @@
     "notes": "CDD · 1 900 € par mois — offre reçue par alerte Indeed.",
     "status": "À examiner",
     "source": "Indeed",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Indeed"
@@ -1442,10 +1585,10 @@
     "notes": "...afin d'avoir un environnement de travail sécurisant Suivre l'état des stocks Réaliser le comptage de la référence produit et son enregistrement Réaliser...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-13T05:40:28.450000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -1917,9 +2060,9 @@
     "notes": "Domaine / Métier : Interventions techniques et logistiques/Gestionnaire logistique Nature de l'emploi : Emploi ouvert aux titulaires et aux contractuels Description du poste : Groupe RIFSEEP : 3 Vos activités principales : Sous l'autorité du chef de section : - Élaborer, exécuter et suivre le budget de service ; - Contrôler la bonne exécution de la commande, le suivi des délais et gérer le SAV avec les fournisseurs ; - Assurer la gestion des matériels (hors armement, munitions et moyens mobiles) au profit des unités de la police et de la gendarmerie nationales selon les cadres fixés par les directeurs généraux ; - Coordonner les interactions entre les différents services de l’établissement (les magasins, les SGAMI, les SAT, les formations administratives de la GN et les ESOL de la SCGC) ; - Veiller à la bonne application des règles de comptabilité des matériels ; - Intégrer les matériels dans les systèmes d'information logistiques (SIL) ; - Élaborer et renseigner les tableaux de bord d’achat, de distribution, des stocks et du suivi des matériels ; - Apporter une assistance aux services opérationnels (demande en direct utilisateur ou via le CNAU) ; - Maitriser des logiciels logistiques de gestion des matériels (LOGMI, GMMPN, G2GMAT, EXCEL, CALC) Votre environnement professionnel : Activités du service Au sein du secrétariat général (SG), la DEPAFI prépare, négocie et suit l’exécution du budget de l’ensemble des services du ministère. Elle assure une prestation de service, d’expertise et de conseil en matière budgétaire et comptable, conçoit la politique immobilière du ministère et exécute les programmes d’investissement associés. Elle est responsable, par délégation du secrétariat général, du programme budgétaire 216 « Conduite et pilotage des politiques de l’Intérieur - CPPI ». Elle est également chargée de concevoir les équipements des forces de sécurité intérieure en liaison avec les directions opérationnelles et services, de mettre en place les supports juridiques nécessaires à l’acquisition et d’optimiser la gestion des produits. Elle anime la chaîne logistique territoriale des SGAMI et des régions de gendarmerie. Le service de l’achat, de l’innovation et de la logistique du ministère de l’intérieur est chargé de concevoir les équipements des forces de sécurité intérieure, des radars, des solutions SIC, de la fourniture des prestations générales et de l’immobilier en liaison avec les directions opérationnelles et services, de mettre en place les supports juridiques nécessaires à l’acquisition et d’optimiser la gestion des produits. Le SAILMI pilote les travaux de mutualisation des équipements entre les directions du ministère. Au sein de la sous-direction de la logistique et de l’approvisionnement, le bureau de la logistique des équipements est chargé de recueillir les besoins quantitatifs des services, de passer les commandes en fonction des instructions données par les responsables de programme, en liaison avec les autres sous-directions…",
     "status": "À examiner",
     "source": "Service public",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Service public"
@@ -1938,9 +2081,9 @@
     "notes": "Domaine / Métier : Interventions techniques et logistiques/Responsable de la logistique Nature de l'emploi : Emploi ouvert uniquement aux contractuels Description du poste : Groupe RIFSEEP : 3 Profil du poste, activités principales : - Technicien confirmé avec de très bonnes connaissances dans le domaine de la logistique et technique en général, le responsable logistique de l’équipe projet marché habillement aura en charge la rédaction du nouveau marché habillement. Il prendra en compte, dans la rédaction du dossier de consultation des entreprises, les audits de la logistique réalisés dans le cadre du marché actuel. Il pourra, dans la réalisation de sa mission, s’appuyer sur les connaissances techniques des agents du bureau de l’habillement dans les domaines de la logistique, de l’approvisionnement et de l’industrie du textile. Des bonnes capacités d’analyse, de synthèse et de rédaction sont attendues sur ce poste. Votre environnement professionnel : Activités du service La direction de l’évaluation de la performance, de l’achat, des finances et de l’immobilier (DEPAFI) est une direction opérationnelle, de pilotage et d’expertise. Responsable déléguée de la fonction financière ministérielle (RFFiM), elle prépare, négocie et suit l’exécution du budget du ministère et assure une prestation de service, d’expertise et de conseil en matière budgétaire, financière et de contrôle de gestion. En charge de la politique immobilière du ministère, elle conçoit et met en œuvre la programmation pluriannuelle associée, en liaison avec les responsables de programme (RPROG) et les services constructeurs territoriaux, en particulier les secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI). Direction acheteuse, elle assure aussi la fonction de responsable ministériel des achats. Elle propose et met en œuvre la stratégie achat du ministère. Elle assure le soutien et la logistique notamment, de l’administration du ministère. Elle est aussi en charge de la stratégie de développement durable. Le SAILMI est chargé de concevoir les équipements des forces de sécurité intérieure, des radars, des solutions SIC, de la fourniture des prestations générales et de l’immobilier en liaison avec les directions opérationnelles et services, de mettre en place les supports juridiques nécessaires à l’acquisition et d’optimiser la gestion des produits. Il pilote les travaux de mutualisation des équipements entre les directions du ministère. La Sous-direction de l’innovation et de la prescription du service achat, innovation et logistique du ministère de l’intérieur est chargée du recueil de l’expression des besoins, de la définition ainsi que de la sélection des équipements utiles aux missions des services du ministère de l’intérieur. Elle a notamment pour mission la rédaction des prescriptions techniques dans le cadre des consultations menées en liaison avec la sous-direction achat et suivi d’exécution des marchés. Chargée de l’innovation, elle oriente ses…",
     "status": "À examiner",
     "source": "Service public",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Service public"
@@ -1959,9 +2102,9 @@
     "notes": "Domaine / Métier : Interventions techniques et logistiques/*Opératrice / Opérateur de maintien en condition opérationnelle* Nature de l'emploi : Emploi ouvert aux titulaires et aux contractuels Description du poste : Groupe RIFSEEP : 1 Vos activités principales : Vous êtes chargé au sein de la Direction de l'Innovation, de la Logistique et des Technologies - sous-direction de l'équipement et de la logistique, de la documentation, de l’identification et la saisie de commandes des pièces détachées automobiles ou autres. Vous réceptionnez, contrôlez les approvisionnements et veillez à la distribution des pièces aux équipes. Vous participez aux inventaires ponctuels et annuels, ainsi qu’à la gestion informatisée des stocks. Vous veillez au maintien de vos compétences techniques. Vous assurerez vos principales missions de magasinier spécialisé « pièces Automobiles » au sein de cette cellule mais vous serez également amené à exercer vos missions au sein du magasin « pièces Motos ». Vous participez pleinement à l’amélioration de votre potentiel professionnel en effectuant des formations en rapport avec votre métier. Vous aurez la possibilité d’encadrer un stagiaire ou un apprenti. Vous exercerez vos missions en priorité dans vos domaines d'expertise et compétence. Afin d'assurer la continuité de service, vous pourrez être amené à exercer d'autres fonctions en appui ou remplacement de vos collègues. A cet effet des formations internes ou externes vous seront dispensées si nécessaire. Vous aurez la possibilité d’encadrer un stagiaire ou un apprenti. Vous respectez les règles d’hygiène et de sécurité du travail (EPI, règles environnementales…). Votre environnement professionnel : La Direction de l’Innovation, de la Logistique et des Technologies (DILT) exerce des missions de soutien opérationnel et technique en matière de logistique et d’informatique à tous les services de police et de gendarmerie au sein de la préfecture de police de Paris (PP) et du secrétariat général pour l’administration du ministère de l’intérieur (SGAMI) Île-de-France. La Sous-direction de l’équipement et de la logistique (SDEL) prend en charge le déploiement, la maintenance, le renouvellement, l'approvisionnement et la mutualisation de l'ensemble des équipements logistiques : matériels roulants (4 roues, 2 roues, VTT), habillement, armement (contrôles techniques et qualitatifs, la balistique) et matériels techniques spécifiques (équipements de protections individuels, les matériels de sécurité routière…). Activités du service : Au sein de la Sous-direction de l'équipement et de la logistique (SDEL), le Service des Moyens Mobiles (SMM) a la responsabilité de la gestion et du maintien en condition opérationnelle de tous les matériels mobiles : a) La gestion de la flotte comprend : - L'élaboration et l'exécution des plans de renouvellement automobile (en lien avec les DISA) ; - La gestion administrative du parc (affectation, suivi CT, kilométrage...) ; - La conception de véhicules…",
     "status": "À examiner",
     "source": "Service public",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Service public"
@@ -1980,9 +2123,9 @@
     "notes": "Domaine / Métier : Interventions techniques et logistiques/Gestionnaire logistique Nature de l'emploi : Emploi ouvert aux titulaires et aux contractuels Description du poste : Groupe RIFSEEP : 2 Vos activités principales : Affecté au magasin du corps et sous la responsabilité du chef de la section des matériels, l’agent est chargé de réaliser l’ensemble des opérations de gestion physique de stocks et de manutention courante. À ce titre, il est chargé de : 1. Vérifier les bonnes conditions de réception d’une commande, en quantité et en qualité ; 2. Réceptionner, stocker, distribuer les divers matériels et fournitures aux unités de la région Île-de-France; 3. Gérer le stockage des matériels et assurer notamment leur maintien en condition ; 4. Suivre l'état des stocks par article et tenir un rôle d’alerte et de conseil auprès du chef de section ainsi que du chef de bureau ; 5. Réaliser des inventaires réguliers et suivre la péremption du matériel ; 6. Assurer la distribution et la réintégration des matériels aux unités ; 7. Préparer et organiser les visites relatives aux ventes de matériels par les services de France Domaines ; 8. Participer activement à la réalisation des dossiers de réforme des matériels (propositions) ainsi qu’à la destruction de ces derniers ; 9. S’assurer de l’état de conservation des matériels ainsi que de l’entretien du magasin ; 10. Suivre les conventions et protocoles relatifs à l'enlèvement des déchets et matériels réformés ; 11. Veiller au respect des normes d’hygiène et de sécurité ; 12. Assurer d’éventuelles liaisons entre les différents magasins du corps. Votre environnement professionnel : Activités du service Le bureau des soutiens opérationnels (BSO) de la RGIF relève de la branche soutien finances de la division de l’appui opérationnel (DAO). Ses 3 trois sections ont pour mission d’assurer : - la gestion et la comptabilité des matériels, dont l’armement et les munitions ; - le pilotage du soutien automobile et la gestion du parc. Composition et effectifs du service Le BSO est composé de personnels civils (14) et militaires (15), répartis au sein de la section de la mobilité (SMOB), de la section des matériels (SMAT) et de la section armement munition observation protection (SAMOP). Liaisons hiérarchiques Chef de la section des matériels Chef du bureau des soutiens opérationnels Chef de la Division de l’Appui Opérationnel Liaisons fonctionnelles Tous les services de la RGIF, certains services de l’échelon central ainsi que des fournisseurs. Vos compétences principales mises en œuvre Connaissances techniques Connaître l'environnement professionnel niveau pratique à acquérir Avoir des compétences en informatique - bureautique niveau pratique requis Avoir des compétences budgétaires et comptables niveau initié requis Savoir-faire Savoir s'organiser niveau pratique requis Savoir travailler en équipe niveau pratique requis Savoir appliquer la réglementation niveau pratique requis Savoir-être Savoir s'adapter niveau…",
     "status": "À examiner",
     "source": "Service public",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Service public"
@@ -2001,9 +2144,9 @@
     "notes": "Domaine / Métier : Interventions techniques et logistiques/Gestionnaire logistique Nature de l'emploi : Emploi ouvert aux titulaires et aux contractuels Description du poste : Groupe RIFSEEP : 2 Vos activités principales : Suivi logistique du Service, suivi des travaux, liaison courrier, gestion du parc roulant du service, commande et renouvellement des cartes professionnelles, petite manutention et déménagements divers, polyvalence sur l’ensemble des missions du BCO. Votre environnement professionnel : Activités du service : Confidentiel Composition et effectifs du service : Confidentiel Liaisons hiérarchiques : Confidentiel Liaisons fonctionnelles : Confidentiel Vos compétences principales mises en œuvre : Connaissances techniques Avoir des compétences en informatique - bureautique - niveau maîtrise - requis Connaître l'environnement professionnel - niveau pratique à acquérir Savoir-faire Savoir travaille en équipe - niveau pratique- requis Savoir s'organiser - niveau pratique - requis Savoir analyser - niveau maîtrise - requis Savoir-être Avoir le sens des relations humaines - niveau maîtrise - requis Savoir communiquer - niveau maîtrise - requis Savoir s'adapter - niveau maîtrise - requis Vos perspectives : L’expérience et les compétences acquises vous permettent d’évoluer vers d’autres emplois au sein de la Direction du renseignement ou dans d’autres services partenaires, et d’enrichir votre parcours professionnel. Géolocalisation du poste : CRETEIL",
     "status": "À examiner",
     "source": "Service public",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Service public"
@@ -2022,9 +2165,9 @@
     "notes": "Chez MANGO, nous mettons de la passion dans tout ce que nous faisons. Fondée à Barcelone et présente dans plus de 120 pays, nous inspirons le monde avec créativité, innovation et authenticité. Notre équipe multiculturelle est le moteur de notre succès, reliant notre style unique aux personnes du monde entier. Gestion des stocks : Supervise la gestion des stocks du magasin, en veillant à ce que les niveaux de stock soient précis, que le réapprovisionnement soit effectué au bon moment et que le c…\nTemps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -2057,9 +2200,9 @@
     "notes": "Vos missions en quelques mots Sous la Responsabilité du Chef du magasin du service restauration, le magasinier participe aux missions de préparation et de livraison des commande/repas sur l’ensemble des sites de la ville (Crèches, écoles, restaurant du personnel, Club séniors). Chaque jour 3 500 à 3 800 repas sont confectionnés par la cuisine centrale. 1/ Gestion des stocks/préparation de commandes • Réception et contrôle des marchandises alimentaires et non alimentaires en lien avec l’assistan…\nContrat indiqué : CDD ou mission",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -2087,10 +2230,10 @@
     "notes": "Dans le cadre d'un contrat de 6 mois renouvelable en intérim nous recherchons pour notre client Un chef d'équipe. directement sous la responsabilité Du directeur d'exploitation. Taux horaire proposé 14,50EUR/Brut ( Indemnité de fin de mission congés payés 13e mois) MISSIONS PRINCIPALES Appliquer et faire respecter les process d'exploitation, les règles et objectifs qualité, les consignes d'hygiène et de sécurité, les exigences client, ainsi que les règles disfonctionnement du site (règlement …\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein | Salaire affiché par l’annonce : 25000–25000",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-11T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble",
@@ -2165,9 +2308,9 @@
     "notes": "CDI — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -2205,10 +2348,10 @@
     "notes": "...with the general ledger\nInventory\nTrack inventory levels, keep the stock count up to date and reconcile it with the accounts\nBook inventory...",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-12T09:17:16.633000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -2241,9 +2384,9 @@
     "notes": "SAD'S INTERIM - Agence de SERRIS (77) Tél. : Fondée en 2001, SAD'S Group est une holding qui regroupe plusieurs filiales spécialisées dans le travail temporaire, réunies sous l'enseigne SAD'S INTERIM. Grâce à un réseau d'agences présent sur l'ensemble du territoire, nous proposons nos services dans de nombreux secteurs d'activités : bâtiment et travaux publics, industrie automobile, tertiaire, logistique, et bien d'autres. Chaque année, plus de 8 000 intérimaires travaillent avec SAD'S INTERIM.…\nTemps indiqué : temps plein | Salaire affiché par l’annonce : 12–12",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -2276,9 +2419,9 @@
     "notes": "SINTEL recherche pour l'un de ses clients, société spécialisée dans la création et la réalisation d'ornementations textiles pour des Maisons de Luxe, un Assistant Logistique H/F Vous aurez pour principales missions de : - Préparer et réaliser le colisage des commandes dans le respect des consignes - Réaliser les opérations de manutention : réception, déchargement, déplacement et rangement des marchandises - Gérer les expéditions via FedEx : création des bordereaux, organisation des enlèvements …\nTemps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -2458,9 +2601,9 @@
     "notes": "Missions principales Réceptionner et contrôler les marchandises livrées sur la quai (température négative): - Réaliser les différents contrôles conformément aux procédures de réception établies (température, DLC, emballages, qualité, quantité…) ; - Enregistrer toutes les données de réception dans le système d'information existant ; - Procéder à l'identification et à la traçabilité des produits ; - Alerter sa hiérarchie en cas de problème ou de dysfonctionnement. Assurer la tenue des stocks phys…\nTemps indiqué : temps plein | Salaire affiché par l’annonce : 1900–1900",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -2925,13 +3068,13 @@
     "category": "stock",
     "date": "2026-12-12T05:53:00+00:00",
     "url": "https://fr.jooble.org/desc/5854329655160946924?ckey=stockiste&rgn=23044&pos=32&groupId=2177&elckey=4542770008812469829&p=1&aq=-7036130211831257013&cid=843&jobAge=2457&brelb=110&bscr=45.83512&scr=45.83512",
-    "notes": "...active à toutes les activités de merchandising incluant : la maintenance du stock journalier, le réassort, le pliage ou le cintrage des produits, les...",
+    "notes": "À propos de nous\nAvant-gardiste et singulière, Arlettie électrise les foules avec ses ventes « évènements » depuis plus de 20 ans. Créant des rendez-vous...",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-09-01T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble",
@@ -3965,9 +4108,9 @@
     "notes": "Vous êtes méthodique et rigoureux, vous êtes efficace et vous savez faire preuve de discrétion. Vous êtes précis et vous anticipez chaque situation avec bon sens. Vous êtes reconnu pour votre polyvalence et votre sens du service. Vous aimez le travail en équipe et vous êtes curieux\nTemps indiqué : temps plein | Salaire affiché par l’annonce : 24000–28000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-14",
     "sources": [
       "Adzuna"
@@ -4000,9 +4143,9 @@
     "notes": "TECHNICIEN LOGISTIQUE H/F 263138 TECHNICIEN LOGISTIQUE H/F Rattaché(e) au Responsable Logistique, vous réaliserez la préparation des commandes client interne et externe de production ainsi que les inventaires. Vous assurez la bonne gestion de stocks dans le respect des BPF et BPD. Missions : Rattaché(e) au Responsable Logistique, vous réaliserez la préparation des commandes client interne et externe de production ainsi que les inventaires. Vous assurez la bonne gestion de stocks dans le respect…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T08:37:21.842398+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -4059,6 +4202,42 @@
         "bg": "#640082",
         "fg": "#FFFFFF",
         "n": "Bus 2234"
+      }
+    ]
+  },
+  {
+    "id": "jooble_93924834d19f87ac",
+    "title": "Assistant Logistique Luxe H/F",
+    "company": "Sintel",
+    "location": "Paris 19e",
+    "dept": "75",
+    "contract": "À vérifier",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/-7919984186265792228?ckey=magasinier&rgn=23044&pos=86&groupId=3516&elckey=-5705746178759429746&p=2&aq=-3405877013488569089&cid=843&jobAge=9&brelb=100&bscr=32.700855&scr=32.700855",
+    "notes": "...réalisation d'ornementations textiles pour des Maisons de Luxe, un\nAssistant Logistique H/F\nVous aurez pour principales missions de :\n- Préparer et...\nType indiqué : Temps plein",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-12T04:29:01.433000",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-12",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 6.8,
+    "trajetMin": 29,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#FF5A00",
+        "fg": "#000000",
+        "n": "M5"
       }
     ]
   },
@@ -4248,42 +4427,6 @@
     ]
   },
   {
-    "id": "jooble_93924834d19f87ac",
-    "title": "Assistant Logistique Luxe H/F",
-    "company": "Sintel",
-    "location": "Paris 19e",
-    "dept": "75",
-    "contract": "À vérifier",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-7919984186265792228?ckey=magasinier&rgn=23044&pos=86&groupId=3516&elckey=-5705746178759429746&p=2&aq=-3405877013488569089&cid=843&jobAge=9&brelb=100&bscr=32.700855&scr=32.700855",
-    "notes": "...réalisation d'ornementations textiles pour des Maisons de Luxe, un\nAssistant Logistique H/F\nVous aurez pour principales missions de :\n- Préparer et...",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-12T02:29:01.433503+00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-12",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 6.8,
-    "trajetMin": 29,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#FF5A00",
-        "fg": "#000000",
-        "n": "M5"
-      }
-    ]
-  },
-  {
     "id": "adz_6000457133",
     "title": "Conseiller de vente - Multimédia H/F",
     "company": "Sarawak France",
@@ -4331,10 +4474,10 @@
     "notes": "...gourmande, tu es au bon endroit\nDescriptif du poste\nVous êtes l’ économe de notre restaurant et vous assurez les commandes, les réceptions de...\nSalaire indiqué : 28.5k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-12T01:16:00.010000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-04",
     "sources": [
       "Jooble"
@@ -4400,13 +4543,13 @@
     "category": "stock",
     "date": "",
     "url": "https://fr.jooble.org/desc/6575285596073067362?ckey=stockiste&rgn=23044&pos=200&groupId=2177&elckey=-7182109208029366302&p=4&aq=2890188127256202762&cid=843&jobAge=138&brelb=100&bscr=21.65504&scr=21.65504",
-    "notes": "...logistique engagée, vous serez un acteur essentiel de la bonne gestion des stocks. Votre précision, votre sens de l'organisation et votre capacité à...\nSalaire indiqué : 2 400 €",
+    "notes": "...logistique engagée, vous serez un acteur essentiel de la bonne gestion des stocks. Votre précision, votre sens de l'organisation et votre capacité à...\nType indiqué : Temps plein | Salaire indiqué : 2 400 €",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-12T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Jooble"
@@ -4623,13 +4766,13 @@
     "category": "stock",
     "date": "",
     "url": "https://fr.jooble.org/desc/-2645813424350838176?ckey=agent+logistique+hospitalier&rgn=23044&pos=25&groupId=-806202109&elckey=-6097945164836201241&p=1&aq=-5228794929573277347&cid=843&jobAge=33&brelb=100&bscr=46.32785&scr=46.32785",
-    "notes": "...métiers\nArchitecture, bâtiment et logistique ... ...Grande polyvalence\n- Appuie aux agents vacataires\nConditions particulières...\nType indiqué : Temps plein",
+    "notes": "...métiers\nArchitecture, bâtiment et logistique ... ...souhaitée\nConfirmé\nDescriptif de l' emploi\nSous l’autorité hiérarchique du...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-11T20:01:51.307000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -4769,9 +4912,9 @@
     "notes": "Chez Rubel & Ménasché, les savoir-faire diamantaires se transmettent à Paris avec passion et exigence depuis plus de 70 ans. Dans nos ateliers comme dans nos projets, nous portons une vision claire : mettre au cœur de notre service client, excellence, transparence et innovation. Aux côtés des plus grands noms de la joaillerie et de l’horlogerie, nous œuvrons chaque jour à élever les standards de notre industrie. Labellisée Entreprise du Patrimoine Vivant depuis plus de 10 ans, notre Maison est …\nSalaire affiché par l’annonce : 25200–25200",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Adzuna"
@@ -5055,10 +5198,10 @@
     "notes": "...Rejoignez Aroma‑Zone, une marque naturelle, engagée et inspirante\nRejoindre Aroma‑Zone, c’est bien plus qu’intégrer une entreprise : c’est participer...",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-11T17:15:52.533000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble"
@@ -5313,10 +5456,10 @@
     "notes": "CRIT Montigny recherche, pour le compte de son client, un(e) Responsable Logistique afin de renforcer une équipe Supply Chain au sein d'un site industriel spécialisé dans la fabrication d'équipements médicaux de haute technologie dans le cadre d'une mission d'intérim basée à Tremblay-en-France (93290). Dans un environnement exigeant en matière de qualité, de sécurité et de délais, vous pilotez les flux logistiques entrants et sortants, garantissez l'alimentation des lignes de production et assu…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein | Salaire affiché par l’annonce : 35000–40000",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble",
@@ -5502,10 +5645,10 @@
     "notes": "GITEC Cergy recrute un Assistant Commercial H/F pour intégrer l'un de ses clients dans le secteur du gaz basé la Défense (92) pour un CDI. Les missions du poste sont les suivantes : Au sein du pôle Back Office, vous aurez en charge le pilotage administratif des flux logistiques, depuis les achats de produits jusqu'à la livraison des clients, pour les activités de distribution vrac et conditionné, incluant la gestion de la Relation Client concernant l'administration des ventes. Aussi, vous assur…\nContrat indiqué : CDI | Temps indiqué : temps plein | Salaire affiché par l’annonce : 30000–30000",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble",
@@ -5609,10 +5752,10 @@
     "notes": "PRÉSENTATION DE JOB LINKJOB LINK, expert en recrutement, s'appuie sur ses 16 agences implantées à travers la France et sur une équipe de plus de 100 collaborateurs investis pour accompagner chaque candidat dans sa recherche d'emploi. Nous avons à coeur de vous proposer des opportunités qui correspondent à vos ambitions professionnelles.PRÉSENTATION DU CLIENTNotre client, acteur reconnu dans le secteur des solutions informatiques et technologiques, recherche un Agent Logistique H/F pour renforcer son équipe et participer à la gestion de ses opérations logistiques.PRÉSENTATION DU POSTE ET DESCRIPTION DES TÂCHESNous recrutons un Agent Logistique H/F pour intégrer le service logistique. Vos missions principales incluront : * Le déchargement des marchandises à leur arrivée. * Le contrôle rigoureux des marchandises réceptionnées afin de garantir leur conformité. * La gestion des stocks à l'aide du logiciel SAP. * Préparation de commande, utilisation de logiciel (scan)Les horaires de travail varient en fonction de l'équipe : * Soit de 7h15 à 15h45. * Soit de 10h15 à 18h45. TYPE DE PROFIL RECHERCHÉNous recherchons une personne ayant une expérience significative dans le secteur de la logistique. Vous devez être organisé, rigoureux et capable de travailler de manière autonome. Une disponibilité à long terme est également essentielle pour ce poste.TYPE DE CONTRAT ET DURÉE DE LA MISSIONCe poste est à pourvoir en intérim, avec une disponibilité immédiate.RÉMUNÉRATION ET AVANTAGES * 12 EUR brut de l'heure. * Avantages liés au statut intérimaire (10 % IFM et 10 % ICP).ACCESSIBILITÉ GÉOGRAPHIQUELe poste est situé à Tremblay-en-France et est facilement accessible depuis les principaux axes de transport.Chez Job Link Group, nous valorisons la diversité sous toutes ses formes.Nous nous engageons à offrir un environnement de travail inclusif et respectueux, où chaque candidature est étudiée avec attention, indépendamment de l'âge, du genre, de l'origine, de la situation de handicap ou de tout autre critère de discrimination.",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-09T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble",
@@ -5644,17 +5787,17 @@
     "company": "SUPPLAY ARGENTEUIL",
     "location": "Bobigny, 93000",
     "dept": "93",
-    "contract": "CDD",
+    "contract": "Intérim",
     "category": "stock",
     "date": "2026-12-11T12:34:04+00:00",
     "url": "https://fr.jooble.org/desc/3727920386745805007?ckey=logistique+hospitali%c3%a8re&rgn=23044&pos=48&groupId=19302&elckey=-3911505814944630836&p=1&aq=3545063348732473888&cid=843&jobAge=39&brelb=100&bscr=114.97199&scr=114.97199",
     "notes": "Notre client, spécialisé dans la livraison de colis aux particuliers, recherche un coordinateur logistique (H/F).MISSIONS PRINCIPALES :- Organiser et piloter l'activité quotidienne de l'agence.- Répartir les effectifs et animer les différentes équipes.- Coordonner les opérations de tri, de réception et d'expédition des colis.- Suivre et analyser les indicateurs de performance.- Garantir le respect des procédures, des règles de sécurité et des standards qualité.- Développer la polyvalence et l'entraide au sein des équipes.- Gérer les aléas opérationnels et assurer un reporting auprès du responsable d'exploitation. - Expérience en logistique et en animation d'équipe.- Bonne maîtrise des outils informatiques, notamment Excel etOutlook.- Capacité à analyser les indicateurs de performance.- CACES gerbeur apprécié ; formation interne possible.Savoir-être :- Leadership et aisance relationnelle.- Rigueur, organisation et anticipation.- Autonomie et prise d'initiative.- Réactivité et gestion des priorités.- Exemplarité et sens des responsabilités.- Esprit d'équipe et culture du résultat.",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble",
@@ -5859,12 +6002,12 @@
     "category": "stock",
     "date": "2026-12-11T12:03:12+00:00",
     "url": "https://www.hellowork.com/fr-fr/emplois/86410090.html",
-    "notes": "...créations raffinées mêlant tradition et élégance contemporaine, un\nGestionnaire Logistique H/F\nVos principales missions :\n- Assurer la réception, le...\nSalaire indiqué : 28k € a 30k €/an",
+    "notes": "...créations raffinées mêlant tradition et élégance contemporaine, un\nGestionnaire Logistique H/F\nVos principales missions :\n- Assurer la réception, le...\nType indiqué : Temps plein | Salaire indiqué : 28k € a 30k €/an",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "HelloWork",
@@ -5872,7 +6015,7 @@
     ],
     "km": 5.2,
     "trajetMin": 23,
-    "updated": "2026-12-12T02:29:01.395290+00:00",
+    "updated": "2026-12-12T04:29:01.397000",
     "trajetLignes": [
       {
         "bg": "#A0006E",
@@ -6040,9 +6183,9 @@
     "notes": "Magasinier (H/F) – Intérim – Île-de-France Logiflow, agence de travail temporaire spécialisée dans le transport, la logistique et l'industrie, recrute pour ses clients des Magasiniers (H/F) en Île-de-France. Vos missions Réceptionner et contrôler les marchandises Assurer le rangement et le stockage Préparer les commandes et organiser les expéditions Gérer les entrées et sorties de stocks Participer aux inventaires Utiliser les outils informatiques de gestion des stocks (WMS / ERP) Respecter les…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Adzuna"
@@ -6518,10 +6661,10 @@
     "notes": "...recherche pour une entreprise située au Blanc-Mesnil, un manutentionnaire/ magasinier (H/F) à temps partiel pour travailler au sein du magasin de l'...\nType indiqué : Temps plein | Salaire indiqué : 1 897.3 €",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T18:36:12.473000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble",
@@ -6550,9 +6693,9 @@
     "notes": "CDI — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "HelloWork"
@@ -6585,9 +6728,9 @@
     "notes": "CDI · 2 200 - 2 300 € / mois — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "HelloWork"
@@ -6897,10 +7040,10 @@
     "notes": "GOAL INTERIM recherche pour l'un de ses clients : UN AGENT DE COMPTOIR LOGISTIQUE H/F BILINGUE / FRANCAIS-MANDARIN OBLIGATOIRE LE POSTE : L'agent de comptoir logistique est le véritable point de contact physique et administratif entre un entrepôt (ou un magasin) et les interlocuteurs externes : chauffeurs routiers, transporteurs, clients professionnels ou particuliers. Il assure la fluidité des entrées et sorties de marchandises. Missions principales Accueil et conseil au comptoir : Recevoir le…\nTemps indiqué : temps plein | Salaire affiché par l’annonce : 2000–2200",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-12T02:28:55.262316+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble",
@@ -7009,9 +7152,9 @@
     "notes": "CDI — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -7044,9 +7187,9 @@
     "notes": "CDD · 1 570 - 2 230 € / mois — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "HelloWork"
@@ -7177,9 +7320,9 @@
     "notes": "Description du poste Mission longue ou courte durée selon profil et disponibilité à ROISSY ( PARC DES NATIONS ) Notre agence Adéquat de MITRY-MORY recrute des nouveaux talents sur le poste de : AGENT LOGISTIQUE. Vous travaillez au sein d'une grande plateforme logistique à la renommée internationale. Vous participerez à l'ensemble des opérations de manutention, de stockage et de préparation des commandes, tout en assurant un suivi informatique rigoureux des flux de marchandises. Nous recherchons…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein | Salaire affiché par l’annonce : 1897–2250",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Adzuna"
@@ -7217,9 +7360,9 @@
     "notes": "Description du poste Mission longue ou courte durée selon profil et disponibilité à ROISSY ( PARC DES NATIONS ) Notre agence Adéquat de MITRY-MORY recrute des nouveaux talents sur le poste de : AGENT LOGISTIQUE. Vous travaillez au sein d'une grande plateforme logistique à la renommée internationale. Vous participerez à l'ensemble des opérations de manutention, de stockage et de préparation des commandes, tout en assurant un suivi informatique rigoureux des flux de marchandises. Nous recherchons…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein | Salaire affiché par l’annonce : 1897–2250",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Adzuna"
@@ -8220,9 +8363,9 @@
     "notes": "10/12/2026 209941 La défense DESCRIPTIF DE L'OFFRE GITEC Cergy recrute un Assistant Commercial H/F pour intégrer l'un de ses clients dans le secteur du gaz basé la Défense (92) pour un CDI. Les missions du poste sont les suivantes : Au sein du pôle Back Office, vous aurez en charge le pilotage administratif des flux logistiques, depuis les achats de produits jusqu’à la livraison des clients, pour les activités de distribution vrac et conditionné, incluant la gestion de la Relation Client concer…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -8732,10 +8875,10 @@
     "notes": "Il y a vingt ans, les premières sélections Les Composantes voyaient le jour. Une histoire née d'une soif d'indépendance et d'une passion pour le vintage. Une manière instinctive de faire circuler les vêtements, guidée par une attention particulière à ce qui dure. Dans son prolongement, Sézane prend vie en 2013 : la première marque de mode française née en ligne. Puis sont venus enrichir cet univers : Octobre Éditions pour les hommes, Les Composantes, dédiée cette fois à l'art de vivre, et Petit…\nTemps indiqué : temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-10-29T05:13:59.649865+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble",
@@ -9772,10 +9915,10 @@
     "notes": "...ADVANCE EMPLOI à MERY :)\nVotre mission:\nBonjour,\nNous recrutons 3 agent(e)s logistiques pour notre client logisticien E commerce situé à Mitry-Mory (77)...\nType indiqué : Intérimaire | Salaire indiqué : 12.51 € a 13 €/heure",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-11T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -9813,10 +9956,10 @@
     "notes": "Missions principales\nRéceptionner et contrôler les marchandises livrées sur la quai (température négative):\n- Réaliser les différents contrôles conformément...\nSalaire indiqué : 1 900 €",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-11T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -9854,10 +9997,10 @@
     "notes": "...aujourd'hui idéal pour construire son parcours professionnel. Intégrer Dachser, c'est rejoindre un groupe familial, l'un des leaders européens du transport...",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-11T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -9890,10 +10033,10 @@
     "notes": "...Flux marchandise autrement ?\nVenez le vivre au sein des Galeries Lafayette !\nVous animerez et coordonnerez l'ensemble des activités...\nType indiqué : Temps plein | Salaire indiqué : 65k € a 70k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-11T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -9910,6 +10053,42 @@
         "bg": "#3C91DC",
         "fg": "#FFFFFF",
         "n": "RER B"
+      }
+    ]
+  },
+  {
+    "id": "jooble_c46e6b1d0ebd7076",
+    "title": "CDD - Gestionnaire des Stocks Communication (H/F)",
+    "company": "Join",
+    "location": "Pantin, Seine-Saint-Denis",
+    "dept": "93",
+    "contract": "CDD",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/4316190099894504790?ckey=stockiste&rgn=23044&pos=84&groupId=2177&elckey=-4655486520937805590&p=2&aq=-6852994363404140153&cid=843&jobAge=53&brelb=100&bscr=29.974247&scr=29.974247",
+    "notes": "...Mission générale :\nAu sein de la Direction Finance, le Gestionnaire des stocks Communication assure la gestion des stocks Communication localisés...",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-11T00:00:00",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-13",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 5.2,
+    "trajetMin": 23,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "Bus 151"
       }
     ]
   },
@@ -9982,42 +10161,6 @@
         "bg": "#FF1400",
         "fg": "#FFFFFF",
         "n": "RER A"
-      }
-    ]
-  },
-  {
-    "id": "jooble_c46e6b1d0ebd7076",
-    "title": "CDD - Gestionnaire des Stocks Communication (H/F)",
-    "company": "Join",
-    "location": "Pantin, Seine-Saint-Denis",
-    "dept": "93",
-    "contract": "CDD",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/4316190099894504790?ckey=stockiste&rgn=23044&pos=84&groupId=2177&elckey=-4655486520937805590&p=2&aq=-6852994363404140153&cid=843&jobAge=53&brelb=100&bscr=29.974247&scr=29.974247",
-    "notes": "...Mission générale :\nAu sein de la Direction Finance, le Gestionnaire des stocks Communication assure la gestion des stocks Communication localisés...",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-13T13:06:36.804659+00:00",
-    "demo": false,
-    "updated": "2026-12-11T00:00:00",
-    "lastSeen": "2026-12-13",
-    "created": "2026-12-13",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 5.2,
-    "trajetMin": 23,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "Bus 151"
       }
     ]
   },
@@ -11393,9 +11536,9 @@
     "notes": "À propos de SESEM Le Groupe Wilo est l'un des plus grands fabricants au monde de pompes et de systèmes de pompage destinés au marché du bâtiment, du cycle de l’eau et de l'industrie. Wilo recherche, pour le compte de sa filiale services SESEM , dont le siège social est basé à Saint-Denis (93), un Technicien Logistique et Approvisionnement/ Préparateur de Commandes H/F . La société est spécialisée dans la maintenance, l'entretien, le dépannage et les travaux d'équipements du cycle de l'eau. SESE…\nTemps indiqué : temps plein | Salaire affiché par l’annonce : 12–12",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T08:37:21.842398+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -11510,10 +11653,10 @@
     "notes": "...Cop1 est une association indépendante motivée par un but simple : porter assistance à tout étudiant dans le besoin grâce à des distributions gratuites...\nType indiqué : Intérimaire | Salaire indiqué : 1 900 €",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T15:02:16.747000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -11695,9 +11838,9 @@
     "notes": "Agent logistique polyvalent (Magasinier - Coursier) F/H 2026-24745 Missions Générales : Contrôle quantitatif à la réception des marchandises, réception informatique et édition des bons de livraison internes pour mise à disposition du service de livraison interne Remplacement du réceptionniste en poste pendant ses congés, ses absences et sa pause déjeuner Manutention, contrôle et mise en stock des marchandises Préparation des sorties de stock Prélèvement des produits stockés et écritures informa…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -12391,9 +12534,9 @@
     "notes": "Ltd recherche pour l'un de ses clients, acteur acteur majeur du secteur Luxe au national et à l'international, un Magasinier H/FLe poste : Réception des matières et des piècesRespecter le protocole de sécurité dans le zoning prévu à l'accueil des transporteurs,Rentrer dans le système tous les colis reçus dans la journée, et le jour même, pour s'assurer d'avoir un stock à jourMise en stockMettre en stock les matières réceptionnées ou les envoyer au contrôle qualitéRéalisation d'inventairesAssurer la gestion et la vérification du stockExpéditionEnregistrer dans le système tous les colis de la journée à expédier le même jour, afin de s'assurer d'avoir un stock toujours à jour.Profil recherché : Vous travaillez en autonomie et vous êtes rigoureux.se . Vous êtes reconnu pour votre organisation au travail et vous avez à cœur de servir le client.Vous êtes force de proposition et ré actif.ve , vous aimez travailler en équipe.Ce poste demande une grande sensibilité à la sécurité.Soucieux de l'environnement, vous avez à cœur de contribuer aux objectifs de la Maison.",
     "status": "À examiner",
     "source": "EURES",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-10",
     "sources": [
       "EURES",
@@ -13311,10 +13454,10 @@
     "notes": "...% de logistique et de gestion de stock, et environ 50 % de support opérationnel... ...quantique et des espaces associés\nApporter un support polyvalent...\nSalaire indiqué : 25k € a 30k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T07:33:20.132954+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -13459,9 +13602,9 @@
     "notes": "Intérim · 12,51 € / heure — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-10",
     "sources": [
       "HelloWork"
@@ -13494,9 +13637,9 @@
     "notes": "...poste\nDescription du poste Start People recherche plusieurs chefs d'équipe logistique (H/F) pour encadrer des équipes d'agents de tri. En tant que...\nType indiqué : Intérimaire | Salaire indiqué : 13 € a 15 €/heure",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "HelloWork",
@@ -13699,10 +13842,10 @@
     "notes": "SINTEL recherche pour l'un de ses clients, Maison de Luxe, un Coordinateur Achat et stock matières premières H/F Vos principales responsabilités consistent à assurer la gestion et le suivi de la bibliothèque des matières premières afin d'optimiser leur utilisation, et de limiter les stocks dormants. Vous accompagnez les équipes Développement Produit et Finance grâce à un suivi fiable des stocks, des achats et des consommations. Vos principales missions : 1. Gestion des stocks de matières - Gére…\nTemps indiqué : temps plein | Salaire affiché par l’annonce : 39000–39000",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "updated": "2026-12-10T02:28:56.663509+00:00",
-    "lastSeen": "2026-12-14",
+    "updated": "2026-12-10T04:28:56.663000",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-10",
     "sources": [
       "Jooble",
@@ -13881,9 +14024,9 @@
     "notes": "Stockiste - Temps Partiel (CDD) Prenez part à une histoire emblématique. Chez Calvin Klein, nous croyons à une culture inclusive et collaborative qui valorise la diversité des perspectives, des parcours et des convictions afin de créer un lien authentique avec nos associates et nos consommateurs. Rejoignez-nous pour avoir un impact significatif sur le monde et bénéficier d'innombrables possibilités de façonner votre avenir. Découvrez l'univers de Calvin Klein ici : YouTube, Instagram, TikTok.Yo…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-10",
     "sources": [
       "Adzuna"
@@ -14096,9 +14239,9 @@
     "notes": "LTD, expert depuis plus de 30 ans, est un Cabinet de Recrutement et une Agence de Travail spécialisée en Tertiaire Hautes Compétences, Banque-Finance-Assurance, Fonctions Supports, et Ingénierie BTP Poste : Ltd Cabinet de Recrutement & Agence de Travail temporaire recrute pour l'un de ses clients un(e) Assistant(e) Logistique pour leur service financier Le poste est à pourvoir immédiatement dans le cadre d'un CDI Au sein du pôle Finance mais en étroite collaboration avec l'ensemble des services…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein | Salaire affiché par l’annonce : 28000–28000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -14602,10 +14745,10 @@
     "notes": "...aux détails et avez le sens de l'organisation.\nVous savez gérer des stocks de manière méthodique et efficace, dans un environnement avec de nombreuses...\nSalaire indiqué : 2 100 €",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-11-14",
     "sources": [
       "Jooble"
@@ -14635,13 +14778,13 @@
     "category": "stock",
     "date": "",
     "url": "https://fr.jooble.org/desc/2106554123227007540?ckey=stockiste&rgn=23044&pos=17&groupId=2177&elckey=-6241398693320360743&p=1&aq=-8624330798752912946&cid=843&jobAge=39&brelb=100&bscr=44.69973&scr=44.69973",
-    "notes": "...:\nTriangle Intérim Solutions RH Nanterre recrute un(e) Gestionnaire de stock pour l'un de ses clients\n93 - Seine-Saint-Denis\nVotre mission:\nVos missions...\nType indiqué : Intérimaire | Salaire indiqué : 12.51 €/heure",
+    "notes": "...NANTERRE:\nTriangle Intérim Solutions RH Nanterre recrute un(e) Gestionnaire de stock pour l'un de ses clients\n93 - Seine-Saint-Denis\nVotre mission:...\nType indiqué : Intérimaire | Salaire indiqué : 12.51 €/heure",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -14674,10 +14817,10 @@
     "notes": "...marchandises, le pilotage des flux amont, la conformité réglementaire du stock, et la cohérence entre le stock physique et les données informatiques,...\nType indiqué : Intérimaire | Salaire indiqué : 25.2k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -14710,10 +14853,10 @@
     "notes": "...Direction Supply Chain, vous prenez en charge le pilotage des activités logistiques et des opérations de conditionnement à façon sur un périmètre...\nType indiqué : Temps plein | Salaire indiqué : 80k € a 100k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -14743,13 +14886,13 @@
     "category": "stock",
     "date": "",
     "url": "https://fr.jooble.org/desc/-4939051134494799785?ckey=stockiste&rgn=22497&pos=158&groupId=2177&elckey=-240053712504877334&p=4&aq=8290411805275983246&cid=843&jobAge=57&brelb=100&bscr=37.053207&scr=37.053207",
-    "notes": "...française de Prêt à Porter de Luxe au rayonnement international, un\nGestionnaire de Stock H/F\nVous aurez pour principales missions de :\n- Suivi et mise...",
+    "notes": "...française de Prêt à Porter de Luxe au rayonnement international, un\nGestionnaire de Stock H/F\nVous aurez pour principales missions de :\n- Suivi et...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -14782,10 +14925,10 @@
     "notes": "...secteur des solutions informatiques et technologiques, recherche un Agent Logistique H/F pour renforcer son équipe et participer à la gestion de ses...\nType indiqué : Intérimaire | Salaire indiqué : 13 €/heure",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -14818,10 +14961,10 @@
     "notes": "...métiers\nArchitecture, bâtiment et logistique ... ...Craponne (Métropole de Lyon) recrute un agent logistique polyvalent au sein du...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble"
@@ -15820,13 +15963,13 @@
     "category": "stock",
     "date": "",
     "url": "https://fr.jooble.org/desc/777938254839587103?ckey=technicien+logistique&rgn=23044&pos=25&groupId=26004&elckey=7477475024576991040&p=1&aq=-3802099747792931667&cid=843&jobAge=109&brelb=110&bscr=32.881477&scr=32.881477",
-    "notes": "...besoins spécifiques de l’un de nos clients, nous recherchons un.e TECHNICIEN LOGISTIQUE IT & GESTION DE STOCK (H/F/X)pour une mission stratégique.\nSi...\nType indiqué : Temps plein",
+    "notes": "...spécifiques de l’un de nos clients, nous recherchons un.e TECHNICIEN LOGISTIQUE IT & GESTION DE STOCK (H/F/X)pour une mission stratégique.\nSi vous...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-09T19:40:21.630000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble"
@@ -16172,10 +16315,10 @@
     "notes": "...spécifiques à l'activité des services\n* Préparer des commandes. Gérer le stock\nMission 2. :\n* Réceptionner et contrôler les livraisons suivant les...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-09T18:04:43.043727+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -16414,10 +16557,10 @@
     "notes": "...solutions d’entreposage logistique de haute qualité.... ...en logistique ses équipes sont capables de concevoir... ...que Responsable d' Equipe H/F, vos tâches...\nType indiqué : Temps plein | Salaire indiqué : 26k € a 29k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-09T16:36:43.495434+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble"
@@ -16828,10 +16971,10 @@
     "notes": "Notre client est une entreprise reconnue dans la distribution de matériaux de construction et de solutions pour les professionnels du bâtiment et les particuliers. Il s'appuie sur un réseau national de points de vente et de plateformes logistiques. Dans le cadre du développement de ses activités, il ouvre un nouvel entrepôt au Port de Gennevilliers et renforce ses équipes logistiques.Rattaché(e) au Responsable Logistique, vous jouez un rôle clé dans l'organisation et la performance de l'entrepô…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein | Salaire affiché par l’annonce : 30000–35000",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-08T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Jooble",
@@ -16870,9 +17013,9 @@
     "notes": "TSO CATENAIRES, filiale de TSO et du groupe NGE, réalise la conception, l'installation et la maintenance de systèmes d'alimentation et d'électrification des structures essentielles pour nos réseaux ferroviaires. Nous intervenons sur des projets majeurs en France et à l'international. En rejoignant TSO CATENAIRES, vous intégrez une entreprise innovante et engagée, où expertise technique, sécurité et qualité sont au coeur de chaque projet. Vous participez à des infrastructures stratégiques pour l…\nContrat indiqué : CDI | Temps indiqué : temps plein | Salaire affiché par l’annonce : 25000–30000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Adzuna",
@@ -16907,9 +17050,9 @@
     "notes": "TSO CATENAIRES, filiale de TSO et du groupe NGE, réalise la conception, l'installation et la maintenance de systèmes d'alimentation et d'électrification des structures essentielles pour nos réseaux ferroviaires. Nous intervenons sur des projets majeurs en France et à l'international. En rejoignant TSO CATENAIRES, vous intégrez une entreprise innovante et engagée, où expertise technique, sécurité et qualité sont au coeur de chaque projet. Vous participez à des infrastructures stratégiques pour l…\nContrat indiqué : CDI | Temps indiqué : temps plein | Salaire affiché par l’annonce : 25000–30000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Adzuna",
@@ -16984,9 +17127,9 @@
     "notes": "Assurance, Fonctions Supports, et Ingénierie BTP POSTE / MISSIONS Ltd Cabinet de Recrutement & Agence de Travail temporaire recrute pour l'un de ses clients un(e) Assistant(e) Logistique pour leur service financier Le poste est à pourvoir immédiatement dans le cadre d'un CDI Au sein du pôle Finance mais en étroite collaboration avec l'ensemble des services opérationnels de l'entreprise vos missions seront les suivantes : 1/ Support aux Opérations: - Assurer un support administratif quotidien au…\nContrat indiqué : CDD ou mission | Salaire affiché par l’annonce : 25000–30000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -17283,10 +17426,10 @@
     "notes": "- Vous voulez mettre à profit vos compétences hybrides en gestion technique de projets et conduite de chantier d'aménagement ? - Vous aimez communiquer avec des interlocuteurs variés autant que participer à l'émulsion opérationnelle des projets ? - Vous souhaitez contribuer au développement d'une PME française dont l'écoresponsabilité, l'innovation et le bien-être des collaborateurs sont des valeurs centrales ? Dans un contexte de diversification et d'élargissement des activités d'EOL, nous vou…\nTemps indiqué : temps plein | Salaire affiché par l’annonce : 40000–45000",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-03T02:29:00.254089+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-04",
     "sources": [
       "Jooble",
@@ -17321,9 +17464,9 @@
     "notes": "Le GROUPE PIMENT recherche un Magasinier H/F pour l'un de ses partenaires situés à Vincennes (94) :\nVos missions :\n* Chargement et déchargement des...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-10",
     "sources": [
       "HelloWork",
@@ -18225,9 +18368,9 @@
     "notes": "CDD · 1 897,35 € / mois — offre reçue par alerte HelloWork.",
     "status": "À examiner",
     "source": "HelloWork",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "HelloWork"
@@ -18633,10 +18776,10 @@
     "notes": "Notre client est une PME familiale spécialisée dans la gestion des flottes mobiles (smartphones et tablettes), cette société est enpleine croissance et recrute actuellement un(e) Technicien(ne) Mobilité & Production en CDI. Au cœur de l'activité opérationnelle, vous prenez en charge tout le cycle de vie des smartphones, tablettes et accessoires des clients, de la réception à l'expédition, en lien avec les équipes ADV, SAV, logistique et techniques. Vos missions : - Réception et contrôle : vérif…\nTemps indiqué : temps plein | Salaire affiché par l’annonce : 25000–25000",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-10T02:28:52.016237+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble",
@@ -18761,9 +18904,9 @@
     "notes": "Prenez part à une histoire emblématique. Chez Calvin Klein, nous croyons à une culture inclusive et collaborative qui valorise la diversité des perspectives, des parcours et des convictions afin de créer un lien authentique avec nos associates et nos consommateurs. Rejoignez-nous pour avoir un impact significatif sur le monde et bénéficier d'innombrables possibilités de façonner votre avenir. Découvrez l'univers de Calvin Klein ici : YouTube, Instagram, TikTok.YouTube (https://www.youtube.com/c…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Adzuna"
@@ -19351,9 +19494,9 @@
     "notes": "L'entreprise\nLa collectivité s’engage pour mobiliser et accompagner ses agents afin d’assurer un service public de qualité.\nLa politique...",
     "status": "À examiner",
     "source": "Indeed",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Indeed",
@@ -20132,9 +20275,9 @@
     "notes": "TALENTS ADV-SUPPLY, cabinet de recrutement national spécialisé sur les métiers ADV, Assistanat Commercial, Import/Export, Relation client, Logistique, Transport, Achats et Supply Chain * Assurer de façon optimale l'animation, la fluidité et l'efficacité des commandes clients. * Participer à toutes tâches constitutives de ces processus. * Connaître parfaitement toutes les procédures et instructions liées aux services dont il a la responsabilité et veiller à ce qu'elles soient respectées. * Assur…\nContrat indiqué : CDI | Temps indiqué : temps plein | Salaire affiché par l’annonce : 35000–40000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Adzuna",
@@ -20700,9 +20843,9 @@
     "notes": "A propos de notre client Notre client, spécialisé dans l' industrie des technologies médicales , basé à Tremblay , recherche un Responsable Logistique F/H pour une mission d'intérim de 3 mois. Missions Piloter les flux logistiques entrants afin d'assurer l'approvisionnement des lignes de production et la gestion des produits finis. Superviser l'ensemble du processus d'expédition des commandes : préparation, facturation et formalités douanières. Garantir le respect des exigences qualité (QMS), n…\nContrat indiqué : CDD ou mission | Salaire affiché par l’annonce : 55000–55000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Adzuna",
@@ -20852,9 +20995,9 @@
     "notes": "Nous recherchons pour le compte de notre client 1 Agent de réception - Magasinier (f/h). Vos missions au sein de l'entrepôt sont : - Assurer le traitement fiable des réceptions physiques et informatiques ; - Mettre en œuvre la vérification des livraisons (référence, quantité, état de la réception) ; - Réaliser les opérations de rangement (jusqu'à son emplacement final), de surveillance et de sortie dans le respect des procédures. - Mettre à jour les emplacements primaires et secondaires dans SA…\nContrat indiqué : CDI | Salaire affiché par l’annonce : 26000–26000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Adzuna",
@@ -21001,9 +21144,9 @@
     "notes": "Description du poste : Rattaché(e) au Responsable des Opérations et de la Gestion des Coffres, vous évoluez au coeur du fonctionnement opérationnel du Salon. Installé(e) dans un bureau individuel équipé en sous-sol (espace sécurisé dédié de 25 m²), vous êtes le garant de la tenue irréprochable des collections et de la fluidité des flux logistiques. Poste varié, sans routine, nécessitant de savoir gérer l'imprévu, vos missions s'articulent autour des axes suivants : Manutention et Réception / Ex…\nContrat indiqué : CDI",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -21036,10 +21179,10 @@
     "notes": "Dans le cadre d'une création de poste, nous recherchons un(e) Coordinateur(trice) Logistique de Formation pour organiser des formations, en présentiel et à distance. Organisation des travaux pratiques en présentiel : - Construire le calendrier annuel des TP et réserver les lieux de formation. - Recenser avec les formateurs les instruments, consommables et supports nécessaires, puis coordonner avec les partenaires industriels les livraisons de matériel (quantités, dates et lieux). - Suivre les i…\nSalaire affiché par l’annonce : 38000–40000",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-03T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble",
@@ -21361,9 +21504,9 @@
     "notes": "Ltd recherche pour l'un de ses clients, acteur acteur majeur du secteur Luxe au national et à l'international, un Magasinier H/F Poste : Réception des matières et des pièces Respecter le protocole de sécurité dans le zoning prévu à l'accueil des transporteurs, Rentrer dans le système tous les colis reçus dans la journée, et le jour même, pour s'assurer d'avoir un stock à jour Mise en stock Mettre en stock les matières réceptionnées ou les envoyer au contrôle qualité Réalisation d'inventaires As…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Adzuna"
@@ -21530,13 +21673,13 @@
     "category": "stock",
     "date": "",
     "url": "https://fr.jooble.org/desc/-4678336334767710047?ckey=logisticien&rgn=23044&pos=14&groupId=23996&elckey=-185794574211310755&p=1&aq=6392972448303724708&cid=843&jobAge=101&brelb=100&bscr=48.693436&scr=48.693436",
-    "notes": "Nous recherchons pour plusieurs de nos clients des Responsables Logisticiens H/F, ayant une maîtrise dans la gestion en matière de circulation, distribution...\nSalaire indiqué : 2 500 € a 3 000 €",
+    "notes": "Nous recherchons pour plusieurs de nos clients des Responsables Logisticiens H/F, ayant une maîtrise dans la gestion en matière de circulation, distribution...\nType indiqué : Temps plein | Salaire indiqué : 2 500 € a 3 000 €",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-09T02:28:11.154861+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble"
@@ -22698,10 +22841,10 @@
     "notes": "...équipements professionnels. Il met un point d'honneur à optimiser la logistique et garantir un service de qualité à ses clients.\nNous recherchons...\nType indiqué : Intérimaire | Salaire indiqué : 1 800 € a 1 900 €",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-09T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -22734,10 +22877,10 @@
     "notes": "...région parisienne.\nActuellement nous sommes à la recherche d'un Responsable logistique BTP (H/F) pour l'un de ses clients.\nMission\n• Organiser et...\nSalaire indiqué : 16k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-09T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -22770,10 +22913,10 @@
     "notes": "...Sous la Responsabilité du Chef du magasin du service restauration, le magasinier participe aux missions de préparation et de livraison des commande/...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-09T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble"
@@ -23999,9 +24142,9 @@
     "notes": "Dans le cadre du développement de ses activités Grands Projets et Nucléaires, NGE renforce son expertise et recherche un(e) Responsable Logistique Grands Projets.Poste pouvant être basé à Lyon (69) ou à Issy-les-Moulineaux (92)Sur des opérations d'envergure, mobilisant des volumes importants de matériaux, d'équipements et de matériels, vous êtes un acteur clé de la performance globale des projets.Votre rôle : concevoir, structurer et piloter la stratégie logistique des grands projets, depuis l'analyse des besoins jusqu'à la mise en oeuvre opérationnelle des dispositifs retenus.Vous intervenez en amont des opérations pour définir les organisations logistiques les plus pertinentes, anticiper les contraintes et sécuriser les approvisionnements, les transports et les flux chantier.Vous êtes également force de proposition auprès des directions de projet pour arbitrer les choix logistiques selon des critères de coûts, délais, capacités, risques et performance environnementale.Vos missions :- Définir la stratégie logistique des projets : concevoir les schémas directeurs logistiques (flux, plateformes, bases arrière, stockage, transport et manutention) en cohérence avec les contraintes et le planning des travaux.- Optimiser et sécuriser les flux : anticiper les besoins d'approvisionnement, dimensionner les capacités logistiques et définir les solutions de transport adaptées (routier, ferroviaire, fluvial, maritime), y compris pour les transports exceptionnels et colis lourds.- Piloter les partenaires et les prestations : élaborer les cahiers des charges, consulter et challenger les transporteurs et logisticiens, négocier les prestations et suivre leur performance.- Optimiser la performance économique et opérationnelle : analyser les coûts logistiques, comparer les scénarios, identifier les risques et proposer des solutions d'optimisation intégrant les enjeux de délais, capacités, sécurité et décarbonation.- Accompagner les équipes projets : coordonner les interfaces entre travaux, achats, fournisseurs et prestataires logistiques, et présenter à la direction de projet des recommandations argumentées pour éclairer les décisions stratégiques. De formation supérieure en logistique, transport, supply chain ou ingénierie, vous justifiez d'au moins 10 ans d'expérience dans le pilotage logistique de projets complexes et de grande envergure.Vous avez impérativement conçu ou fortement contribué à l'élaboration d'un plan logistique projet, et maîtrisez la gestion de flux industriels ou de chantier représentant des volumes importants.Vous disposez d'une solide expérience des interfaces entre équipes travaux, fournisseurs, transporteurs, logisticiens et achats.Au-delà de votre expertise technique, vous êtes capable de challenger les solutions proposées, d'en analyser les impacts économiques et opérationnels et de présenter des scénarios argumentés à une direction de projet.Votre vision globale, votre capacité d'anticipation, votre leadership transversal et votre…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-08",
     "sources": [
       "Adzuna",
@@ -24108,9 +24251,9 @@
     "notes": "À propos de Chausson Matériaux Et si vous rejoigniez la première entreprise indépendante de distribution de matériaux de construction en France ? Chausson Matériaux, c'est une aventure familiale qui a démarré en 1921 et qui ne cesse de se développer depuis lors. Avec l’intégration de Frans Bonhomme Chausson TP, spécialiste des réseaux et infrastructures, le groupe renforce son expertise et sa proximité sur l’ensemble du territoire. Notre ambition : vous accompagner, vous former et vous offrir d…\nTemps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-08",
     "sources": [
       "Adzuna"
@@ -24183,10 +24326,10 @@
     "notes": "...Agence de Travail temporaire recrute pour l'un de ses clients un(e) Assistant(e) Logistique pour leur service financier\nLe poste est à pourvoir...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-08T17:13:06.806133+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Jooble"
@@ -24631,9 +24774,9 @@
     "notes": "METALINE est une ESN spécialisée dans l’infogérance, les services managés, le Data Center et le Digital Work Place. Fondée avec l’ambition d’accompagner les entreprises dans la gestion et l’optimisation de leurs infrastructures IT, METALINE a su évoluer pour répondre aux enjeux technologiques d’aujourd’hui et de demain. Dans le cadre de notre croissance et pour répondre aux besoins spécifiques de l’un de nos clients, nous recherchons un.e TECHNICIEN LOGISTIQUE IT & GESTION DE STOCK (H/F/X)pour …\nContrat indiqué : CDI | Salaire affiché par l’annonce : 27000–28000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T08:37:21.842398+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Adzuna"
@@ -25266,9 +25409,9 @@
     "notes": "Une bonne maîtrise de SAP Surtout, vous ne vous contentez pas de produire et d'analyser des chiffres. Vous aimez aller au contact des opérationnels, comprendre leurs métiers et les challenger avec discernement. Vous avez l'aplomb pour défendre vos analyses face à des interlocuteurs de haut niveau, tout en sachant écouter, confronter les points de vue et vous remettre en question. Autonome et force de proposition, vous menez plusieurs sujets de front et vous inscrivez naturellement dans une dyna…\nContrat indiqué : CDI",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-08",
     "sources": [
       "Adzuna"
@@ -25602,9 +25745,9 @@
     "notes": "CONTEXTE L'organisation générale de notre logistique centrale de produits finis s'articule autour de deux entrepôts, l'un en propre sur le site de Bobigny, et l'autre presté dans le Loiret. Selon son \" métier \", le produit fini prend le chemin de l'un ou l'autre des entrepôts pour être contrôlé, conditionné et distribué. La Direction Logistique d'Hermès Commercial s'organise en 2 Directions : La Direction des Opérations Logistiques qui opère la distribution des produits finis Hermès hors Parfum…\nContrat indiqué : CDI | Temps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-08",
     "sources": [
       "Adzuna"
@@ -26161,9 +26304,9 @@
     "notes": "Qui sommes-nous ? Trescal, c'est le leader mondial des services de métrologie pour tous les secteurs industriels. Nous offrons à nos 70 000 clients une solution unique pour l'étalonnage, la réparation, la qualification, la validation et la gestion des instruments de mesure à travers le monde. Groupe international de plus de 5 000 collaborateurs répartis dans 30 pays et en croissance de 15 % par an, nous recrutons près de 700 techniciens, administratifs, logisticiens et fonctions support chaque …\nTemps indiqué : temps plein | Salaire affiché par l’annonce : 23000–29000",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Adzuna"
@@ -26847,10 +26990,10 @@
     "notes": "Je suis Florian Boutin, consultant au sein du cabinet de recrutement Fed Supply, spécialisé dans le recrutement des métiers de la Supply Chain : ADV, Import-Export, Logistique, Achats, Approvisionnement et Service Clients. J'accompagne actuellement l'un de mes clients dans le recrutement d'un Coordinateur Logistique H/F en CDI. Je suis Florian Boutin, consultant au sein du cabinet de recrutement Fed Supply, spécialisé dans le recrutement des métiers de la Supply Chain : ADV, Import-Export, Logi…\nContrat indiqué : CDI | Temps indiqué : temps plein | Salaire affiché par l’annonce : 45000–50000",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-07T10:26:06.900697+00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-07",
     "sources": [
       "Jooble",
@@ -27064,10 +27207,10 @@
     "notes": "Ici, chacun a son rôle à jouer. Tu commences quand ? Missions: Manager de proximité, tu es responsable de l'organisation de la zone logistique et ZRM. Pour ce faire, tu : - organises les différentes étapes de la logistique (réception, livraison et mise en rayon dans la zone de retrait de marchandises) afin de garantir une mise à disposition efficace des produits - veilles à la fluidité des entrées et sorties de marchandises (respect des délais de mise à disposition des produits, qualité du stoc…",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-04T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-06",
     "sources": [
       "Jooble",
@@ -27206,10 +27349,10 @@
     "notes": "Dans le cadre du suivi et de l'optimisation de nos stocks et de nos capacités de stockage, nous recherchons un(e) : Coordinateur(trice) Stocks et Entrepôts H/F/X CDD de 12 mois Basé(e) à Ivry-sur-Seine (94) Rattaché(e) au Head of Flows and Stock, vous contribuez à la fiabilité des stocks et à l'optimisation des capacités de stockage de nos plateformes logistiques. En lien avec les équipes Planification, Logistique, Qualité et Commerce, vous assurez le suivi des stocks à risque, participez à la …",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-02T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-03",
     "sources": [
       "Jooble",
@@ -27884,9 +28027,9 @@
     "notes": "Responsable Logistique Votre Team Nous rejoindre, c’est choisir l’entreprise de sport la plus dynamique de France ! Nous ne faisons pas que vendre du sport, nous sommes avant tout engagés pour le sport. Depuis bientôt 100 ans, l’ensemble des membres de la famille INTERSPORT agit pour rendre le sport toujours plus accessible, plus solidaire et plus durable pour mieux vivre ensemble. Chacun de nos 300 entrepreneurs et plus de 19 000 collaborateurs qui composent notre coopérative de 938 magasins p…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-08",
     "sources": [
       "Adzuna",
@@ -27921,9 +28064,9 @@
     "notes": "Stockiste - Temps Plein (CDI) Prenez part à une histoire emblématique. TOMMY HILFIGER est le lieu où créativité, ambition et style moderne se rencontrent pour façonner l'avenir. Apportez vos idées, osez voir grand et rejoignez une marque internationale portée par l'énergie et l'innovation. Si vous souhaitez faire évoluer votre carrière, influencer la culture et laisser votre empreinte, Tommy est l'endroit idéal. Découvrez l'univers de TOMMY HILFIGER ici : YouTube, Instagram, TikTok.YouTubeInsta…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-08",
     "sources": [
       "Adzuna",
@@ -27993,10 +28136,10 @@
     "notes": "Stockiste 35h H/F - Paris Volontairement éloignées des standards, les boutiques Sessùn sont pensées comme des lieux à l’accueil chaleureux, en parfaite harmonie avec notre sens esthétique et éthique, dans lesquels on vient s’habiller mais également s’inspirer. Elles sont le reflet de l’art de vivre Sessùn. Gérer le stock magasin et optimiser la réserve • Assurer la réception de marchandises en procédant aux vérifications du destinataire et en effectuant des opérations de contrôle qualité nécess…",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-03T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-06",
     "sources": [
       "Jooble",
@@ -28027,13 +28170,13 @@
     "category": "stock",
     "date": "",
     "url": "https://fr.jooble.org/desc/-3600274253793542175?ckey=agent+logistique+hospitalier&rgn=23044&pos=36&groupId=-806202109&elckey=-6097945164836201241&p=1&aq=-5228794929573277347&cid=843&jobAge=105&brelb=100&bscr=33.812996&scr=33.812996",
-    "notes": "Quels challenges allez-vous relever avec nous ?\nL’Agent Logistique alterne entre travail en agence et livraison chez le client. Le périmètre géographique...\nType indiqué : Temps plein | Salaire indiqué : 23k € a 29k €/an",
+    "notes": "Quels challenges allez-vous relever avec nous ?\nL' Agent Logistique alterne entre travail en agence et livraison chez le client. Le périmètre géographique...\nType indiqué : Temps plein | Salaire indiqué : 23k € a 29k €/an",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-08T04:28:33.993000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -28282,9 +28425,9 @@
     "notes": "Dans un contexte d'hyper-croissance, l’équipe LA FAMILLE se structure pour continuer à évoluer. Nous recherchons aujourd’hui notre futur(e) Responsable Logistique, pour piloter au quotidien notre activité Traiteur / Corporate Events pour notre site à Gennevilliers (92). Missions : MANAGEMENT Véritable garant du climat social, vous êtes le relais entre la production, la direction commerciale et le reste des services de la société. Vous encadrez et managez une équipe de 20 pers. (préparateurs de …",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-08",
     "sources": [
       "Adzuna",
@@ -28679,11 +28822,146 @@
     "notes": "...hôtellerie-restauration, vous justifiez d’une expérience réussie en tant qu’ Économe ou Gestionnaire de stocks dans le secteur de la restauration ou de l’...",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-08T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 10.5,
+    "trajetMin": 30,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#3C91DC",
+        "fg": "#FFFFFF",
+        "n": "RER B"
+      }
+    ]
+  },
+  {
+    "id": "jooble_41bd60bb85dc644d",
+    "title": "Magasinier (H/F)",
+    "company": "Mairie de TRAPPES",
+    "location": "République",
+    "dept": "",
+    "contract": "À vérifier",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/-8016273814994461324?ckey=magasinier&rgn=23079&pos=13&groupId=3516&elckey=1186599335844280261&p=1&aq=-2445915296830475517&cid=843&jobAge=87&brelb=100&bscr=57.58593&scr=57.58593",
+    "notes": "...Profils recherchés\n* Diplôme : CAP Opérateur logistique, Vendeur- magasinier, Agent d'entreposage ou expérience équivalente.\n* Compétences clés...\nType indiqué : Temps plein",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-08T00:00:00",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-11",
+    "sources": [
+      "Jooble"
+    ]
+  },
+  {
+    "id": "jooble_35310122451a17de",
+    "title": "MAGASINIER POLYVALENT H/F",
+    "company": "Autodistribution",
+    "location": "Sannois, Val-d'Oise",
+    "dept": "95",
+    "contract": "À vérifier",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/4191628102940534547?ckey=magasinier&rgn=23079&pos=21&groupId=3516&elckey=1186599335844280261&p=1&aq=-2445915296830475517&cid=843&jobAge=87&brelb=110&bscr=56.992874&scr=56.992874",
+    "notes": "...Le poste de MAGASINIER POLYVALENT H/F\nRejoignez un acteur clé de la pièce auto\nNous recrutons pour notre enseigne FRADIS:\nMagasinier Polyvalent...\nType indiqué : Temps plein",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-08T00:00:00",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-11",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 18.7,
+    "trajetMin": 61,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#D2D200",
+        "fg": "#000000",
+        "n": "Ligne J"
+      }
+    ]
+  },
+  {
+    "id": "jooble_a23aaa64fa709e1a",
+    "title": "Magasinier H/F",
+    "company": "Intersport",
+    "location": "Gennevilliers, Hauts-de-Seine",
+    "dept": "92",
+    "contract": "À vérifier",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/-4647565006193866441?ckey=magasinier&rgn=23079&pos=23&groupId=3516&elckey=-6475976035732440783&p=1&aq=-5980329928606390537&cid=843&jobAge=105&brelb=100&bscr=57.5448&scr=57.5448",
+    "notes": "Magasinier H/F\nVotre Team\nNous rejoindre, c’est choisir l’entreprise de sport la plus dynamique de France !\nNous ne faisons pas que vendre du sport,...",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-08T00:00:00",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-12",
+    "sources": [
+      "Jooble"
+    ],
+    "km": 14.1,
+    "trajetMin": 56,
+    "trajetLignes": [
+      {
+        "bg": "#A0006E",
+        "fg": "#FFFFFF",
+        "n": "RER E"
+      },
+      {
+        "bg": "#82C8E6",
+        "fg": "#000000",
+        "n": "M13"
+      },
+      {
+        "bg": "#FFBE00",
+        "fg": "#000000",
+        "n": "Bus 235"
+      }
+    ]
+  },
+  {
+    "id": "jooble_c41fc6a8f3d1f64d",
+    "title": "PIC SCB MD - Magasinier H/F",
+    "company": "Entreprise à vérifier",
+    "location": "Paris",
+    "dept": "75",
+    "contract": "Intérim",
+    "category": "stock",
+    "date": "",
+    "url": "https://fr.jooble.org/desc/5768431194525123877?ckey=stock+associate&rgn=22497&pos=13&groupId=17867&elckey=-2812153877818539148&p=1&aq=-37371977834145924&cid=843&jobAge=17&brelb=110&bscr=189.1013&scr=189.1013",
+    "notes": "...Plateforme).\nLe recrutement d'un magasinier H/F pour une durée de six mois... ...un grade d'Agent des Services Hospitaliers Qualifié (ASHQ) au 1er échelon...\nType indiqué : Intérimaire | Salaire indiqué : 2 249 €",
+    "status": "À examiner",
+    "source": "Jooble",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
+    "demo": false,
+    "updated": "2026-12-08T00:00:00",
+    "lastSeen": "2026-12-15",
+    "created": "2026-12-08",
     "sources": [
       "Jooble"
     ],
@@ -28735,141 +29013,6 @@
         "bg": "#640082",
         "fg": "#FFFFFF",
         "n": "M14"
-      }
-    ]
-  },
-  {
-    "id": "jooble_41bd60bb85dc644d",
-    "title": "Magasinier (H/F)",
-    "company": "Mairie de TRAPPES",
-    "location": "République",
-    "dept": "",
-    "contract": "À vérifier",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-8016273814994461324?ckey=magasinier&rgn=23079&pos=13&groupId=3516&elckey=1186599335844280261&p=1&aq=-2445915296830475517&cid=843&jobAge=87&brelb=100&bscr=57.58593&scr=57.58593",
-    "notes": "...Profils recherchés\n* Diplôme : CAP Opérateur logistique, Vendeur- magasinier, Agent d'entreposage ou expérience équivalente.\n* Compétences clés...\nType indiqué : Temps plein",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-08T00:00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-11",
-    "sources": [
-      "Jooble"
-    ]
-  },
-  {
-    "id": "jooble_35310122451a17de",
-    "title": "MAGASINIER POLYVALENT H/F",
-    "company": "Autodistribution",
-    "location": "Sannois, Val-d'Oise",
-    "dept": "95",
-    "contract": "À vérifier",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/4191628102940534547?ckey=magasinier&rgn=23079&pos=21&groupId=3516&elckey=1186599335844280261&p=1&aq=-2445915296830475517&cid=843&jobAge=87&brelb=110&bscr=56.992874&scr=56.992874",
-    "notes": "...Le poste de MAGASINIER POLYVALENT H/F\nRejoignez un acteur clé de la pièce auto\nNous recrutons pour notre enseigne FRADIS:\nMagasinier Polyvalent...\nType indiqué : Temps plein",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-08T00:00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-11",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 18.7,
-    "trajetMin": 61,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#D2D200",
-        "fg": "#000000",
-        "n": "Ligne J"
-      }
-    ]
-  },
-  {
-    "id": "jooble_a23aaa64fa709e1a",
-    "title": "Magasinier H/F",
-    "company": "Intersport",
-    "location": "Gennevilliers, Hauts-de-Seine",
-    "dept": "92",
-    "contract": "À vérifier",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-4647565006193866441?ckey=magasinier&rgn=23079&pos=23&groupId=3516&elckey=-6475976035732440783&p=1&aq=-5980329928606390537&cid=843&jobAge=105&brelb=100&bscr=57.5448&scr=57.5448",
-    "notes": "Magasinier H/F\nVotre Team\nNous rejoindre, c’est choisir l’entreprise de sport la plus dynamique de France !\nNous ne faisons pas que vendre du sport,...",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-08T00:00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-12",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 14.1,
-    "trajetMin": 56,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#82C8E6",
-        "fg": "#000000",
-        "n": "M13"
-      },
-      {
-        "bg": "#FFBE00",
-        "fg": "#000000",
-        "n": "Bus 235"
-      }
-    ]
-  },
-  {
-    "id": "jooble_c41fc6a8f3d1f64d",
-    "title": "PIC SCB MD - Magasinier H/F",
-    "company": "Entreprise à vérifier",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "Intérim",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/5768431194525123877?ckey=stock+associate&rgn=22497&pos=13&groupId=17867&elckey=-2812153877818539148&p=1&aq=-37371977834145924&cid=843&jobAge=17&brelb=110&bscr=189.1013&scr=189.1013",
-    "notes": "...mois\nRéorganisation et gestion du magasin\nLa plateforme logistique et technique de l' AP-HP regroupe le Service central des ambulances (SCA), le...\nType indiqué : Intérimaire | Salaire indiqué : 2 249 €",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-08T00:00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-08",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
       }
     ]
   },
@@ -29551,19 +29694,19 @@
     "trajetMin": 74,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "RER A",
         "bg": "#FF1400",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER A"
       },
       {
-        "n": "Bus 2235",
         "bg": "#D282BE",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "Bus 2235"
       }
     ]
   },
@@ -29813,9 +29956,9 @@
     "notes": "DESCRIPTIONVous êtes passionné par l'univers du luxe et avez une expérience en tant que préparateur/rice de commandes, magasinier/e ou dans un métier connexe ? Nous avons une mission pour vous !Le Groupe Piment, Expert en recrutement, recherche pour l'un de ses collaborateurs, un Groupe spécialisé dans la fabrication de lunettes de Luxe, un Gestionnaire de stocks H/F.Conditions :Mission intérim 18 mois avec premier contrat de 2 semaines renouvelableRémunération : 13.51€ de l'heureDémarrage04/01/2027Missions :- Gestion des entrées et des sorties de stock : Veiller à l'enregistrement et à la traçabilité des produits entrants et sortants.- Pesée et comptage des composants : Assurer la pesée et le comptage des marchandises et composants avec précision.- Gestion des inventaires et des stocks sur SAP : Suivi quotidien des stocks sur le logiciel SAP, gestion des inventaires et mise à jour des informations en temps réel.PROFIL ATTENDUCompétences souhaitées :- Niveau d'études : type Bac Pro Logistique ou BTS Logistique- Expérience : Une expérience préalable en logistique- Compétences : Maîtrise des logiciels de gestion des stocks, notamment SAPINFORMATIONS COMPLÉMENTAIRESPremier contrat de 2 semaines reconductibleMission 18 moisDémarrage rapide",
     "status": "À examiner",
     "source": "EURES",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-08",
     "sources": [
       "EURES",
@@ -29825,19 +29968,19 @@
     "trajetMin": 64,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "RER A",
         "bg": "#FF1400",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER A"
       },
       {
-        "n": "Bus 435",
         "bg": "#FF5A00",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "Bus 435"
       }
     ]
   },
@@ -29907,14 +30050,14 @@
     "trajetMin": 70,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "Ligne H",
         "bg": "#6E491E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "Ligne H"
       }
     ]
   },
@@ -30274,10 +30417,10 @@
     "notes": "...immobilier. Elle gère les activités de logistique et de sûreté.\nAu sein de la DPDD,... ...sûreté...). Il est composé de 38 agents, répartis sur les campus de...\nSalaire indiqué : 1 600 € a 1 665 €",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-07T17:40:43.440000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-13",
     "sources": [
       "Jooble"
@@ -30656,14 +30799,14 @@
     "trajetMin": 48,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "RER B",
         "bg": "#3C91DC",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER B"
       }
     ]
   },
@@ -30693,14 +30836,14 @@
     "updated": "2026-11-17T17:50:00.293000",
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "Bus 114",
         "bg": "#82DC73",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "Bus 114"
       }
     ]
   },
@@ -30738,10 +30881,10 @@
     "notes": "SINTEL recherche pour l'un de ses clients, Maison française de Haute Couture, un Stockiste Matières Premières H/F Au sein de l'Atelier, vous aurez pour principales missions : - Réception des matières premières (déchargement, contrôle quantité) - Effectuer un contrôle visuel des matières pour détecter d'éventuels dommages ou non-conformités, signaler les anomalies - Enregistrer les réceptions dans le système informatique - Apposer les étiquettes d'identification et de traçabilité sur les matière…\nTemps indiqué : temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-11-27T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-11-28",
     "sources": [
       "Jooble",
@@ -30797,10 +30940,10 @@
     "notes": "Simon de Cyrène : une grande aventure humaine !Vous croyez qu'une société juste et fraternelle se construit dans la rencontre de l'autre et le partage de nos différences ? Venez partager votre richesse !Rejoignez Simon de Cyrène Vanves et changez des vies en soutenant des personnes en situation de handicap à vivre pleinement leur quotidien tout en leur offrant un espoir de vie.A Vanves, nous avons 5 maisons en cœur de ville.Vos missionsDans le respect des règles diététique et des règles d'hygiène, le cuisinier-économe élabore les menus et prépare les repas communautaires, les repas partagés et les repas festifs,:Réaliser les commandes auprès des fournisseurs dans le respect du cadre budgétaire.Préparer, recevoir et distribuer les commandes alimentaires (produits frais, surgelés, épicerie) pour les appartements et les studios satellites ainsi que celles nécessaires pour la communauté.Préparer, réceptionner et distribuer les commandes.Gérer les stocks alimentaires.Participer à la gestion du petit matériel hôtelier.Assurer des tâches annexes.Animer des ateliers cuisines hebdomadaires au sein de l'établissement en incluant les résidents et les professionnels. Aider chaque cohabitant à vivre les joies et les richesses du quotidien.PROFIL RECHERCHE :Titulaire minimum d'un CAP cuisineJeune diplômé acceptéExcellentes qualités relationnellesBonne connaissance des outils bureautiquesConnaissance du milieu du handicap et idéalement des publics cérébrolésés serait un plusLes avantages :Partie de la mutuelle prise en charge par l'employeur50% de remboursement de Pass Navigo",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-03T09:50:29.957000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-04",
     "sources": [
       "Jooble",
@@ -30810,19 +30953,19 @@
     "trajetMin": 57,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "M13",
         "bg": "#82C8E6",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "M13"
       },
       {
-        "n": "Ligne N",
         "bg": "#00A092",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "Ligne N"
       }
     ]
   },
@@ -31177,19 +31320,19 @@
     "trajetMin": 55,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "RER D",
         "bg": "#00643C",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER D"
       },
       {
-        "n": "M1",
         "bg": "#FFBE00",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "M1"
       }
     ]
   },
@@ -31374,14 +31517,14 @@
     "trajetMin": 37,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "Bus 303",
         "bg": "#6E6E00",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "Bus 303"
       }
     ]
   },
@@ -31824,24 +31967,24 @@
     "trajetMin": 81,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "M13",
         "bg": "#82C8E6",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "M13"
       },
       {
-        "n": "T6",
         "bg": "#FF1400",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "T6"
       },
       {
-        "n": "Bus CLAM",
         "bg": "#FFBE00",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "Bus CLAM"
       }
     ]
   },
@@ -31934,19 +32077,19 @@
     "trajetMin": 73,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "RER D",
         "bg": "#00643C",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER D"
       },
       {
-        "n": "Bus 430",
         "bg": "#A50034",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "Bus 430"
       }
     ]
   },
@@ -33053,19 +33196,19 @@
     "trajetMin": 58,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "RER A",
         "bg": "#FF1400",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER A"
       },
       {
-        "n": "Bus 467",
         "bg": "#6E6E00",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "Bus 467"
       }
     ]
   },
@@ -33339,14 +33482,14 @@
     "trajetMin": 39,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "Ligne J",
         "bg": "#D2D200",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "Ligne J"
       }
     ]
   },
@@ -33555,19 +33698,19 @@
     "trajetMin": 55,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "RER D",
         "bg": "#00643C",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER D"
       },
       {
-        "n": "Bus 133",
         "bg": "#82DC73",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "Bus 133"
       }
     ]
   },
@@ -33860,9 +34003,9 @@
     "notes": "Présentation du site; UPS est un acteur majeur du transport express et de la logistique internationale. Ses plateformes logistiques assurent la réception, le tri, le stockage temporaire et l'expédition de colis et de marchandises, dans le cadre d'activités de transport et de distribution. UPS Charenton Adresse : 15 rue du Nouveau Bercy, 94220 Charenton-le-Pont * 1 Maître-Chien (MC) * CDI temps partiel * Tous les dimanches et jours fériés de 12h00 à 23h59 * 48 h/mois (72 h/mois en décembre) * Co…\nContrat indiqué : CDI",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-09",
     "sources": [
       "Adzuna"
@@ -33871,19 +34014,19 @@
     "trajetMin": 55,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "M5",
         "bg": "#FF5A00",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "M5"
       },
       {
-        "n": "M8",
         "bg": "#D282BE",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "M8"
       }
     ]
   },
@@ -34691,13 +34834,13 @@
     "category": "stock",
     "date": "",
     "url": "https://fr.jooble.org/desc/5226271968096565818?ckey=stockiste&rgn=22497&pos=202&groupId=2177&elckey=-6480914037850788366&p=5&aq=2678081354354921487&cid=843&jobAge=217&brelb=100&bscr=39.516388&scr=39.516388",
-    "notes": "...une enseigne reconnue dans l'univers de la cosmétique naturelle, un Agent de stock H/F pour renforcer l'équipe du magasin situé à Opéra.\nLe poste...\nType indiqué : Intérimaire | Salaire indiqué : 12.51 € a 15 €/heure",
+    "notes": "...enseigne reconnue dans l'univers de la cosmétique naturelle, un Agent de stock H/F pour renforcer l'équipe du magasin situé à Opéra.\nLe poste est...\nType indiqué : Intérimaire | Salaire indiqué : 12.51 € a 15 €/heure",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-11-22",
     "sources": [
       "Jooble"
@@ -34714,628 +34857,6 @@
         "bg": "#FF5A00",
         "fg": "#000000",
         "n": "Bus 26"
-      }
-    ]
-  },
-  {
-    "id": "jooble_8f97a6998f43970f",
-    "title": "LOGISTICIEN (H/F)",
-    "company": "AXION TERTIAIRE NORD",
-    "location": "Saint-Denis",
-    "dept": "93",
-    "contract": "Intérim",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/4943860576781725689?ckey=logisticien&rgn=22497&pos=4&groupId=23996&elckey=8891065353869885876&p=1&aq=7127896509705729374&cid=843&jobAge=111&brelb=100&bscr=116.275475&scr=116.275475",
-    "notes": "...Votre mission:\nAXION recherche en urgence pour l'un de ses clients un LOGISTICIEN H/F\nVos missions :\nGestion des stocks :\n- Suivi des entrées...\nType indiqué : Intérimaire",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-11",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 9.9,
-    "trajetMin": 49,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#82C8E6",
-        "fg": "#000000",
-        "n": "M13"
-      }
-    ]
-  },
-  {
-    "id": "jooble_4088019f4ae0075f",
-    "title": "Responsable logistique (F/H)",
-    "company": "Actual Talent Paris support 2",
-    "location": "Colombes, Hauts-de-Seine",
-    "dept": "92",
-    "contract": "À vérifier",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-6019055930155107137?ckey=responsable+logistique+h%c3%b4pital&rgn=22497&pos=16&groupId=-731367512&elckey=-1258715814399228168&p=1&aq=-7245295078531635608&cid=843&jobAge=111&brelb=100&bscr=64.65454&scr=64.65454",
-    "notes": "...cadre de notre développement, nous recherchons notre futur(e) Responsable Logistique Événementiel H/F pour piloter notre plateforme logistique.\nSous...\nType indiqué : Temps plein | Salaire indiqué : 50k €/an",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-11",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 17.2,
-    "trajetMin": 52,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#D2D200",
-        "fg": "#000000",
-        "n": "Ligne J"
-      }
-    ]
-  },
-  {
-    "id": "jooble_32b8348cd73e99fd",
-    "title": "Agent Polyvalent (H/F) en Gestion des Stocks",
-    "company": "Tecxell intérim",
-    "location": "Villeneuve-le-Roi, Val-de-Marne",
-    "dept": "94",
-    "contract": "À vérifier",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/2080592758445694720?ckey=employ%c3%a9+de+stock&rgn=23044&pos=10&groupId=496169822&elckey=8683052715662288091&p=1&aq=-4887167812312735265&cid=843&jobAge=29&brelb=100&bscr=76.62257&scr=76.62257",
-    "notes": "Notre agence recherche un Agent Polyvalent (H/F) en Gestion des Stocks pour notre client positionné dans le domaine agro-alimentaire sur le bassin de...\nType indiqué : Temps plein | Salaire indiqué : 12.31 € a 12.55 €/heure",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-05",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 18.3,
-    "trajetMin": 69,
-    "trajetLignes": [
-      {
-        "n": "RER E",
-        "bg": "#A0006E",
-        "fg": "#FFFFFF"
-      },
-      {
-        "n": "RER B",
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF"
-      },
-      {
-        "n": "RER C",
-        "bg": "#FFBE00",
-        "fg": "#000000"
-      }
-    ]
-  },
-  {
-    "id": "jooble_053716787fca911d",
-    "title": "Coordinateur Logistique H/F",
-    "company": "Fed Finance",
-    "location": "Bobigny, 93000",
-    "dept": "93",
-    "contract": "À vérifier",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-4480016883257232700?ckey=logisticien&rgn=22497&pos=44&groupId=23996&elckey=8891065353869885876&p=1&aq=7127896509705729374&cid=843&jobAge=111&brelb=100&bscr=23.86494&scr=23.86494",
-    "notes": "...contribuez à la planification des besoins, au suivi des stocks et à la coordination des flux afin de garantir la disponibilité des produits.\nVos...\nType indiqué : Temps plein | Salaire indiqué : 45k € a 50k €/an",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-14",
-    "created": "2026-12-11",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 3.0,
-    "trajetMin": 31,
-    "trajetLignes": [
-      {
-        "bg": "#6E6E00",
-        "fg": "#FFFFFF",
-        "n": "Bus 303"
-      },
-      {
-        "bg": "#0055C8",
-        "fg": "#FFFFFF",
-        "n": "T1"
-      }
-    ]
-  },
-  {
-    "id": "jooble_79d27e7fc2183204",
-    "title": "Chef de Rang H/F",
-    "company": "Dining Rooms",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "À vérifier",
-    "category": "restauration",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/8733697507745020748?ckey=chef+de+rang&rgn=22497&pos=44&groupId=2253&elckey=2008632960998417566&p=1&aq=18245591660339625&cid=843&jobAge=41&brelb=100&bscr=85.55552&scr=85.55552",
-    "notes": "...« Omakase » donne carte blanche au chef et change selon l’arrivage du poisson... ...Assurer la mise en place de son rang et participer à celle de la salle et...\nType indiqué : Temps plein | Salaire indiqué : 24k €/an",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-12T09:25:39.633530+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-12",
-    "created": "2026-12-08",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_12825a51a833f365",
-    "title": "Conseiller de vente - Premier vendeur F/H",
-    "company": "Staffizy Délégation",
-    "location": "Paris 9e",
-    "dept": "75",
-    "contract": "Intérim",
-    "category": "vente",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/4027858173290322114?ckey=vendeuse&rgn=22497&pos=86&groupId=2352&elckey=3759876291533698006&p=2&aq=-4083564547385769850&cid=843&jobAge=51&brelb=100&bscr=47.12546&scr=47.12546",
-    "notes": "A propos de Staffizy Délégation:\nFiliale de Job Link Group, Staffizy Digitale Délégation a pour mission de faire évoluer le recrutement en intérim pour...\nType indiqué : Temps plein | Salaire indiqué : 1 800 € a 2 000 €",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-12T09:25:39.633530+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-12",
-    "created": "2026-12-09",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 31,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#FF5A00",
-        "fg": "#000000",
-        "n": "Bus 26"
-      }
-    ]
-  },
-  {
-    "id": "jooble_d3ebd01c98e5e308",
-    "title": "Conseiller de Vente (Brand Representative)- Westfield Les 4 Temps, Hollister",
-    "company": "Abercrombie and Fitch Co.",
-    "location": "Puteaux, Hauts-de-Seine",
-    "dept": "92",
-    "contract": "À vérifier",
-    "category": "vente",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-3726821917828725510?ckey=conseiller+de+vente&rgn=22497&pos=75&groupId=2352&elckey=-8879455113143083559&p=2&aq=-5883482628493196236&cid=843&jobAge=95&brelb=100&bscr=49.946922&scr=49.946922",
-    "notes": "Conseiller de Vente (Brand Representative)- Westfield Les 4 Temps, Hollister\nJob Description:\nOur Brand Representatives bring...\nSalaire indiqué : 22.4k €/an",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-12T09:25:39.633530+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-12",
-    "created": "2026-12-10",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 17.8,
-    "trajetMin": 37,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#D282BE",
-        "fg": "#000000",
-        "n": "Ligne L"
-      }
-    ]
-  },
-  {
-    "id": "jooble_64c731a050572c09",
-    "title": "Conseiller de Vente - 25H CDI H/F",
-    "company": "H&M",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "CDI",
-    "category": "vente",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-2801313183929190832?ckey=H%26M&rgn=22497&pos=6&groupId=39969&elckey=-7000772549376184759&p=1&aq=-8563663284697270309&cid=843&jobAge=111&relb=110&brelb=110&bscr=92.88394&scr=92.88394&fcmp=1",
-    "notes": "En tant que Conseiller(ère) de Vente, vous êtes les personnes amicales qui accueillent nos clients et incarnent le coeur de notre marque.\nVous aurez...\nType indiqué : Intérimaire",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-12T09:25:39.633530+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-12",
-    "created": "2026-12-11",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_2979b837eb29c3c8",
-    "title": "Conseiller(ère) de vente - 25h CDI h/f/x",
-    "company": "COS",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "CDI",
-    "category": "vente",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-7036010791041852818?ckey=conseiller+de+vente&rgn=23044&pos=91&groupId=2352&elckey=-8930465699484058525&p=2&aq=8284737918053735130&cid=843&jobAge=41&brelb=100&bscr=25.024948&scr=25.024948",
-    "notes": "...situation de handicap.\nDescription du poste\nEn tant que Conseiller( ère) de Vente, vous êtes les personnes amicales qui accueillent nos clients...\nType indiqué : Temps partiel",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-12T09:25:39.633530+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-12",
-    "created": "2026-12-08",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_94cabab5c17bff08",
-    "title": "Conseiller(ère) de vente F/H 35h CDI",
-    "company": "L'Atelier d'Amaya",
-    "location": "Vincennes, Val-de-Marne",
-    "dept": "94",
-    "contract": "CDI",
-    "category": "vente",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-5782210038588850909?ckey=conseiller+de+vente&rgn=23044&pos=23&groupId=2352&elckey=-5617381701254987560&p=1&aq=3351897864019445550&cid=843&jobAge=130&brelb=100&bscr=51.008335&scr=51.008335",
-    "notes": "Ambassadeur - Ambassadrice de notre boutique située rue du Midi à Vincennes, vos missions principales sont les suivantes :\n- Vous accueillez, conseillez...\nType indiqué : Temps plein",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-12T09:25:39.633530+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-12",
-    "created": "2026-12-12",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 6.1,
-    "trajetMin": 37,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#FF1400",
-        "fg": "#FFFFFF",
-        "n": "RER A"
-      }
-    ]
-  },
-  {
-    "id": "jooble_56caf73c1cbe28c8",
-    "title": "Employé de rayon maison - loisirs F/H",
-    "company": "Monoprix.",
-    "location": "Paris 1er",
-    "dept": "75",
-    "contract": "Intérim",
-    "category": "rayon",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-2563514070360552307?ckey=employ%c3%a9+de+r%c3%a9serve&rgn=22497&pos=73&groupId=-681079845&elckey=7415444496845998034&p=2&aq=-2985546722981189715&cid=843&jobAge=31&brelb=100&bscr=49.791225&scr=49.791225",
-    "notes": "...produits de décorations, nos jouets en devenant Employée, employé commercial libre-service caisse au rayon maison - loisirs chez Monoprix.\nNous...\nType indiqué : Temps plein",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-11T14:54:12.461675+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-11",
-    "created": "2026-12-04",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 11.1,
-    "trajetMin": 35,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#640082",
-        "fg": "#FFFFFF",
-        "n": "M14"
-      }
-    ]
-  },
-  {
-    "id": "jooble_7bb9ba0adc6aa536",
-    "title": "Barman - 121.5 € - Evénementiel",
-    "company": "Evénementiel",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "À vérifier",
-    "category": "restauration",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/1404750891131225317?ckey=stockiste+luxe&rgn=22497&pos=99&groupId=1975724412&elckey=-7474811696860306802&p=2&aq=-1279426941257619524&cid=843&jobAge=51&brelb=10&bscr=52.470215&scr=52.470215",
-    "notes": "...Profil recherché :\nExpérience solide en bar à cocktails, palace, hôtel de luxe ou événementiel haut de gamme.\nMaîtrise parfaite des techniques de...\nSalaire indiqué : 121.5 €/jour",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-10T22:27:11.185479+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-10",
-    "created": "2026-12-09",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_394bc9ae5c3e2156",
-    "title": "Chargé(e) de Stock Studio - F/H",
-    "company": "Courir",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "CDD",
-    "category": "stock",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-1888706782070700019?ckey=stockiste&rgn=22497&pos=233&groupId=2177&elckey=-4141156741151955419&p=5&aq=6159116542240278598&cid=843&jobAge=51&brelb=100&bscr=36.83309&scr=36.83309",
-    "notes": "...Description du poste\nLe Groupe Courir, recherche un(e) Chargée de Stock Studio en CDD (1 mois) 25H par semaine dès maintenant.\nVous êtes rattaché...\nType indiqué : Temps partiel",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-10T02:52:57.268539+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-10",
-    "created": "2026-12-09",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_6812a509b61da90b",
-    "title": "Conseiller(ère) de vente - 35h CDI h/f/x",
-    "company": "COS",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "CDI",
-    "category": "vente",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/8213490211898323448?ckey=conseiller+de+vente&rgn=22497&pos=45&groupId=2352&elckey=-416995441444208661&p=1&aq=47286863584546717&cid=843&jobAge=66&brelb=100&bscr=49.42255&scr=49.42255",
-    "notes": "...situation de handicap.\nDescription du poste\nEn tant que Conseiller( ère) de Vente, vous êtes les personnes amicales qui accueillent nos clients...",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-09T17:03:53.366471+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-09",
-    "created": "2026-12-09",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_08e180837c9065fc",
-    "title": "Vendeurs (f/h) - CDI 25h/16h/8h - Tolbiac",
-    "company": "H&M",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "CDI",
-    "category": "vente",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-9221464017760472435?ckey=vendeuse&rgn=23044&pos=136&groupId=2352&elckey=5869373919008641712&p=3&aq=8876091647095133852&cid=843&jobAge=41&brelb=100&bscr=23.613878&scr=23.613878",
-    "notes": "Description du poste\nCE QUE VOUS FEREZ\nEn tant que Vendeur chez H&M, vous jouerez un rôle clé en créant une expérience client exceptionnelle. ...\nType indiqué : Temps partiel | Salaire indiqué : 12.31 €/heure",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-09T02:47:54.097200+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-09",
-    "created": "2026-12-08",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_bafbff3218f1ee06",
-    "title": "Vendeur Boulangerie - 120 € - Boulangerie",
-    "company": "Boulangerie",
-    "location": "Paris",
-    "dept": "75",
-    "contract": "À vérifier",
-    "category": "vente",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-900456898803911713?ckey=vendeuse&rgn=22497&pos=149&groupId=2352&elckey=621140779951449359&p=3&aq=2629643512912371763&cid=843&jobAge=41&brelb=10&bscr=37.539337&scr=37.539337",
-    "notes": "Chez nous, bonne humeur obligatoire !\nTon rôle :\nAccueillir les clients avec le sourire\nAssurer un service rapide, chaleureux et efficace\nVeiller...\nSalaire indiqué : 120 €/jour",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-08T16:56:13.395822+00:00",
-    "demo": false,
-    "updated": "2026-12-07T00:00:00",
-    "lastSeen": "2026-12-08",
-    "created": "2026-12-08",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 10.5,
-    "trajetMin": 30,
-    "trajetLignes": [
-      {
-        "bg": "#A0006E",
-        "fg": "#FFFFFF",
-        "n": "RER E"
-      },
-      {
-        "bg": "#3C91DC",
-        "fg": "#FFFFFF",
-        "n": "RER B"
-      }
-    ]
-  },
-  {
-    "id": "jooble_bf8c053da0117b10",
-    "title": "VENDEUR LIBRE SERVICE (H/F)",
-    "company": "Roady",
-    "location": "Drancy, Seine-Saint-Denis",
-    "dept": "93",
-    "contract": "CDI",
-    "category": "rayon",
-    "date": "",
-    "url": "https://fr.jooble.org/desc/-1381135700043126837?ckey=vendeuse&rgn=23044&pos=22&groupId=2352&elckey=3943373171796844650&p=1&aq=-1819770068336697072&cid=843&jobAge=28&brelb=110&bscr=47.203556&scr=47.203556",
-    "notes": "Nous recherchons pour notre centre ROADY de DRANCYun vendeur en CDI (H/F)\nCe poste est à pourvoir dès que possible.\nRémunération adaptée à votre...\nType indiqué : Temps plein",
-    "status": "À examiner",
-    "source": "Jooble",
-    "collectedAt": "2026-12-11T14:54:12.461675+00:00",
-    "demo": false,
-    "updated": "2026-12-06T21:51:11.001970+00:00",
-    "lastSeen": "2026-12-11",
-    "created": "2026-12-07",
-    "sources": [
-      "Jooble"
-    ],
-    "km": 4.2,
-    "trajetMin": 43,
-    "trajetLignes": [
-      {
-        "bg": "#6E6E00",
-        "fg": "#FFFFFF",
-        "n": "Bus 303"
-      },
-      {
-        "bg": "#FF5A00",
-        "fg": "#000000",
-        "n": "Bus 234"
-      },
-      {
-        "bg": "#0055C8",
-        "fg": "#FFFFFF",
-        "n": "Bus 143"
       }
     ]
   },
@@ -35387,9 +34908,9 @@
     "notes": "Prenez part à une histoire emblématique. Chez Calvin Klein, nous croyons à une culture inclusive et collaborative qui valorise la diversité des perspectives, des parcours et des convictions afin de créer un lien authentique avec nos associates et nos consommateurs. Rejoignez-nous pour avoir un impact significatif sur le monde et bénéficier d'innombrables possibilités de façonner votre avenir. Découvrez l'univers de Calvin Klein ici : YouTube, Instagram, TikTok.YouTube (https://www.youtube.com/c…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-06",
     "sources": [
       "Adzuna"
@@ -35462,9 +34983,9 @@
     "notes": "Stockiste - Temps Partiel (CDD) Prenez part à une histoire emblématique. Chez Calvin Klein, nous croyons à une culture inclusive et collaborative qui valorise la diversité des perspectives, des parcours et des convictions afin de créer un lien authentique avec nos associates et nos consommateurs. Rejoignez-nous pour avoir un impact significatif sur le monde et bénéficier d'innombrables possibilités de façonner votre avenir. Découvrez l'univers de Calvin Klein ici : YouTube, Instagram, TikTok.Yo…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-11",
     "sources": [
       "Adzuna",
@@ -35534,10 +35055,10 @@
     "notes": "...options d’achat omnicanales.\nActuellement, nous recherchons un(e) Stockiste en temps partiel au sein de notre boutique située à Paris Raspail....",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-04T01:16:12.840000",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-04",
     "sources": [
       "Jooble",
@@ -35601,9 +35122,9 @@
     "notes": "Nous recrutons régulièrement sur des postes de Stockiste H/F/X à Paris, nous vous invitons à postuler si vous êtes à l'écoute de ce type d'opportunités. Nous ne manquerons pas de vous recontacter si votre profil nous semble pertinent pour un poste qui viendrait à s'ouvrir. La Mode est l'activité originelle de la Marque. Chaque collection traduit les valeurs chères à Gabrielle Chanel à travers un style unique et audacieux : liberté, féminité, créativité. La Maison CHANEL valorise une création ra…\nTemps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-04",
     "sources": [
       "Adzuna",
@@ -35683,14 +35204,14 @@
     "trajetMin": 35,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "M14",
         "bg": "#640082",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "M14"
       }
     ]
   },
@@ -35707,10 +35228,10 @@
     "notes": "• • • • • • CDD 2MOIS – STOCKISTE (H/F) – GALERIES LAFAYETTE PARIS LA MAISON JACQUEMUS Jacquemus a été fondé par Simon Porte Jacquemus en 2009 à Paris, en France. Dédiée à la mémoire de la mère du créateur, la marque puise son inspiration dans une passion pour la culture. Les collections femme et homme font référence à l’art de vivre à la française et aux gestes universels de beauté, intégrant des influences allant de la photographie d'art aux arts décoratifs, en passant par le cinéma, la peint…",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-01T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-04",
     "sources": [
       "Jooble",
@@ -35757,14 +35278,14 @@
     "trajetMin": 39,
     "trajetLignes": [
       {
-        "n": "RER E",
         "bg": "#A0006E",
-        "fg": "#FFFFFF"
+        "fg": "#FFFFFF",
+        "n": "RER E"
       },
       {
-        "n": "M13",
         "bg": "#82C8E6",
-        "fg": "#000000"
+        "fg": "#000000",
+        "n": "M13"
       }
     ]
   },
@@ -35781,10 +35302,10 @@
     "notes": "...des pertes, RH/légales, opérationnelles et commerciales) et des standards Mango. - Gestion opérationnelle du magasin : Contrôle le maintien des...\nType indiqué : Temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-03T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-12",
     "sources": [
       "Jooble"
@@ -35916,10 +35437,10 @@
     "notes": "Nous recherchons un(e) stockiste pour notre entreprise partenaire, une Maison de Luxe, à Paris. Passionné(e) par l'univers du luxe, vous assurerez la bonne gestion du stock et contribuerez au bon fonctionnement de la boutique. Vos missions : - Réceptionner, contrôler et rentrer les marchandises en stock - Assurer l'ordre et la bonne tenue des stocks - Réapprovisionnement de la surface de vente - Etiquetage et classement des produits - Vérification des documents commerciaux par rapport aux stock…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-12-14T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-05",
     "sources": [
       "Jooble",
@@ -35953,9 +35474,9 @@
     "notes": "Rattaché(e) au Responsable de Boutique, vous jouerez un rôle essentiel dans la gestion des flux de marchandises et contribuerez au bon fonctionnement quotidien du point de vente. À ce titre, vos principales missions seront les suivantes : Réceptionner, contrôler et enregistrer les livraisons ; Assurer le rangement et l'organisation optimale de la réserve ; Réaliser les réassorts quotidiens afin de garantir la disponibilité des produits en surface de vente ; Préparer les transferts, retours et e…\nContrat indiqué : CDD ou mission | Temps indiqué : temps plein",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-05",
     "sources": [
       "Adzuna"
@@ -36023,9 +35544,9 @@
     "notes": "Prenez part à une histoire emblématique. Chez Calvin Klein, nous croyons à une culture inclusive et collaborative qui valorise la diversité des perspectives, des parcours et des convictions afin de créer un lien authentique avec nos associates et nos consommateurs. Rejoignez-nous pour avoir un impact significatif sur le monde et bénéficier d'innombrables possibilités de façonner votre avenir. Découvrez l'univers de Calvin Klein ici : YouTube, Instagram, TikTok.YouTube (https://www.youtube.com/c…",
     "status": "À examiner",
     "source": "Adzuna",
-    "collectedAt": "2026-12-14T17:07:33.069742+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-03",
     "sources": [
       "Adzuna"
@@ -36132,13 +35653,13 @@
     "category": "stock",
     "date": "",
     "url": "https://fr.jooble.org/desc/7252831877295072363?ckey=stockiste&rgn=23044&pos=67&groupId=2177&elckey=-7982905353259896091&p=2&aq=5367957783926299136&cid=843&jobAge=32&brelb=100&bscr=41.303673&scr=41.303673",
-    "notes": "...Paris .\nPoste à pourvoir dès maintenant.\nLe/La Gestionnaire de stocks assure le flux physique des produits à l’intérieur de son point de vente...",
+    "notes": "...modernité durable.\nDescription du poste\nBompard recherche un/une Stockiste Grand Magasin en CDI temps partiel (17,5H) à Paris .\nPoste à...",
     "status": "À examiner",
     "source": "Jooble",
-    "collectedAt": "2026-12-14T14:07:28.574093+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
     "updated": "2026-11-30T00:00:00",
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-12-01",
     "sources": [
       "Jooble"
@@ -36171,9 +35692,9 @@
     "notes": "LA MAISON JACQUEMUS\nJacquemus a été fondée par Simon Porte Jacquemus en 2009 à Paris, en France.\nDédiée à la mémoire de la mère du créateur, la marque puise son inspiration dans une passion pour la culture. Les collections femme et homme font référence à l'art de vivre à la française et aux gestes universels de beauté, intégrant des influences allant de la photographie d'art aux arts décoratifs, en passant par le cinéma, la peinture et la sculpture.\nAu fil des années, Jacquemus a mis en scène ses défilés dans des lieux uniques et inattendus, notamment une piscine parisienne, le Musée Picasso, un champ de lavande en Provence, un champ de blé aux abords de Paris, un marais salant en Camargue et une plage à Hawaï. Plus récemment, la marque a investi des lieux tels que le canal du Château de Versailles (Le Chouchou), la Fondation Maeght (Les Sculptures), la Casa Malaparte (La Casa) et l'appartement parisien d'Auguste Perret (La Croisière).\nBasé dans le 8ᵉ arrondissement de Paris, Jacquemus est une maison de mode indépendante comptant plus de 300 employés. Réputée pour sa forte présence numérique et son expansion internationale, la marque a développé des expériences de vente innovantes à travers le monde avant d'ouvrir son premier flagship permanent au 58 Avenue Montaigne à Paris en 2022. Depuis, des boutiques ont été ouvertes à New York (SoHo) et Londres (New Bond Street).\nVOTRE ROLE\nRattaché(e) au service tissu, vous travaillerez en direct avec la Chargée d’achat au sein de la collection PAP, HOMME & FEMME.\nVOS MISSIONS\n1- RECEPTION MATIERES PREMIERES\nGestion des entrées et sorties de stock tissus et composant\nSuivi des livraisons en lien avec la Responsable achat\nSuivi des boards tissus et composants tout au long des collections\nRéception des tissus et composants\n2 – REFERENCEMENTS\nCodification des rouleaux et tirelles\nClassification et rangement au sein du stock\n3- SORTIE DES MATIERES PREMIERES\nPréparation des pochettes\nInventaire au quotidien\n4- GESTION DE STOCK\nRoulement de stock\nArchivage\nEn charge du réassort sur les matières premières permanentes\nVOTRE PROFIL\nExpérience de deux ans au sein d’un stock tissu et composant nécessaire\nRigoureux, méthodique, curieux, organisé\nSens des priorités\nMaitrise pack office et de l’anglais\nLe poste est situé rue de Lisbonne dans le 8è arrondissement de Paris.\nType indiqué : CDI",
     "status": "À examiner",
     "source": "Lever",
-    "collectedAt": "2026-12-14T20:37:22.537888+00:00",
+    "collectedAt": "2026-12-15T00:07:26.008045+00:00",
     "demo": false,
-    "lastSeen": "2026-12-14",
+    "lastSeen": "2026-12-15",
     "created": "2026-11-26",
     "sources": [
       "Lever"

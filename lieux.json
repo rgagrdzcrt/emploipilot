@@ -289,6 +289,7 @@
   "min": 8,
   "minAt": "2026-12-14"
  },
+ "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "from": "48.894275,2.479501",
   "km": 13.5,
@@ -357,6 +358,33 @@
   "lon": 2.31641,
   "min": 52,
   "minAt": "2026-12-14"
+ },
+ "brie-comte-robert||77": {
+  "dept": "77",
+  "from": "48.894275,2.479501",
+  "km": 24.9,
+  "label": "Brie-Comte-Robert",
+  "lat": 48.68978,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#FF1400",
+    "fg": "#FFFFFF",
+    "n": "RER A"
+   },
+   {
+    "bg": "#00643C",
+    "fg": "#FFFFFF",
+    "n": "Bus 3121"
+   }
+  ],
+  "lon": 2.61659,
+  "min": 102,
+  "minAt": "2026-12-15"
  },
  "bussy-saint-georges||77": {
   "dept": "77",
@@ -472,6 +500,16 @@
   "lon": 2.60037,
   "min": 37,
   "minAt": "2026-12-14"
+ },
+ "chessy|77700|77": {
+  "dept": "77",
+  "from": "48.894275,2.479501",
+  "km": 21.0,
+  "label": "Chessy",
+  "lat": 48.87144,
+  "lon": 2.76478,
+  "min": null,
+  "minAt": "2026-12-15"
  },
  "chessy||77": {
   "dept": "77",
@@ -682,6 +720,28 @@
   "lon": 2.19574,
   "min": 52,
   "minAt": "2026-12-14"
+ },
+ "courbevoie|92400|92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 16.3,
+  "label": "Courbevoie",
+  "lat": 48.89797,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#D282BE",
+    "fg": "#000000",
+    "n": "Bus 278"
+   }
+  ],
+  "lon": 2.25706,
+  "min": 49,
+  "minAt": "2026-12-15"
  },
  "courbevoie||92": {
   "dept": "92",
@@ -959,6 +1019,33 @@
   "min": 26,
   "minAt": "2026-12-14"
  },
+ "garches||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 21.9,
+  "label": "Garches",
+  "lat": 48.84709,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#D282BE",
+    "fg": "#000000",
+    "n": "Ligne L"
+   },
+   {
+    "bg": "#D2D200",
+    "fg": "#000000",
+    "n": "Bus 360"
+   }
+  ],
+  "lon": 2.18829,
+  "min": 67,
+  "minAt": "2026-12-15"
+ },
  "garges-lès-gonesse-est||95": {
   "dept": "95",
   "from": "48.894275,2.479501",
@@ -1206,6 +1293,50 @@
   "min": 50,
   "minAt": "2026-12-14"
  },
+ "la défense||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 17.8,
+  "label": "Puteaux",
+  "lat": 48.88416,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#D282BE",
+    "fg": "#000000",
+    "n": "Ligne L"
+   }
+  ],
+  "lon": 2.2372,
+  "min": 40,
+  "minAt": "2026-12-15"
+ },
+ "la garenne-colombes||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 17.2,
+  "label": "La Garenne-Colombes",
+  "lat": 48.90716,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "T2"
+   }
+  ],
+  "lon": 2.24441,
+  "min": 47,
+  "minAt": "2026-12-15"
+ },
  "la queue-en-brie||94": {
   "dept": "94",
   "from": "48.894275,2.479501",
@@ -1316,6 +1447,33 @@
   "min": 52,
   "minAt": "2026-12-14"
  },
+ "le pré-saint-gervais||93": {
+  "dept": "93",
+  "from": "48.894275,2.479501",
+  "km": 5.5,
+  "label": "Le Pré-Saint-Gervais",
+  "lat": 48.88414,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#FFBE00",
+    "fg": "#000000",
+    "n": "Bus 330"
+   },
+   {
+    "bg": "#FFBE00",
+    "fg": "#000000",
+    "n": "Bus 75"
+   }
+  ],
+  "lon": 2.40538,
+  "min": 36,
+  "minAt": "2026-12-15"
+ },
  "le raincy||93": {
   "dept": "93",
   "from": "48.894275,2.479501",
@@ -1360,6 +1518,33 @@
   "min": 41,
   "minAt": "2026-12-14"
  },
+ "limeil-brévannes||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 16.3,
+  "label": "Limeil-Brévannes",
+  "lat": 48.74791,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#FF1400",
+    "fg": "#FFFFFF",
+    "n": "RER A"
+   },
+   {
+    "bg": "#FFBE00",
+    "fg": "#000000",
+    "n": "Bus 427"
+   }
+  ],
+  "lon": 2.49242,
+  "min": 73,
+  "minAt": "2026-12-15"
+ },
  "livry-gargan||93": {
   "dept": "93",
   "from": "48.894275,2.479501",
@@ -1398,6 +1583,28 @@
   "lon": 2.63607,
   "min": 67,
   "minAt": "2026-12-14"
+ },
+ "maisons-alfort||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 10.7,
+  "label": "Maisons-Alfort",
+  "lat": 48.80168,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#00643C",
+    "fg": "#FFFFFF",
+    "n": "RER D"
+   }
+  ],
+  "lon": 2.44032,
+  "min": 58,
+  "minAt": "2026-12-15"
  },
  "malakoff||92": {
   "from": "48.894275,2.479501",
@@ -1817,6 +2024,23 @@
   "min": 40,
   "minAt": "2026-12-14"
  },
+ "noisy-le-sec||93": {
+  "dept": "93",
+  "from": "48.894275,2.479501",
+  "km": 1.7,
+  "label": "Noisy-le-Sec",
+  "lat": 48.89149,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   }
+  ],
+  "lon": 2.45675,
+  "min": 18,
+  "minAt": "2026-12-15"
+ },
  "orly||94": {
   "from": "48.894275,2.479501",
   "km": 18.0,
@@ -1973,6 +2197,33 @@
   "lon": 2.365,
   "min": 47,
   "minAt": "2026-12-14"
+ },
+ "paris 14e arrondissement|75014|75": {
+  "dept": "75",
+  "from": "48.894275,2.479501",
+  "km": 13.5,
+  "label": "Paris 14e Arrondissement",
+  "lat": 48.83011,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#3C91DC",
+    "fg": "#FFFFFF",
+    "n": "RER B"
+   },
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "M4"
+   }
+  ],
+  "lon": 2.32303,
+  "min": 47,
+  "minAt": "2026-12-15"
  },
  "paris 15e arrondissement|75015|75": {
   "dept": "75",
@@ -2181,6 +2432,33 @@
   "lon": 2.35684,
   "min": 38,
   "minAt": "2026-12-14"
+ },
+ "paris 5e arrondissement|75005|75": {
+  "dept": "75",
+  "from": "48.894275,2.479501",
+  "km": 10.9,
+  "label": "Paris 5e Arrondissement",
+  "lat": 48.84528,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#3C91DC",
+    "fg": "#FFFFFF",
+    "n": "RER B"
+   },
+   {
+    "bg": "#FF82B4",
+    "fg": "#000000",
+    "n": "Bus 47"
+   }
+  ],
+  "lon": 2.35055,
+  "min": 43,
+  "minAt": "2026-12-15"
  },
  "paris 6e arrondissement|75006|75": {
   "dept": "75",
@@ -2626,6 +2904,28 @@
   "lon": 2.3334,
   "min": 35,
   "minAt": "2026-12-14"
+ },
+ "saint-ouen||93": {
+  "dept": "93",
+  "from": "48.894275,2.479501",
+  "km": 10.9,
+  "label": "Saint-Ouen-sur-Seine",
+  "lat": 48.9117,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#640082",
+    "fg": "#FFFFFF",
+    "n": "M14"
+   }
+  ],
+  "lon": 2.3334,
+  "min": 35,
+  "minAt": "2026-12-15"
  },
  "saint-thibault-des-vignes|77400|77": {
   "dept": "77",
