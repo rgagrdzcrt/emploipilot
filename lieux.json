@@ -386,6 +386,33 @@
   "min": 102,
   "minAt": "2026-12-15"
  },
+ "bry-sur-marne||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 6.9,
+  "label": "Bry-sur-Marne",
+  "lat": 48.83925,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#FF1400",
+    "fg": "#FFFFFF",
+    "n": "RER A"
+   },
+   {
+    "bg": "#D282BE",
+    "fg": "#000000",
+    "n": "Bus 120"
+   }
+  ],
+  "lon": 2.52319,
+  "min": 47,
+  "minAt": "2026-12-15"
+ },
  "bussy-saint-georges||77": {
   "dept": "77",
   "from": "48.894275,2.479501",
@@ -500,6 +527,28 @@
   "lon": 2.60037,
   "min": 37,
   "minAt": "2026-12-14"
+ },
+ "chennevières-sur-marne||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 11.9,
+  "label": "Chennevières-sur-Marne",
+  "lat": 48.7949,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#82DC73",
+    "fg": "#000000",
+    "n": "Bus 308"
+   }
+  ],
+  "lon": 2.5415,
+  "min": 68,
+  "minAt": "2026-12-15"
  },
  "chessy|77700|77": {
   "dept": "77",
