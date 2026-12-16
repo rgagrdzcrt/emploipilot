@@ -418,6 +418,16 @@
   "min": 53,
   "minAt": "2026-12-14"
  },
+ "chanteloup-en-brie|77600|77": {
+  "dept": "77",
+  "from": "48.894275,2.479501",
+  "km": 19.5,
+  "label": "Chanteloup-en-Brie",
+  "lat": 48.85986,
+  "lon": 2.74125,
+  "min": null,
+  "minAt": "2026-12-16"
+ },
  "charenton-le-pont||94": {
   "dept": "94",
   "from": "48.894275,2.479501",
@@ -1013,33 +1023,6 @@
   "min": 69,
   "minAt": "2026-12-14"
  },
- "fresnes||94": {
-  "dept": "94",
-  "from": "48.894275,2.479501",
-  "km": 19.0,
-  "label": "Fresnes",
-  "lat": 48.75754,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#3C91DC",
-    "fg": "#FFFFFF",
-    "n": "RER B"
-   },
-   {
-    "bg": "#216EB4",
-    "fg": "#FFFFFF",
-    "n": "Bus TVM"
-   }
-  ],
-  "lon": 2.32454,
-  "min": 77,
-  "minAt": "2026-12-14"
- },
  "gagny||93": {
   "dept": "93",
   "from": "48.894275,2.479501",
@@ -1572,6 +1555,28 @@
   "lon": 2.63607,
   "min": 67,
   "minAt": "2026-12-14"
+ },
+ "maisons-alfort||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 10.7,
+  "label": "Maisons-Alfort",
+  "lat": 48.80168,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#00643C",
+    "fg": "#FFFFFF",
+    "n": "RER D"
+   }
+  ],
+  "lon": 2.44032,
+  "min": 58,
+  "minAt": "2026-12-16"
  },
  "malakoff||92": {
   "from": "48.894275,2.479501",
@@ -3080,6 +3085,33 @@
   "lon": 2.55497,
   "min": 64,
   "minAt": "2026-12-14"
+ },
+ "valenton||": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 16.2,
+  "label": "Valenton",
+  "lat": 48.74932,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#00643C",
+    "fg": "#FFFFFF",
+    "n": "RER D"
+   },
+   {
+    "bg": "#A50034",
+    "fg": "#FFFFFF",
+    "n": "Bus 430"
+   }
+  ],
+  "lon": 2.45916,
+  "min": 73,
+  "minAt": "2026-12-16"
  },
  "vanves||92": {
   "dept": "92",
