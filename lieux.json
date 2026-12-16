@@ -1,4 +1,31 @@
 {
+ "ablon-sur-seine||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 19.3,
+  "label": "Ablon-sur-Seine",
+  "lat": 48.7247,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#3C91DC",
+    "fg": "#FFFFFF",
+    "n": "RER B"
+   },
+   {
+    "bg": "#FFBE00",
+    "fg": "#000000",
+    "n": "RER C"
+   }
+  ],
+  "lon": 2.42285,
+  "min": 63,
+  "minAt": "2026-12-16"
+ },
  "alfortville||94": {
   "dept": "94",
   "from": "48.894275,2.479501",
@@ -172,33 +199,6 @@
   "min": 54,
   "minAt": "2026-12-14"
  },
- "bailly-romainvilliers|77700|77": {
-  "dept": "77",
-  "from": "48.894275,2.479501",
-  "km": 25.1,
-  "label": "Bailly-Romainvilliers",
-  "lat": 48.84898,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#FF1400",
-    "fg": "#FFFFFF",
-    "n": "RER A"
-   },
-   {
-    "bg": "#D282BE",
-    "fg": "#000000",
-    "n": "Bus 2235"
-   }
-  ],
-  "lon": 2.81517,
-  "min": 74,
-  "minAt": "2026-12-14"
- },
  "bobigny|93000|93": {
   "dept": "93",
   "from": "48.894275,2.479501",
@@ -277,6 +277,7 @@
   "min": 8,
   "minAt": "2026-12-14"
  },
+ "bonneuil-en-france|95500|94": {},
  "bonneuil-sur-marne||94": {
   "from": "48.894275,2.479501",
   "km": 13.5,
@@ -345,6 +346,33 @@
   "lon": 2.31641,
   "min": 52,
   "minAt": "2026-12-14"
+ },
+ "brie-comte-robert||77": {
+  "dept": "77",
+  "from": "48.894275,2.479501",
+  "km": 24.9,
+  "label": "Brie-Comte-Robert",
+  "lat": 48.68978,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#FF1400",
+    "fg": "#FFFFFF",
+    "n": "RER A"
+   },
+   {
+    "bg": "#00643C",
+    "fg": "#FFFFFF",
+    "n": "Bus 3121"
+   }
+  ],
+  "lon": 2.61659,
+  "min": 102,
+  "minAt": "2026-12-16"
  },
  "bussy-saint-georges||77": {
   "dept": "77",
@@ -483,6 +511,16 @@
   "min": 68,
   "minAt": "2026-12-15"
  },
+ "chessy|77700|77": {
+  "dept": "77",
+  "from": "48.894275,2.479501",
+  "km": 21.0,
+  "label": "Chessy",
+  "lat": 48.87144,
+  "lon": 2.76478,
+  "min": null,
+  "minAt": "2026-12-16"
+ },
  "chessy||77": {
   "dept": "77",
   "from": "48.894275,2.479501",
@@ -536,6 +574,33 @@
   "lon": 2.35088,
   "min": 69,
   "minAt": "2026-12-14"
+ },
+ "clamart||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 19.7,
+  "label": "Clamart",
+  "lat": 48.7961,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#82C8E6",
+    "fg": "#000000",
+    "n": "M13"
+   },
+   {
+    "bg": "#FF1400",
+    "fg": "#FFFFFF",
+    "n": "T6"
+   }
+  ],
+  "lon": 2.25475,
+  "min": 80,
+  "minAt": "2026-12-16"
  },
  "claye-souilly||77": {
   "from": "48.894275,2.479501",
@@ -688,6 +753,28 @@
   "lon": 2.19574,
   "min": 52,
   "minAt": "2026-12-14"
+ },
+ "courbevoie|92400|92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 16.3,
+  "label": "Courbevoie",
+  "lat": 48.89797,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#D282BE",
+    "fg": "#000000",
+    "n": "Bus 278"
+   }
+  ],
+  "lon": 2.25706,
+  "min": 49,
+  "minAt": "2026-12-16"
  },
  "courbevoie||92": {
   "dept": "92",
@@ -1211,6 +1298,50 @@
   "lon": 2.39911,
   "min": 50,
   "minAt": "2026-12-14"
+ },
+ "la défense||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 17.8,
+  "label": "Puteaux",
+  "lat": 48.88416,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#D282BE",
+    "fg": "#000000",
+    "n": "Ligne L"
+   }
+  ],
+  "lon": 2.2372,
+  "min": 40,
+  "minAt": "2026-12-16"
+ },
+ "la garenne-colombes||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 17.2,
+  "label": "La Garenne-Colombes",
+  "lat": 48.90716,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "T2"
+   }
+  ],
+  "lon": 2.24441,
+  "min": 47,
+  "minAt": "2026-12-16"
  },
  "la queue-en-brie||94": {
   "dept": "94",
@@ -2171,6 +2302,33 @@
   "min": 38,
   "minAt": "2026-12-14"
  },
+ "paris 5e arrondissement|75005|75": {
+  "dept": "75",
+  "from": "48.894275,2.479501",
+  "km": 10.9,
+  "label": "Paris 5e Arrondissement",
+  "lat": 48.84528,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#3C91DC",
+    "fg": "#FFFFFF",
+    "n": "RER B"
+   },
+   {
+    "bg": "#FF82B4",
+    "fg": "#000000",
+    "n": "Bus 47"
+   }
+  ],
+  "lon": 2.35055,
+  "min": 43,
+  "minAt": "2026-12-16"
+ },
  "paris 6e arrondissement|75006|75": {
   "dept": "75",
   "from": "48.894275,2.479501",
@@ -2890,6 +3048,33 @@
   "min": 64,
   "minAt": "2026-12-14"
  },
+ "vanves||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 16.3,
+  "label": "Vanves",
+  "lat": 48.82097,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#00643C",
+    "fg": "#FFFFFF",
+    "n": "M12"
+   },
+   {
+    "bg": "#FF5A00",
+    "fg": "#000000",
+    "n": "Bus 189"
+   }
+  ],
+  "lon": 2.28637,
+  "min": 61,
+  "minAt": "2026-12-16"
+ },
  "villejuif||94": {
   "dept": "94",
   "from": "48.894275,2.479501",
@@ -2955,6 +3140,33 @@
   "lon": 2.32465,
   "min": 47,
   "minAt": "2026-12-14"
+ },
+ "villeneuve-le-roi||94": {
+  "dept": "94",
+  "from": "48.894275,2.479501",
+  "km": 18.3,
+  "label": "Villeneuve-le-Roi",
+  "lat": 48.7348,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#3C91DC",
+    "fg": "#FFFFFF",
+    "n": "RER B"
+   },
+   {
+    "bg": "#FFBE00",
+    "fg": "#000000",
+    "n": "RER C"
+   }
+  ],
+  "lon": 2.42011,
+  "min": 69,
+  "minAt": "2026-12-16"
  },
  "villeneuve-saint-georges||94": {
   "dept": "94",
