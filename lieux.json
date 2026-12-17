@@ -43,33 +43,6 @@
   "min": 48,
   "minAt": "2026-12-17"
  },
- "argenteuil||95": {
-  "dept": "95",
-  "from": "48.894275,2.479501",
-  "km": 17.9,
-  "label": "Argenteuil",
-  "lat": 48.94846,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#D2D200",
-    "fg": "#000000",
-    "n": "Ligne J"
-   },
-   {
-    "bg": "#6E491E",
-    "fg": "#FFFFFF",
-    "n": "Bus 6403"
-   }
-  ],
-  "lon": 2.2482,
-  "min": 55,
-  "minAt": "2026-12-14"
- },
  "aubervilliers||93": {
   "dept": "93",
   "from": "48.894275,2.479501",
@@ -303,33 +276,6 @@
   "min": 52,
   "minAt": "2026-12-14"
  },
- "brie-comte-robert||77": {
-  "dept": "77",
-  "from": "48.894275,2.479501",
-  "km": 24.9,
-  "label": "Brie-Comte-Robert",
-  "lat": 48.68978,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#FF1400",
-    "fg": "#FFFFFF",
-    "n": "RER A"
-   },
-   {
-    "bg": "#00643C",
-    "fg": "#FFFFFF",
-    "n": "Bus 3121"
-   }
-  ],
-  "lon": 2.61659,
-  "min": 102,
-  "minAt": "2026-12-17"
- },
  "bussy-saint-georges||77": {
   "dept": "77",
   "from": "48.894275,2.479501",
@@ -476,16 +422,6 @@
   "lon": 2.5415,
   "min": 68,
   "minAt": "2026-12-15"
- },
- "chessy|77700|77": {
-  "dept": "77",
-  "from": "48.894275,2.479501",
-  "km": 21.0,
-  "label": "Chessy",
-  "lat": 48.87144,
-  "lon": 2.76478,
-  "min": null,
-  "minAt": "2026-12-17"
  },
  "chessy||77": {
   "dept": "77",
@@ -720,28 +656,6 @@
   "min": 52,
   "minAt": "2026-12-14"
  },
- "courbevoie|92400|92": {
-  "dept": "92",
-  "from": "48.894275,2.479501",
-  "km": 16.3,
-  "label": "Courbevoie",
-  "lat": 48.89797,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#D282BE",
-    "fg": "#000000",
-    "n": "Bus 278"
-   }
-  ],
-  "lon": 2.25706,
-  "min": 49,
-  "minAt": "2026-12-17"
- },
  "courbevoie||92": {
   "dept": "92",
   "from": "48.894275,2.479501",
@@ -932,27 +846,6 @@
   "min": 70,
   "minAt": "2026-12-14"
  },
- "fontenay-sous-bois||94": {
-  "from": "48.894275,2.479501",
-  "km": 4.9,
-  "label": "Fontenay-sous-Bois",
-  "lat": 48.85003,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#FF82B4",
-    "fg": "#000000",
-    "n": "Bus 124"
-   }
-  ],
-  "lon": 2.47351,
-  "min": 42,
-  "minAt": "2026-12-14"
- },
  "gagny||93": {
   "dept": "93",
   "from": "48.894275,2.479501",
@@ -1121,6 +1014,33 @@
   "minAt": "2026-12-14"
  },
  "grands magasins||75": {},
+ "herblay-sur-seine||95": {
+  "dept": "95",
+  "from": "48.894275,2.479501",
+  "km": 26.8,
+  "label": "Herblay-sur-Seine",
+  "lat": 49.00406,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#D2D200",
+    "fg": "#000000",
+    "n": "Ligne J"
+   },
+   {
+    "bg": "#0055C8",
+    "fg": "#FFFFFF",
+    "n": "Bus 1430"
+   }
+  ],
+  "lon": 2.15245,
+  "min": 85,
+  "minAt": "2026-12-17"
+ },
  "herblay||95": {
   "dept": "95",
   "from": "48.894275,2.479501",
@@ -1222,28 +1142,6 @@
   "min": 50,
   "minAt": "2026-12-14"
  },
- "la défense||92": {
-  "dept": "92",
-  "from": "48.894275,2.479501",
-  "km": 17.8,
-  "label": "Puteaux",
-  "lat": 48.88416,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#D282BE",
-    "fg": "#000000",
-    "n": "Ligne L"
-   }
-  ],
-  "lon": 2.2372,
-  "min": 40,
-  "minAt": "2026-12-17"
- },
  "la garenne-colombes||92": {
   "dept": "92",
   "from": "48.894275,2.479501",
@@ -1326,28 +1224,6 @@
   "lon": 2.42885,
   "min": 46,
   "minAt": "2026-12-14"
- },
- "le kremlin-bicêtre||94": {
-  "dept": "94",
-  "from": "48.894275,2.479501",
-  "km": 13.2,
-  "label": "Le Kremlin-Bicêtre",
-  "lat": 48.80818,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#640082",
-    "fg": "#FFFFFF",
-    "n": "M14"
-   }
-  ],
-  "lon": 2.35582,
-  "min": 53,
-  "minAt": "2026-12-17"
  },
  "le mesnil-amelot||77": {
   "dept": "77",
@@ -1856,28 +1732,6 @@
   "min": 95,
   "minAt": "2026-12-14"
  },
- "neuilly-plaisance||93": {
-  "dept": "93",
-  "from": "48.894275,2.479501",
-  "km": 4.0,
-  "label": "Neuilly-Plaisance",
-  "lat": 48.86467,
-  "lignes": [
-   {
-    "bg": "#6E6E00",
-    "fg": "#FFFFFF",
-    "n": "Bus 303"
-   },
-   {
-    "bg": "#82DC73",
-    "fg": "#000000",
-    "n": "Bus 114"
-   }
-  ],
-  "lon": 2.50964,
-  "min": 39,
-  "minAt": "2026-12-17"
- },
  "neuilly-sur-seine||92": {
   "from": "48.894275,2.479501",
   "km": 15.6,
@@ -2077,33 +1931,6 @@
   "min": 47,
   "minAt": "2026-12-14"
  },
- "paris 14e arrondissement|75014|75": {
-  "dept": "75",
-  "from": "48.894275,2.479501",
-  "km": 13.5,
-  "label": "Paris 14e Arrondissement",
-  "lat": 48.83011,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#3C91DC",
-    "fg": "#FFFFFF",
-    "n": "RER B"
-   },
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "M4"
-   }
-  ],
-  "lon": 2.32303,
-  "min": 47,
-  "minAt": "2026-12-17"
- },
  "paris 15e arrondissement|75015|75": {
   "dept": "75",
   "from": "48.894275,2.479501",
@@ -2153,28 +1980,6 @@
   "min": 46,
   "minAt": "2026-12-14"
  },
- "paris 18e arrondissement|75018|75": {
-  "dept": "75",
-  "from": "48.894275,2.479501",
-  "km": 9.6,
-  "label": "Paris 18e Arrondissement",
-  "lat": 48.89205,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "M4"
-   }
-  ],
-  "lon": 2.34873,
-  "min": 30,
-  "minAt": "2026-12-14"
- },
  "paris 19e arrondissement|75019|75": {
   "dept": "75",
   "from": "48.894275,2.479501",
@@ -2218,6 +2023,33 @@
   "lon": 2.33599,
   "min": 35,
   "minAt": "2026-12-14"
+ },
+ "paris 20e arrondissement|75020|75": {
+  "dept": "75",
+  "from": "48.894275,2.479501",
+  "km": 6.9,
+  "label": "Paris 20e Arrondissement",
+  "lat": 48.86337,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#FF5A00",
+    "fg": "#000000",
+    "n": "M5"
+   },
+   {
+    "bg": "#6E6E00",
+    "fg": "#FFFFFF",
+    "n": "M3"
+   }
+  ],
+  "lon": 2.39715,
+  "min": 41,
+  "minAt": "2026-12-17"
  },
  "paris 2e arrondissement|75002|75": {
   "dept": "75",
@@ -2399,28 +2231,6 @@
   "min": 30,
   "minAt": "2026-12-14"
  },
- "pierrelaye||95": {
-  "dept": "95",
-  "from": "48.894275,2.479501",
-  "km": 26.9,
-  "label": "Pierrelaye",
-  "lat": 49.01667,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#6E491E",
-    "fg": "#FFFFFF",
-    "n": "Ligne H"
-   }
-  ],
-  "lon": 2.16232,
-  "min": 71,
-  "minAt": "2026-12-14"
- },
  "pontault-combault||77": {
   "dept": "77",
   "from": "48.894275,2.479501",
@@ -2566,7 +2376,6 @@
   "min": 65,
   "minAt": "2026-12-14"
  },
- "république||": {},
  "saint-brice-sous-forêt||95": {
   "dept": "95",
   "from": "48.894275,2.479501",
@@ -2729,28 +2538,6 @@
   "lon": 2.67667,
   "min": 64,
   "minAt": "2026-12-14"
- },
- "sannois||95": {
-  "dept": "95",
-  "from": "48.894275,2.479501",
-  "km": 18.7,
-  "label": "Sannois",
-  "lat": 48.97352,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#D2D200",
-    "fg": "#000000",
-    "n": "Ligne J"
-   }
-  ],
-  "lon": 2.25369,
-  "min": 61,
-  "minAt": "2026-12-17"
  },
  "santeny|94440|94": {
   "dept": "94",
@@ -3036,33 +2823,6 @@
   "min": 73,
   "minAt": "2026-12-16"
  },
- "vanves||92": {
-  "dept": "92",
-  "from": "48.894275,2.479501",
-  "km": 16.3,
-  "label": "Vanves",
-  "lat": 48.82097,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#00643C",
-    "fg": "#FFFFFF",
-    "n": "M12"
-   },
-   {
-    "bg": "#FF5A00",
-    "fg": "#000000",
-    "n": "Bus 189"
-   }
-  ],
-  "lon": 2.28637,
-  "min": 61,
-  "minAt": "2026-12-17"
- },
  "villejuif||94": {
   "dept": "94",
   "from": "48.894275,2.479501",
@@ -3128,33 +2888,6 @@
   "lon": 2.32465,
   "min": 47,
   "minAt": "2026-12-14"
- },
- "villeneuve-le-roi||94": {
-  "dept": "94",
-  "from": "48.894275,2.479501",
-  "km": 18.3,
-  "label": "Villeneuve-le-Roi",
-  "lat": 48.7348,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#3C91DC",
-    "fg": "#FFFFFF",
-    "n": "RER B"
-   },
-   {
-    "bg": "#FFBE00",
-    "fg": "#000000",
-    "n": "RER C"
-   }
-  ],
-  "lon": 2.42011,
-  "min": 69,
-  "minAt": "2026-12-17"
  },
  "villeneuve-saint-georges||94": {
   "dept": "94",
