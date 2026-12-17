@@ -1463,33 +1463,6 @@
   "min": 41,
   "minAt": "2026-12-14"
  },
- "limeil-brévannes||94": {
-  "dept": "94",
-  "from": "48.894275,2.479501",
-  "km": 16.3,
-  "label": "Limeil-Brévannes",
-  "lat": 48.74791,
-  "lignes": [
-   {
-    "bg": "#A0006E",
-    "fg": "#FFFFFF",
-    "n": "RER E"
-   },
-   {
-    "bg": "#FF1400",
-    "fg": "#FFFFFF",
-    "n": "RER A"
-   },
-   {
-    "bg": "#FFBE00",
-    "fg": "#000000",
-    "n": "Bus 427"
-   }
-  ],
-  "lon": 2.49242,
-  "min": 73,
-  "minAt": "2026-12-17"
- },
  "livry-gargan||93": {
   "dept": "93",
   "from": "48.894275,2.479501",
@@ -2550,6 +2523,33 @@
   "lon": 2.4874,
   "min": 25,
   "minAt": "2026-12-14"
+ },
+ "rueil-malmaison||92": {
+  "dept": "92",
+  "from": "48.894275,2.479501",
+  "km": 22.0,
+  "label": "Rueil-Malmaison",
+  "lat": 48.87453,
+  "lignes": [
+   {
+    "bg": "#A0006E",
+    "fg": "#FFFFFF",
+    "n": "RER E"
+   },
+   {
+    "bg": "#FF1400",
+    "fg": "#FFFFFF",
+    "n": "RER A"
+   },
+   {
+    "bg": "#D282BE",
+    "fg": "#000000",
+    "n": "Bus 144"
+   }
+  ],
+  "lon": 2.18045,
+  "min": 60,
+  "minAt": "2026-12-17"
  },
  "rungis||94": {
   "from": "48.894275,2.479501",
