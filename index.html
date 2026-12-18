@@ -34,6 +34,25 @@ document.write(ACTIVE_PROFILE.design === 'quai'
     document.documentElement.classList.add('touch');
   }
 })();
+</script>
+<script>
+// Site en pause (profil « paused » dans profiles.js) : écran de pause, et <plaintext> neutralise
+// le reste de la page, donc aucun script de l'application n'est chargé. Les données restent intactes.
+if (ACTIVE_PROFILE.paused) {
+  document.title = ACTIVE_PROFILE.brand + ' — en pause';
+  document.write('<style>body{margin:0}.rgrd-pause{min-height:100vh;display:grid;place-items:center;padding:24px;box-sizing:border-box;'
+    + 'font:16px/1.5 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;background:#f6f5fb;color:#1c1830}'
+    + '[data-theme=dark] .rgrd-pause{background:#0f0d18;color:#ece9f6}'
+    + '.rgrd-pause section{max-width:420px;text-align:center}'
+    + '.rgrd-pause .logo{width:64px;height:64px;margin:0 auto 20px;border-radius:16px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:24px;'
+    + 'background:linear-gradient(135deg,#1b1840,#6d3fd1 55%,#e0559a)}'
+    + '.rgrd-pause h1{font-size:26px;margin:0 0 12px}.rgrd-pause p{margin:0 0 10px;opacity:.8}</style>'
+    + '<main class="rgrd-pause"><section><div class="logo" aria-hidden="true">RG</div>'
+    + '<h1>' + ACTIVE_PROFILE.brand + ' est en pause</h1>'
+    + '<p>Tu as trouvé un emploi, bravo&nbsp;! La collecte des offres et les rappels sont arrêtés.</p>'
+    + '<p>Tes candidatures et tes réglages sont conservés&nbsp;: le site pourra être rallumé à tout moment.</p>'
+    + '</section></main><plaintext hidden>');
+}
 </script></head><body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
 <symbol id="i-briefcase" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>

@@ -27,6 +27,10 @@ const ZCRT_PROFILES = {
     id: 'ryan',
     name: 'Ryan',
     brand: 'RGRD',               // logo affiché sur ce profil
+    // En pause depuis le 18/12/2026 (Ryan a trouvé un emploi) : index.html affiche un écran de pause et
+    // ne charge plus l'application ; données et code intacts. Pour rallumer : paused: false, puis réactiver
+    // les workflows « Collecte des offres » et « Rappels de session » et la tâche pg_cron « emploi-rappels » (Supabase).
+    paused: true,
     // Habillage « Quai » (27/11/2026) : quai.css et quai.js ; ZCRT garde l'habillage « entrepôt » (entrepot.css).
     design: 'quai',
     // Encadrement : CV « rayon » (chef de rayon chez Monoprix, référent chez E.Leclerc), comme la lettre.
